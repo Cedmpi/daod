@@ -36,7 +36,7 @@ This is you're matching the digestion of the carbohydrate and protein that you'r
 If you're on a very high carbohydrate diet as the professional diabetes associations
 and endocrine associations recommend, then the logical thing is to take a faster acting
 insulin.
-The faster acting insulins are called Novalog and Humalog and there's another that's sort
+The faster acting insulins are called Novolog and Humalog and there's another that's sort
 of a little bit slower than those called Apidra.
 Now in theory, these would work great but the trouble is that these insulins have a
 sharp peak and high carbohydrate foods, rapid acting carbohydrates have a sharp peak and
