@@ -378,9 +378,9 @@ for rapid blood sugar reduction.
 Then there's Apidra, also generically named Glulacine,
 made by Sanofi,
 and that's faster-acting than regular,
-but slower-acting than Novalog,
+but slower-acting than Novolog ,
 so the sequence of speed of action is slowest regular,
-next Apidra, next Novalog, next Humalog,
+next Apidra, next Novolog , next Humalog,
 and the most appropriate food for most people is the regular.
 
 ### I am in a process of switching from Levemir to Tresiba. Levemir is a long-acting insulin, Tresiba is a long-acting insulin, Tresiba is longer-acting than Levemir. What do I do with the Tresiba? [short: How should I switch from Levemir to Tresiba?]

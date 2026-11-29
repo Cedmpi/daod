@@ -85,11 +85,11 @@ I have my alarm. You can choose the sound that your alarm rings. Mine is a fire 
 
 ### On Fiasp, any advantage for corrections using a small dose? [short: Fiasp insulin]
 
-Now, Fiasp, as most of you probably do not know, is identical to Novalog, except it contains an
+Now, Fiasp, as most of you probably do not know, is identical to Novolog , except it contains an
 addition of L-arginine, which is a precursor of nitric oxide, which is a natural vasodilator that
 the body makes to dilate blood vessels.
 
-If you've got a vasodilator mixed in with the Novalog, the blood vessels near the injection site are
+If you've got a vasodilator mixed in with the Novolog , the blood vessels near the injection site are
 going to be dilated and more likely to absorb the insulin rapidly. So Fiasp claims that they're
 faster even than Humalog, which is up to this point the fastest insulin we have.
 
@@ -101,7 +101,7 @@ I've contacted the Novo people. They have no idea. They've never thought of dilu
 recommend diluting it.
 
 If any of my listeners are interested in trying to dilute it, you could give it a try with the same
-diluting fluid that is used for Novalog, and let's see what happens. You could get back to us and
+diluting fluid that is used for Novolog , and let's see what happens. You could get back to us and
 let us know what your experience is.
 
 What I'm wondering is, will it retain full potency? Will it still work as fast? And of course I want

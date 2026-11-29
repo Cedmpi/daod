@@ -280,7 +280,7 @@ humans are less likely to be allergic to human insulins. That's one option.
 
 Another option is to desensitize you to insulin, and that usually requires diluting the insulin,
 which can pose a problem if the insulins you're being given are not dilutable. Humalog is dilutable,
-Novalog is dilutable, regular is dilutable, NPH is dilutable, but most of the other insulins,
+Novolog is dilutable, regular is dilutable, NPH is dilutable, but most of the other insulins,
 including all of the long-acting insulins, are not dilutable. To desensitize a person, you actually
 dilute the insulin and give an intradermal injection of a highly diluted form, maybe diluted to one
 part in a thousand, and you gradually over time, over the course of a day, every half hour, decrease

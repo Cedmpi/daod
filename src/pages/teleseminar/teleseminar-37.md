@@ -427,7 +427,7 @@ rheumatologist who's familiar with gout even though you haven't had symptoms of 
 
 Let's see.
 
-### My blood sugar levels generally range between 350 and 534 (that's pretty precise). I'm currently taking insulin twice daily and novalog on a sliding scale. Every day I suffer from nausea, fatigue, headaches, loose stools, abdominal pain, lower back pain on the right side only, extreme thirst and excessive sweating. [short: What is causing my nausea, fatigue, and high blood sugars?]
+### My blood sugar levels generally range between 350 and 534 (that's pretty precise). I'm currently taking insulin twice daily and Novolog on a sliding scale. Every day I suffer from nausea, fatigue, headaches, loose stools, abdominal pain, lower back pain on the right side only, extreme thirst and excessive sweating. [short: What is causing my nausea, fatigue, and high blood sugars?]
 
 Well, a lot of this sounds like high blood sugars, which I would expect. Certainly the thirst and
 certainly nausea and fatigue.
@@ -533,7 +533,7 @@ my beta cells from taking it.
 
 ### I'm a 38 year old type 1 for 4 years. I'm now taking Ryzodeg and I feel like the introduction of this insulin has only made management harder. Any suggestions? [short: What do you think of Ryzodeg?]
 
-Ryzodeg is a mixture of Tresiba and Novalog. Makes no sense. It's one of these concoctions that
+Ryzodeg is a mixture of Tresiba and Novolog . Makes no sense. It's one of these concoctions that
 industry does to be able to get a new patent.
 
 When something goes off patent, they tend to create concoctions that are patentable. They don't have

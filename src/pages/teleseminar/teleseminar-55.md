@@ -453,7 +453,7 @@ This is something that has been kept secret.
 Most diabetics know it by now.  
 I think I was the first person to publicly disclose this, but if you switch from Humalog
 to regular, you're going to need twice as much insulin.
-Similarly, if you switch from Novalog to regular, you're going to need, I believe, about a third
+Similarly, if you switch from Novolog to regular, you're going to need, I believe, about a third
 less insulin.  
 That's one possibility.
 

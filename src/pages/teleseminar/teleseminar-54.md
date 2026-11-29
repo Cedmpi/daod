@@ -187,7 +187,7 @@ overnight dipping of the blood pressure.
 
 Well, I don't think that happens automatically because it's long-term. First of all, you could be
 using one of the newer insulins that might be more potent than the insulin you were taking before.
-For example, Humalog is twice as potent, twice as powerful as regular insulin. Novalog is about one
+For example, Humalog is twice as potent, twice as powerful as regular insulin. Novolog is about one
 and a half times more powerful than regular insulin. That's one possibility.
 
 Another possibility is you may be eating less carbohydrate because more people are trying low

@@ -208,7 +208,7 @@ Next question.
 I can comment on the two ultra long acting next generation insulins. The first product
 called degludec is an ultra long acting basal insulin. By the way, the brand name is Tresiba,
 and I'm using it for a number of my new patients. Second product called degludec plus is a fixed
-dose combination of basal and mealtime insulin, 70% degludec and 30% novalog.
+dose combination of basal and mealtime insulin, 70% degludec and 30% Novolog .
 
 Well, I could
 comment. First of all, I would not mix a rapid acts acting insulin with a long acting insulin
@@ -425,17 +425,17 @@ of course is if your blood sugar is low even if you feel great that's if you're 
 the most dangerous time because you think you're okay but it's only because the brain hasn't come
 down yet. 
 
-### Novalog or Apidra instead of regular insulin
+### Novolog or Apidra instead of regular insulin
 On page 307 of your diabetes solution book it states,
-if I were to use novalog or apidra in place of regular insulin I should use half the dosage.
+if I were to use Novolog or apidra in place of regular insulin I should use half the dosage.
 Is this a typo as on page 290 and again on 303 you indicate the dosage should be
 two thirds that of regular. 
 
 Well you have to read the book carefully I'm not going to go back
 and read it I don't have the the guts to go through that again I read it so many times when
 I was writing it but this is what I probably said you initially do an experimental
-dosing where if you're using novalog or apidra assume that they're much more powerful than regular
-and cut the dose in half and then eventually when you end up at the final dose of novalog
+dosing where if you're using Novolog or apidra assume that they're much more powerful than regular
+and cut the dose in half and then eventually when you end up at the final dose of Novolog 
 or apidra that you're going to be using it'll probably end up more like two thirds the dose of
 regular so that would explain the difference and that certainly explains what I explain to my patients
 when I train them. 

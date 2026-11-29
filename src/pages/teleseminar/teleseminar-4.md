@@ -696,8 +696,8 @@ exercise increases number of telomeres, or I should say increases length of telo
 *Can U-100 insulin be diluted if you want to bring down sugars quickly instead of either
 doing an intramuscular injection or using aspart?*
 
-Well, aspart goes by the brand name of Novalog, I suspect that what this patient is really
-asking is can you use the more potent insulin humalog, which is more rapid acting than Novalog,
+Well, aspart goes by the brand name of Novolog , I suspect that what this patient is really
+asking is can you use the more potent insulin humalog, which is more rapid acting than Novolog ,
 but is so potent that it's very hard to measure a precise effective dose.
 And yes, humalog can be diluted.
 
@@ -708,7 +708,7 @@ my blood sugar by 120, so if I diluted it 9 to 1 with diluting fluid, one unit w
 lower me 12, so if my blood sugar were elevated by 12, I could take one unit of humalog and
 
 it would bring me down 12, and it's rapid act, very rapid acting, and the diluted
-humalog might still work more rapidly than the Novalog, but Novalog frequently has to
+humalog might still work more rapidly than the Novolog , but Novolog frequently has to
 be diluted too.
 The situation where we don't have to dilute them is with obese or very
 insulin resistant people, which is another ball game altogether.

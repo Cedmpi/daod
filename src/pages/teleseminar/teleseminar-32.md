@@ -331,12 +331,12 @@ So you have to contact the radiologist. You also might want to know what's happe
 sugars in the past year and what's happened to your A1C. If you started off with a very high A1C and
 came down to a high but lesser A1C, you're still damaging your arteries.
 
-### Sixty-seven-year-old female. One of my exercise routines is to swim for one hour at a moderately demanding pace. I give my daily Lantus 10 units at 12 noon. I give my pre-swim Novalog 4 units at 7.30 a.m. Some days my BG drops 100 during the swim. Other days it stays constant. Other days it goes up by as much as 70. I have not yet identified the reason for the difference, which may be pre-swim meals or how strenuously I exercise. [short: Why does my blood sugar vary during swimming?]
+### Sixty-seven-year-old female. One of my exercise routines is to swim for one hour at a moderately demanding pace. I give my daily Lantus 10 units at 12 noon. I give my pre-swim Novolog 4 units at 7.30 a.m. Some days my BG drops 100 during the swim. Other days it stays constant. Other days it goes up by as much as 70. I have not yet identified the reason for the difference, which may be pre-swim meals or how strenuously I exercise. [short: Why does my blood sugar vary during swimming?]
 
 Now right off the bat, that's a potential problem because one shot of Lantus a day is usually not
 enough to cover 24 hours.
 
-Now why she takes Novalog to cover her swim, I don't know. That's a rapid-acting insulin.
+Now why she takes Novolog to cover her swim, I don't know. That's a rapid-acting insulin.
 
 So right off the bat, she's giving us clues and certainly pre-swim meals. And I'm willing to bet,
 well, I know for sure that she's not using the regimen we recommend in the book, and therefore she's

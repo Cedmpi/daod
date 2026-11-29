@@ -372,7 +372,7 @@ because insulin helps build, is an anabolic hormone that helps build muscle and 
 case of eating the protein, you're more likely to build muscle.
 
 
-### I am 59 years old, male, diagnosed as type 1.5 diabetic four years ago. I inject 9 units of Tresiba and about 6 units of Fiasp per day (which is the new Novalog). My diabetic educators say after a month, I should throw the insulin pens away and start with new pens of Tresiba and Fiasp. Is that true or can I keep using the insulin pen until all the insulin is used up? [short: Can I use insulin pens until they are empty?]
+### I am 59 years old, male, diagnosed as type 1.5 diabetic four years ago. I inject 9 units of Tresiba and about 6 units of Fiasp per day (which is the new Novolog ). My diabetic educators say after a month, I should throw the insulin pens away and start with new pens of Tresiba and Fiasp. Is that true or can I keep using the insulin pen until all the insulin is used up? [short: Can I use insulin pens until they are empty?]
 
 
 Now, there is no definition that I know of for 1.5 diabetic, but I've seen endocrinologists diagnose
@@ -392,8 +392,8 @@ why that's a problem.
 But in response to your question, if you keep the pen and the cartridges in the refrigerator, as I
 do, it should last for a long, long time.
 
-The Fiasp, which is Novalog with some, I believe, niacinamide added to dilate your blood vessels,
-that likewise, Novalog has a history of lasting a very long time, even out of the refrigerator. So
+The Fiasp, which is Novolog with some, I believe, niacinamide added to dilate your blood vessels,
+that likewise, Novolog has a history of lasting a very long time, even out of the refrigerator. So
 if you keep the Fiasp in the refrigerator, I don't think that's a problem.
 
 As usual, many diabetes educators just don't know that much about diabetes.

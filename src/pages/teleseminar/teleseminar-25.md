@@ -30,7 +30,7 @@ the longer-acting insulins.
 
 You can dilute, I'm trying to think, you can dilute NPH. That's
 the only long-acting insulin that I know of for sure and we can certainly dilute all of
-the rapid-acting insulins such as Humalog, Novalog and regular insulin.
+the rapid-acting insulins such as Humalog, Novolog and regular insulin.
 
 ### Is kidney disease from diabetes reversible with good blood sugar control?
 

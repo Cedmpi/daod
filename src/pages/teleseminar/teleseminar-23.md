@@ -332,7 +332,7 @@ You're going to have a much tougher time getting level blood sugars. The average
 have to take the N 3 to 4 times a day. R, I certainly recommend.
 
 I personally do
-not use Novalog or Humalog. I use regular for rapid-acting insulin for reasons that
+not use Novolog or Humalog. I use regular for rapid-acting insulin for reasons that
 I've given before. Also, I strongly urge low carbohydrate diets to reduce your total insulin
 requirements.
 

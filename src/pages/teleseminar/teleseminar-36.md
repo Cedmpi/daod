@@ -106,8 +106,8 @@ cannot be set for injecting half units and quarter units. So for little children
 inappropriate. So they don't contain diluted insulin as children may require.
 
 I do use Tresiba, and I use a pen, and maybe I'm doing something that's a little bit inappropriate,
-but I first, when I give an injection, I hold the button down for about 40 seconds. Then I release
-the button, leaving the needle still in my skin for another 40 seconds, and usually I get little if
+but I first, when I give an injection, I hold the button down for about 10 seconds. Then I release
+the button, leaving the needle still in my skin for another 10 seconds, and usually I get little if
 no leakage. I rub my hand on the skin after the injection to see if it's wet, and if I feel that
 it's wet, I'll inject one more unit to replace what was lost.
 

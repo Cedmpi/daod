@@ -77,7 +77,7 @@ But I've not seen this for real. I've only read about it. I have many patients t
 none of them have either had to take B12 or Tums. There are tests to see if you get B12
 malabsorption, and I've discussed that in my teleseminars.
 
-### An overweight type 2 diabetic taking metformin, Invokana, Novalog, and Tresiba. My insurance changed, and suddenly the Invokana became unaffordable. Do you believe it's possible to manage as well with just the Novalog, Tresiba combination without the Invokana? [short: Can I manage without Invokana?]
+### An overweight type 2 diabetic taking metformin, Invokana, Novolog , and Tresiba. My insurance changed, and suddenly the Invokana became unaffordable. Do you believe it's possible to manage as well with just the Novolog , Tresiba combination without the Invokana? [short: Can I manage without Invokana?]
 
 Well, first of all, I would recommend that this person read my book and follow a low-carb diet
 because the Invokana is a new medication for type 2 diabetes that can have some effect on blood

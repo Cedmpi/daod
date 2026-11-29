@@ -110,7 +110,7 @@ Most of my patients take their insulin before meals.
 People without gastroparesis may take it as long as 45 minutes before a meal.
 
 Another potential problem is many people use insulin that's too powerful and too rapid
-at acting, such as Humalog or maybe Novalog, and that works so fast that you might have
+at acting, such as Humalog or maybe Novolog , and that works so fast that you might have
 to take it after a meal.
 But it's so potent that it's hard to get a dose that leads to fine control of blood sugar.
 

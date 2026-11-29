@@ -535,7 +535,7 @@ So they're not hard studies and certainly eating something with sugar in it does
 
 Next question.
 
-### My daughter is three. We inject a half unit of Novalog for every 25 grams of carbs for breakfast. [short: Insulin dosing for toddler]
+### My daughter is three. We inject a half unit of Novolog for every 25 grams of carbs for breakfast. [short: Insulin dosing for toddler]
 
 **Oh my God.**  
 I barely have that much in a day.
@@ -560,9 +560,9 @@ But she's getting this huge amount of carbohydrate and you're never going to con
 And you want to preserve her honeymoon period, which I assume is maybe still going on.
 And the Lantus, if given properly, should be taken twice a day.
 But if you're giving her more insulin than she needs, or a lot of insulin to cover a lot of carbohydrate,
-the novalog may be hanging over and lasting overnight.
+the Novolog may be hanging over and lasting overnight.
 
-So you have to minimize the amount of novalog by minimizing the amount of carbohydrate.
+So you have to minimize the amount of Novolog by minimizing the amount of carbohydrate.
 And then it becomes easier to see how much insulin, how much Lantus you need, and usually they need it twice a day.
 
 Next question.

@@ -165,7 +165,7 @@ I've intended these seminars to be for people who have read it and have question
 book doesn't answer.  
 As it turns out, it looks like the book answers all the questions.
 
-### I have diabetes type 1 for over 50 years. (This person is a survivor) On Lantus and Novalog, (which are two insulins that I don't recommend), to treat high blood sugars, I have tried weight reduction, stress control, some exercise and a few blood pressure meds. I am reading your book and starting the diet. What situations would exist for me to continue to take a beta blocker long term? I already have taken it for about a year. [short: Can I continue to take a beta blocker long term?]
+### I have diabetes type 1 for over 50 years. (This person is a survivor) On Lantus and Novolog , (which are two insulins that I don't recommend), to treat high blood sugars, I have tried weight reduction, stress control, some exercise and a few blood pressure meds. I am reading your book and starting the diet. What situations would exist for me to continue to take a beta blocker long term? I already have taken it for about a year. [short: Can I continue to take a beta blocker long term?]
 
 First of all, if it's not causing any problems like depression, they used to say that it
 killed the signs of hypoglycemia and that's partially true.
