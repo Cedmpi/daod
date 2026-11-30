@@ -348,7 +348,7 @@ from low blood sugars, you'll have more micro hemorrhages, so you can do some da
 sugars.
 
 There's been, I believe, two studies that showed a J point in mortality in large populations, where
-one was done, I think, [in Korea](https://jamanetwork.com/journals/jama/fullarticle/200151)
+one was done, I think, [in Korea](https://diabetesjournals.org/care/article/36/7/1988/33101/Fasting-Glucose-Level-and-the-Risk-of-Incident)
 and I forgot where the other study was done,
 but what they found, both studies found the same J point, that is, at around 83 mg/dL,
 was when you were looking at average blood sugar based on A1c or the one study was based
