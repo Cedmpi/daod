@@ -105,12 +105,12 @@ We didn't know about the long-term effects. Everyone finally did a study on a la
 patients of the long-term effects of bariatric surgery on type 2 diabetes.
 
 Now initially, there's a substantial regression where and by definition of regression or cure of
-type 2 diabetes, they mean getting the A1C under 6.5. Now that's the ADA guideline. They say an A1C
+type 2 diabetes, they mean getting the A1c under 6.5. Now that's the ADA guideline. They say an A1c
 under 6.5 is not diabetes, even though that's an average blood sugar of about 160 mg/dL, which is double
 normal. To get your blood sugar, if you get their blood sugar down to double normal, you're saying
 they're cured.
 
-Well, after five years, 62% of the patients do not achieve an A1C as low as 6.5. 62% do not get
+Well, after five years, 62% of the patients do not achieve an A1c as low as 6.5. 62% do not get
 this. Two-thirds of the patients who were signing up for a cure don't get cured. A cure is not
 really a cure.
 
@@ -287,7 +287,7 @@ lean meat, use chicken without the skin, et cetera, et cetera. It's all common s
 cut back on fat. We're not recommending these ketogenic diets where you push the fat and lower the
 protein.
 
-### My 7 year old daughter was diagnosed with type 1 diabetes 5 months ago. She has started your program, but her endocrinologist said she has had too many scary experiences where people who have kept their ketones high have got into trouble. She said, the reason for my daughter's A1c being 5.3 was that she was still in the honeymoon period and not because she was carbohydrate restricted. Could you please advise us? [short: Low A1C due to honeymoon period?]
+### My 7 year old daughter was diagnosed with type 1 diabetes 5 months ago. She has started your program, but her endocrinologist said she has had too many scary experiences where people who have kept their ketones high have got into trouble. She said, the reason for my daughter's A1c being 5.3 was that she was still in the honeymoon period and not because she was carbohydrate restricted. Could you please advise us? [short: Low A1c due to honeymoon period?]
 
 
 First of all, I'm not recommending keeping ketones high.  
@@ -430,7 +430,7 @@ to periodically calibrate the Dexcom as you do with a competitive device.
 Trulicity is a GLP-1 agonist that works for a week. You inject it, and it works all week long, and
 it seems to defeat the major purpose of GLP-1 agonists.
 
-Now there are two purposes. There's the purpose that the ADA claims, which is that it can lower A1C
+Now there are two purposes. There's the purpose that the ADA claims, which is that it can lower A1c
 slightly, maybe by 0.3%, which is very small.
 
 That might be lower average blood sugar by 12 mg/dL, or in some people by 4 mg/dL, but I find that for many

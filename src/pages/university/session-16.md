@@ -55,7 +55,7 @@ blood sugar. And the studies that were done showed that 83 looked like it had
 the lowest mortality.
 
 That people who had blood sugars of fasting, in this case it
-was fasting blood sugars or sometimes it was hemoglobin A1Cs and when we
+was fasting blood sugars or sometimes it was hemoglobin A1cs and when we
 translated them to blood sugar we got 83. People who had 83 had the greatest
 longevity. Those who had lower than 83 had greater mortality. Those who had
 higher than 83 had much greater mortality. So the the mortality in the
@@ -63,7 +63,7 @@ general population seems to be optimal at 83. So why should diabetics be looking
 at 100?
 
 Now that takes us to one other situation. The American Diabetes
-Association, as you know, recommends very high blood sugars and high hemoglobin A1Cs
+Association, as you know, recommends very high blood sugars and high hemoglobin A1cs
 for everybody, at least if they're called diabetic. And I had occasion many years
 ago before I became a physician to talk to some of the people who made the rules
 and find out why they were seeking such high blood sugars. 

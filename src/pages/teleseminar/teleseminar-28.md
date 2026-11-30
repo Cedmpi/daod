@@ -180,7 +180,7 @@ For example, if a diabetic goes into a hospital in kidney failure
 and they have a dialysis center, it's likely that the people in the dialysis center
 will give them straight saline for hydration and not give them glucose.
 
-### I am on insulin and cannot lose an ounce. I eat low carb, recently had an A1C of 6.6. What can I do? [short: Cannot lose weight on insulin and low carb?]
+### I am on insulin and cannot lose an ounce. I eat low carb, recently had an A1c of 6.6. What can I do? [short: Cannot lose weight on insulin and low carb?]
 
 Well, first of all, read my book, Diabetes Solution.
 
@@ -200,7 +200,7 @@ recommending low carb and pushing whole grains, fruits, and other high carb food
 So it could be that you should read my books
 and use the kind of low carb diet that we advocate.
 
-### I'm a type 1 very brittle diabetic. I'm a brittle diabetic since I was 12 years old. I'm now 47. A1C is currently 8.1. What should I do? [short: What todo about brittle diabetes and A1C of 8.1?]
+### I'm a type 1 very brittle diabetic. I'm a brittle diabetic since I was 12 years old. I'm now 47. A1c is currently 8.1. What should I do? [short: What todo about brittle diabetes and A1c of 8.1?]
 
 Now, when I hear the term very brittle, I right away challenge it
 because aside from gastroparesis or infections,
@@ -215,7 +215,7 @@ So back to the question.
 So this person is a survivor.
 
 Well, 8.1 is an average blood sugar of about 220 mg/dL.
-And I might point out, don't use the ADA's translation of A1C to blood sugar.
+And I might point out, don't use the ADA's translation of A1c to blood sugar.
 It's not correct.
 
 Anyway, read my book. It tells you how to normalize your blood sugars.
@@ -316,9 +316,9 @@ My guess is if people are experiencing weight gain that they're getting too much
 Remember that most diabetics are getting too much basal insulin.
 Sometimes they're getting twice as much as they really need.
 
-### What prognosis do you foresee for prediabetics who can keep A1C blood sugars under 5 with 80 grams of carbs per day? [short: Prognosis for prediabetics keeping A1C under 5 on 80 grams of carbs?]
+### What prognosis do you foresee for prediabetics who can keep A1c blood sugars under 5 with 80 grams of carbs per day? [short: Prognosis for prediabetics keeping A1c under 5 on 80 grams of carbs?]
 
-Well, I guess this is a person who's eating 80 grams of carbs per day and is keeping his or her A1C under 5.
+Well, I guess this is a person who's eating 80 grams of carbs per day and is keeping his or her A1c under 5.
 
 One wonders how much protein are they getting. Are they depriving themselves of protein?
 Is their muscle mass going down? There are so many questions.
@@ -326,11 +326,11 @@ Is their muscle mass going down? There are so many questions.
 My guess is that it's harder to have steady blood sugars when you're eating a lot of carbohydrates.
 And this is about three times as much as I recommend for the average adult.
 
-It would be interesting to know what sort of... It's one thing to have an A1C under 5.
+It would be interesting to know what sort of... It's one thing to have an A1c under 5.
 I doubt that this person has it. I think they would like to have it.
 But it's also a matter of having blood sugars level.
 
-### I've been a type 1 diabetic for 25 years. My last two A1Cs were 5.6 and 6.1 (6.1 is about an average blood sugar of 144 mg/dL). So I consider myself to be in good control. Over the past two weeks, I've been feeling hypoglycemic symptoms near constantly. My meter blood sugar readings are within the normal range or even elevated to 170 after a meal. I am not sure where to go from here. I feel like I'm going to pass out at any moment. [short: Constant hypoglycemic symptoms despite normal meter readings?]
+### I've been a type 1 diabetic for 25 years. My last two A1cs were 5.6 and 6.1 (6.1 is about an average blood sugar of 144 mg/dL). So I consider myself to be in good control. Over the past two weeks, I've been feeling hypoglycemic symptoms near constantly. My meter blood sugar readings are within the normal range or even elevated to 170 after a meal. I am not sure where to go from here. I feel like I'm going to pass out at any moment. [short: Constant hypoglycemic symptoms despite normal meter readings?]
 
 Well, it could be a lot of things.
 
@@ -353,7 +353,7 @@ which can give the symptoms that you're experiencing.
 I can't think of any other causes. You might want to read my book, Diabetes Solution.
 By the way, I don't get huge royalties from it.
 
-### Late onset type 1, A1C 6.5. That's an average of about 160 mg/dL of blood sugar. Levemir, 8 units at bedtime and 4 units in the morning. Not using bolus yet, so he's not covering his meals with insulin. Please explain how come I get hypo-sporadically only being on basal insulin upon waking and after intense cycling? [short: Why do I get hypoglycemia on basal insulin only?]
+### Late onset type 1, A1c 6.5. That's an average of about 160 mg/dL of blood sugar. Levemir, 8 units at bedtime and 4 units in the morning. Not using bolus yet, so he's not covering his meals with insulin. Please explain how come I get hypo-sporadically only being on basal insulin upon waking and after intense cycling? [short: Why do I get hypoglycemia on basal insulin only?]
 
 Well, first of all, this person is getting twice as much levemir bedtime than in the morning.
 So he may be getting more insulin than he needs
@@ -433,12 +433,12 @@ It could be that you should be on insulin. I don't know.
 A type 1 diabetic who's not getting enough basal insulin might go up after exercise at any time of the day.
 So there's not enough history here to really figure out what's going on.
 
-### Type 1 female for 24 years. A1C since diagnosis never really has reflected blood glucose levels. And it has always been lower than expected, judging from blood sugars. Currently at 4.4% with average blood sugar on the meter 131. What could be the cause of such a low A1C? [short: Why is my A1C so low compared with my blood sugars?]
+### Type 1 female for 24 years. A1c since diagnosis never really has reflected blood glucose levels. And it has always been lower than expected, judging from blood sugars. Currently at 4.4% with average blood sugar on the meter 131. What could be the cause of such a low A1c? [short: Why is my A1c so low compared with my blood sugars?]
 
 Fructosamine, that's another way of measuring average blood sugar. It's a two-week moving average.
-Fructosamine is more reliable and when converted shows a significant discrepancy from A1C.
+Fructosamine is more reliable and when converted shows a significant discrepancy from A1c.
 
-Well, one problem could be using the ADA's formula for converting A1C to blood sugar, which is grossly inaccurate.
+Well, one problem could be using the ADA's formula for converting A1c to blood sugar, which is grossly inaccurate.
 If you look at the formula that's in my book, it was born of an accurate study that was performed a number of years ago.
 So use the formula in my book.
 
@@ -446,9 +446,9 @@ The other thing is you may have an inaccurate blood sugar meter.
 So use the meter that we recommend, which currently is the Freestyle Freedom or Freedom Light.
 
 The last possibility would be if you have some condition that causes slow turnover of red blood cells.
-If they turn over very slowly, the hemoglobin is going to be more glycosylated and you'll have a higher A1C value.
+If they turn over very slowly, the hemoglobin is going to be more glycosylated and you'll have a higher A1c value.
 So you could see your local doctor and ask him to check you for a variety of anemias,
-probably macrocytic anemia, that might artificially cause elevated A1Cs.
+probably macrocytic anemia, that might artificially cause elevated A1cs.
 
 ### I'm a type 2 diabetic on Metformin and gliclazide morning and evening (gliclazide  is a sulfonylurea). No matter what time I take the evening dose, I wake up with a high of 11 millimoles (which is about 200 mg/dL), which I presume is the dawn phenomenon. What would you advise? I next ask my GP to help me improve my blood sugar reading. [short: High morning blood sugar on metformin and gliclazide ?]
 
@@ -686,7 +686,7 @@ And you're wise to have identical meals from one day to the next so that you can
 But it's all trial and error.  
 You might get some help from the people on type one in Facebook.
 
-### Type one, 10-year-old. Most recent A1C was 4.8. Doctors said too many lows in the 70s. And that she will not be able to recognize her low symptoms especially at night and fears nighttime hypo. Doctors suggest reducing Lantus and going to bed above 100. Any thoughts about not feeling low symptoms when you have consistent normal or just below normal levels? [short: Thoughts on not feeling low symptoms at normal levels?]
+### Type one, 10-year-old. Most recent A1c was 4.8. Doctors said too many lows in the 70s. And that she will not be able to recognize her low symptoms especially at night and fears nighttime hypo. Doctors suggest reducing Lantus and going to bed above 100. Any thoughts about not feeling low symptoms when you have consistent normal or just below normal levels? [short: Thoughts on not feeling low symptoms at normal levels?]
 
 Well, 70s are normal for kids.
 

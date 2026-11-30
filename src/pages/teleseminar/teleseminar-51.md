@@ -70,7 +70,7 @@ One thing that you might try, if you can, is to change your parents retroactivel
 your parents, it might work, but it's not guaranteed. I can't think of any other more natural way to
 reverse diabetes.
 
-### I'm 36 year old, late-onset, type 1. I am not on insulin because my endos, in the light of my 5.6 A1C that I got with a minimal carbohydrate, high-protein diet, will not write a script and refuse to acknowledge a methodology for lack of clinical trials. At the same time, strict dietary adherence has continually reduced my blood sugar, so now I consistently get blood sugar readings between 80 and 110 in the morning and after meals. These are my best, most consistent readings since I ever started testing. Is this acceptable for the time being, or would you suggest that I still consider a basal insulin dosage? [short: Should I take basal insulin with type 1 diabetes and A1C 5.6?]
+### I'm 36 year old, late-onset, type 1. I am not on insulin because my endos, in the light of my 5.6 A1c that I got with a minimal carbohydrate, high-protein diet, will not write a script and refuse to acknowledge a methodology for lack of clinical trials. At the same time, strict dietary adherence has continually reduced my blood sugar, so now I consistently get blood sugar readings between 80 and 110 in the morning and after meals. These are my best, most consistent readings since I ever started testing. Is this acceptable for the time being, or would you suggest that I still consider a basal insulin dosage? [short: Should I take basal insulin with type 1 diabetes and A1c 5.6?]
 
 This person's endocrinologist will not allow her to have insulin for type 1 diabetes.
 
@@ -199,30 +199,30 @@ could read the street sign perfectly clearly without my glasses so my vision got
 and somehow I knew it was because of my very high blood sugars because my urine tests were always
 quite high.
 
-### Why is Dexcom's approximation of the A1C with their GMI much higher than it should be? Any light you can shed on this would be greatly appreciated. [short: Decom's A1C approximation incorrect?]
+### Why is Dexcom's approximation of the A1c with their GMI much higher than it should be? Any light you can shed on this would be greatly appreciated. [short: Decom's A1c approximation incorrect?]
 
 Well first of all Dexcom is measuring interstitial fluid blood sugar, not true blood sugar but the
 interstitial fluid blood sugar should lag behind true blood sugar so on average you should come out
 with an average blood sugar that probably is correct.
 
 They also use an undisclosed formula for
-calculating their A1C's and their average blood sugar levels so without knowing how they make the
+calculating their A1c's and their average blood sugar levels so without knowing how they make the
 calculation it's impossible to determine whether there's any accuracy to it.
 
 I would go by your blood sugars they display a chart of what your blood sugars are overnight you
 could use your measured blood sugars from a meter during the day and see what the blood sugars are
 from the Dexcom overnight and get a pretty good idea of what your average blood sugar is. You could
-also get a hemoglobin A1C but that will not tell you about the variability of your blood sugar.
+also get a hemoglobin A1c but that will not tell you about the variability of your blood sugar.
 
-### I've been on your diet and intermittent fasting for over a year yet my A1C is still 5.9. Why is this? What else can I do? [short: A1C not going below 5.9% ?]
+### I've been on your diet and intermittent fasting for over a year yet my A1c is still 5.9. Why is this? What else can I do? [short: A1c not going below 5.9% ?]
 
-Well if your A1C is 5.9 you may be diabetic and diabetics frequently have to do more than just
+Well if your A1c is 5.9 you may be diabetic and diabetics frequently have to do more than just
 follow a low carbohydrate diet and certainly intermittent fasting is not going to cure the diabetes
 so if you're diabetic you may need medication. I suggest you read my book, Diabetes Solution.
 
 ### I'd like to know if a non-diabetic person like me should control her blood sugar by using an blood sugar meter? [short: Should non-diabetic use blood sugar meter?] 
 
-Well first of all you might want to know what your hemoglobin A1C is, what your average blood sugar
+Well first of all you might want to know what your hemoglobin A1c is, what your average blood sugar
 is.
 
 If you're curious about your blood sugars and you're not diabetic you could check them but I don't
@@ -261,7 +261,7 @@ but certainly you could check your blood sugars.
 ### Is there a test for beta cell function?
 
 In the book we mention three tests. One is checking blood sugars, another is measuring the
-hemoglobin A1C and the third is measuring the C-peptide level and all of these are discussed in my
+hemoglobin A1c and the third is measuring the C-peptide level and all of these are discussed in my
 book, Diabetes Solution.
 
 ### Can a type 2 diabetic have non-alcoholic fatty liver disease with a normal liver function panel?
@@ -319,7 +319,7 @@ your weight should come down.
 ### My daughter is 7 years old type 1 diabetic. Her fasting sugars are above 90. When she eats food, sometimes her blood sugar goes beyond 150 after 30 minutes. Please suggest how to prevent the onset of type 1 diabetes. [short: Preventing type 1 diabetes onset?]
 
 Well he says my daughter is 7 years old and a type 1 diabetic. So if she's diabetic, she's
-diabetic. Her A1C is 5.5 currently.
+diabetic. Her A1c is 5.5 currently.
 
 Now diabetic kids, well I should say normal kids, non-diabetic kids tend to run in the 60s and 70s.
 Seven year old, probably around 65 or so.
@@ -338,7 +338,7 @@ But I also suggest you read my book Diabetes Solution and remember that most end
 going to advocate very high carbohydrate intake and also very high blood sugars for kids and of
 course, the repercussions over the long term are horrendous.
 
-### My C peptide value came back 0.6. My A1C is 5.8 (which is an average blood sugar of about 130 mg/dL) and morning glucose about 100. What should be my most important sugar control steps? [short: What steps should I take to control blood sugar?]
+### My C peptide value came back 0.6. My A1c is 5.8 (which is an average blood sugar of about 130 mg/dL) and morning glucose about 100. What should be my most important sugar control steps? [short: What steps should I take to control blood sugar?]
 
 The first would be to read my book Diabetes Solution.  
 The next would be to lower your dietary intake
@@ -423,7 +423,7 @@ The metformin seems to stabilize blood sugars resulting from these pubescent hor
 possibility is to add to the regimen which will be a multi-injection regimen in all likelihood some
 oral metformin, probably the long-acting form.
 
-### My daughter is a Type 1 diabetic for the past 10 years. Her A1C is above 10 for the past 2 to 3 years. Kindly advise on how she can improve her blood sugars on a daily basis. [short: A1C above 10%]
+### My daughter is a Type 1 diabetic for the past 10 years. Her A1c is above 10 for the past 2 to 3 years. Kindly advise on how she can improve her blood sugars on a daily basis. [short: A1c above 10%]
 
 Again, read my book, Diabetes Solution.  
 I can't think of anything else.  

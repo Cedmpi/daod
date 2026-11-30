@@ -47,7 +47,7 @@ to blood sugar, this also showed that macrovascular large blood vessel disease, 
 and strokes also went up in proportion to blood sugar, even at levels that the American
 Diabetes Association considers normal.
 
-The ADA considers an A1C of 6.7 as normal, which is an average blood sugar of approximately
+The ADA considers an A1c of 6.7 as normal, which is an average blood sugar of approximately
 168 mg/dL.
 When you get up into that range, there's a very considerable increase in all of the complications,
 including macrovascular.
@@ -112,7 +112,7 @@ You wouldn't pee as much, and you might rebuild some of the fat and muscle.
 That's just a speculation.  
 I don't know for sure what's really going on.
 
-### I'm a thin, 61 year old female with no diabetes medication, with fasting blood sugars running 100 to 108. I'm following your diet, and my A1C is 5.2. Should I try to convince my doctor to prescribe Metformin to achieve normal blood sugars? [short: Prescribing metformin when A1C is 5.2?]
+### I'm a thin, 61 year old female with no diabetes medication, with fasting blood sugars running 100 to 108. I'm following your diet, and my A1c is 5.2. Should I try to convince my doctor to prescribe Metformin to achieve normal blood sugars? [short: Prescribing metformin when A1c is 5.2?]
 
 
 Well, before we get to her question, right off the bat, we see that she's at the very
@@ -129,7 +129,7 @@ I have no idea, but you should absolutely be checking your blood sugars, and the
 doctor will have more information.
 He should have asked you to do that.
 
-### I'm a type 2 diabetic for more than 23 years. Recently I had a medical appointment with a lipid specialist who said my A1C was 5.7. He said it is too low because the guidelines said it should be between 6.5 and 7.5. My total cholesterol was 4.27 [short: A1C of 5.7% to low?]
+### I'm a type 2 diabetic for more than 23 years. Recently I had a medical appointment with a lipid specialist who said my A1c was 5.7. He said it is too low because the guidelines said it should be between 6.5 and 7.5. My total cholesterol was 4.27 [short: A1c of 5.7% to low?]
 
 Well, I don't know where those guidelines came from.
 Maybe this person lives outside of the USA, but the American Diabetes Association is saying 6.7 is normal,
@@ -439,7 +439,7 @@ Some will be less inaccurate than others but I'm not looking at that level becau
 trying to keep my people at around 83 for most of them.
 When we get down to my favorite blood sugar level, this is the most accurate.
 
-### Why does a long-term type 1 need less insulin? I'm a male type 1 diagnosed 60 years ago at age 16, weight 138 pounds (62.5 kg), A1C 5%. Until four years ago, I required 10 more units per day and I did not find this subject in your book. [short: Long-term type 1 requires less insulin?]
+### Why does a long-term type 1 need less insulin? I'm a male type 1 diagnosed 60 years ago at age 16, weight 138 pounds (62.5 kg), A1c 5%. Until four years ago, I required 10 more units per day and I did not find this subject in your book. [short: Long-term type 1 requires less insulin?]
 
 This is a very valid question because it's not answered in my book and that's the reason for these teleseminars.
 Well, I can only speculate.  
@@ -531,7 +531,7 @@ be able to build muscle mass.
 That's what I usually recommend.  
 You can check it out with your doctor and read my book very carefully.
 
-### A 15 year old son started transitioning to low-carb last week after 6 years of high rocky blood sugars, A1C 7.8. Is it realistic to expect to be in the 80s all the time even after eating? [short: Realistic to have blood sugar in the 80s mg/dL?]
+### A 15 year old son started transitioning to low-carb last week after 6 years of high rocky blood sugars, A1c 7.8. Is it realistic to expect to be in the 80s all the time even after eating? [short: Realistic to have blood sugar in the 80s mg/dL?]
 
 Again, read my book, Diabetes Solution.  
 If he's still making some insulin, which is unlikely after this period of time with such

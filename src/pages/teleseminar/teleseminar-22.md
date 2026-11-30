@@ -93,7 +93,7 @@ Well, if there are, they certainly would not be of value for people who require 
 type 1 diabetics, or severe type 2 diabetics.
 
 There are some very mild type 2 diabetics, in fact, the American Diabetes Association
-might call them pre-diabetics, I would call them diabetics because their A1Cs might be
+might call them pre-diabetics, I would call them diabetics because their A1cs might be
 5.4, 5.5, 5.3, so these pre-diabetics might find certain substances that might lower their
 blood sugars.
 
@@ -111,35 +111,35 @@ a patient.
 And there were no successors to this patient, so I really don't know if there are long-term
 adverse effects and so on.
 
-### Type 2 with an A1C of 5.4 on Metformin, 2,000 milligrams a day, at what point do you think I should stop the Metformin? [short: When should I stop the Metformin?]
+### Type 2 with an A1c of 5.4 on Metformin, 2,000 milligrams a day, at what point do you think I should stop the Metformin? [short: When should I stop the Metformin?]
 
-Well, if your A1C is 5.4, and if normal is say 4.2 to 4.6, I don't think you should stop
+Well, if your A1c is 5.4, and if normal is say 4.2 to 4.6, I don't think you should stop
 the Metformin.
 Maybe it should be increased, well 2,000 milligrams a day is the upper limit if you're taking
 the time-release Metformin, so you might need further medication, or more likely you're
 probably not on a low carbohydrate diet, that will do much more than the Metformin alone,
 so I'd suggest you read my book, Diabetes Solution.
 
-One point I should make, however, about a hemoglobin A1C of 5.4, there are people, there
-are plenty of people, in fact, with A1Cs around 5.3, 5.4, 5.6 even, who have normal blood
+One point I should make, however, about a hemoglobin A1c of 5.4, there are people, there
+are plenty of people, in fact, with A1cs around 5.3, 5.4, 5.6 even, who have normal blood
 sugars around the clock when they measure them with an accurate meter.
 
 I just had two such patients today.
-They both had A1Cs around 5.5, but they never show a blood sugar during the day, or even
+They both had A1cs around 5.5, but they never show a blood sugar during the day, or even
 in the middle of the night, higher than 100, and 5.5, according to the formula I've been
 using for years, is an average blood sugar of about 120.
 
-So clearly the A1C did not reflect their true blood sugars, and there are many factors that
-can affect the A1C other than blood sugar, for example, the age of the red blood cells,
-the older your red blood cells, the higher the A1C.
+So clearly the A1c did not reflect their true blood sugars, and there are many factors that
+can affect the A1c other than blood sugar, for example, the age of the red blood cells,
+the older your red blood cells, the higher the A1c.
 
 We can estimate the age of red blood cells by looking at the mean, at the size of the
 red blood cells, which is reported when you get a blood count, mean cell volume, it means
 the volume of a single cell, and there may be some dietary and medication substances
-that affect A1C but don't affect the blood sugar.
+that affect A1c but don't affect the blood sugar.
 
 There are a number of supplements that prevent glycation of proteins, and all of these will
-lower the A1C without lowering blood sugar.
+lower the A1c without lowering blood sugar.
 
 ### I know I should test more often, but the lancing pain is so bad that I cheat and don't test. Is there any way I can obtain a blood sample to test without pain? [short: Lancing without pain?]
 
@@ -243,7 +243,7 @@ syringe case is a little bulkier than each of the two pre-filled syringes, and I
 want to bulge in my pocket, I put two syringes side by side in the outer jacket pocket, and
 I recommend this very highly.
 
-### To maintain your low A1C, how many times on average do you inject yourself with your low doses of insulin?
+### To maintain your low A1c, how many times on average do you inject yourself with your low doses of insulin?
 
 Well, even though I take Tresiba insulin, where they claim it lasts for 2 days, I
 find that it barely lasts overnight, and I have to take one shot in the morning and one

@@ -94,7 +94,7 @@ again, you can guess on the sources of income of the people who published the st
 I might point out that there was no study of the creation of scar tissue and the usual problems
 associated with insulin pumps.
 
-### Special subject: Higher A1C more frequent incidence of severe hypoglycemia
+### Special subject: Higher A1c more frequent incidence of severe hypoglycemia
 Another article from the December 2019 issue of Diabetes Care, [Incidences of severe hypoglycemia and
 diabetic ketoacidosis and prevalence of microvascular complications stratified by age and glycemic
 control in the US adult population with type 1 diabetes](https://diabetesjournals.org/care/article-abstract/42/12/2220/36257/Incidences-of-Severe-Hypoglycemia-and-Diabetic).
@@ -133,7 +133,7 @@ For diabetic complications, I haven't gotten a full medical history, and so on. 
 educate the large group of listeners, and it's to them that my answers are directed, really.
 
 
-### Type 1 diabetic for 2 years, 40-year-old male, read book, follow regimen, and refuses to prescribe me human insulin, says it increases likelihood of hypos as it stays in system longer than NovoRapid. This person says A1C down to 5.7%. Doctor says A1C should be at least 6.5%. Says a type 1 diabetic should not expect blood sugars to get any better. Won't listen to my reasons for switching to human insulin. Won't believe the research for low-carb diet. First appointment next month, if he still refuses, what can I do? [short: Doctor refuses to prescribe human insulin?]
+### Type 1 diabetic for 2 years, 40-year-old male, read book, follow regimen, and refuses to prescribe me human insulin, says it increases likelihood of hypos as it stays in system longer than NovoRapid. This person says A1c down to 5.7%. Doctor says A1c should be at least 6.5%. Says a type 1 diabetic should not expect blood sugars to get any better. Won't listen to my reasons for switching to human insulin. Won't believe the research for low-carb diet. First appointment next month, if he still refuses, what can I do? [short: Doctor refuses to prescribe human insulin?]
 
 Well, if NovoRapid is the same as NovoLog, that's true.  
 It does last longer, but it's more appropriate for covering,
@@ -304,7 +304,7 @@ type 2s who also use the Dexcom.
 ### What is your thinking on insulin pumps, especially now that pumps such as the Tandem work together with a continuous glucose monitor? [short: Thoughts about insulin pumps?]
 
 Well, if you've heard the early part of my January 2020 discussion, a report on this Tandem monitor
-found that it only [reduced A1Cs from 7.7 to 7.6](https://pmc.ncbi.nlm.nih.gov/articles/PMC6868462/) and if you're using an insulin pump, you're
+found that it only [reduced A1cs from 7.7 to 7.6](https://pmc.ncbi.nlm.nih.gov/articles/PMC6868462/) and if you're using an insulin pump, you're
 eventually going to develop scar tissue that gives unpredictable absorption
 of the insulin doses. So this initial study was only for one year.
 
@@ -419,7 +419,7 @@ There are some hypnotists who can teach auto-hypnosis. There are some hypnotists
 periodically hypnotizing an individual can keep him from smoking and I would imagine that if that
 really works, it could probably keep him from overeating.
 
-### Slim female, 67 years old. My blood sugars run from high 90s to a maximum of 120. A1c is 5.1, up from 4.9 six months ago. Cannot get my family doctor to diagnose me as diabetic. What can be done? [short: Could I be mildly diabetic despite an A1C of 5.1?]
+### Slim female, 67 years old. My blood sugars run from high 90s to a maximum of 120. A1c is 5.1, up from 4.9 six months ago. Cannot get my family doctor to diagnose me as diabetic. What can be done? [short: Could I be mildly diabetic despite an A1c of 5.1?]
 
 First of all, if you're eating a high carbohydrate diet and your A1c is 5.1, that may be expected.
 That may be reasonable. You may possibly not be diabetic.

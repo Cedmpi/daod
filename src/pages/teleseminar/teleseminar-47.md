@@ -137,7 +137,7 @@ candidates for keeping blood sugars down.
 
 And insulin always works, but it has to be used properly, another reason for reading my book.
 
-### What do you tell your patients and how quickly to lower their A1C with relation to retinopathy worsening? [short: Retinopathy worsening when quickly lowering A1C?]
+### What do you tell your patients and how quickly to lower their A1c with relation to retinopathy worsening? [short: Retinopathy worsening when quickly lowering A1c?]
 
 Well, what I tell them relates to a blood test for IGF-1. If IGF-1 is elevated and you already have
 retinopathy, it's been shown that you can make the retinopathy worse if your blood sugar is lowered
@@ -239,7 +239,7 @@ Well, I'd certainly suggest that you speak to your perinatologist. There may be 
 should not be taken during pregnancy or if taken should be kept to very small amounts so talk to
 your perinatologist.
 
-### My cholesterol levels recently showed high HDL and low triglycerides but my endocrinologist is concerned that my HDL is not protective because of my type 1 diabetes. I've been following the dietary recommendations in your book, Diabetes Solution, and now maintain an A1C of 4.9. Should I be concerned about my high HDL? [short: Is high HDL a concern with type 1 diabetes?]
+### My cholesterol levels recently showed high HDL and low triglycerides but my endocrinologist is concerned that my HDL is not protective because of my type 1 diabetes. I've been following the dietary recommendations in your book, Diabetes Solution, and now maintain an A1c of 4.9. Should I be concerned about my high HDL? [short: Is high HDL a concern with type 1 diabetes?]
 
 High HDL is protective and your type 1 diabetes has now in effect been nullified by normal blood
 sugars and in any event, his comment that high DHDL is not protective for diabetes is not supported
@@ -285,7 +285,7 @@ for increasing the incidence of heart attacks. And what would I use instead? One
 you have to know how to use it. So that's another reason for reading my book.
 
 
-### My boyfriend is 75 (well, he's not a boy. Well, he's a boy compared to me). The VA tells him as long as his BG is under 140, he's fine. His last A1C was over 7 (which is an average blood sugar of about 180). He says you must be wrong because his doctor and the internet must be right. I've read your books and believe you. A former friend lost two legs due to diabetes and then died. He didn't believe you either. If the American diabetes people don't agree with you, how can I help my boyfriend understand that his numbers are too high? [short: Helping boyfriend understand that his numbers are too high? ]
+### My boyfriend is 75 (well, he's not a boy. Well, he's a boy compared to me). The VA tells him as long as his BG is under 140, he's fine. His last A1c was over 7 (which is an average blood sugar of about 180). He says you must be wrong because his doctor and the internet must be right. I've read your books and believe you. A former friend lost two legs due to diabetes and then died. He didn't believe you either. If the American diabetes people don't agree with you, how can I help my boyfriend understand that his numbers are too high? [short: Helping boyfriend understand that his numbers are too high? ]
 
 One little trick that you could do is ask him to get an x-ray of his
 ankles. A simple x-ray doesn't have to be a CAT scan or anything like that.
@@ -306,7 +306,7 @@ we don't know about.
 But my guess is coincidence. 
 
 
-### Male 39 years old, diagnosed with type 1 diabetes at age 32, maintained tight control and followed your book with A1Cs in the mid to high 4s. After a period of chronic stress in 2016, I experienced a myriad of symptoms, including low libido, low body temperature, and loss of taste and smell. I have had my testosterone checked numerous times. In each case, total testosterone is high, free testosterone is low, and sex hormone binding globulin is very high. What can cause this and how can I treat it? [short: Low free testosterone?]
+### Male 39 years old, diagnosed with type 1 diabetes at age 32, maintained tight control and followed your book with A1cs in the mid to high 4s. After a period of chronic stress in 2016, I experienced a myriad of symptoms, including low libido, low body temperature, and loss of taste and smell. I have had my testosterone checked numerous times. In each case, total testosterone is high, free testosterone is low, and sex hormone binding globulin is very high. What can cause this and how can I treat it? [short: Low free testosterone?]
 
 Well, the high sex hormone binding globulin can bind testosterone and thereby lower the free testosterone,
 so that jibes with the high total testosterone but low free testosterone.
@@ -344,7 +344,7 @@ fibrinogen and a few others. Lp(a) is very important, and if you're a woman, it 
 
 In my experience, Lp(a) is the most important risk factor you could measure in a bloodstream.
 
-### This person belonged to a large medical plan that had been treating him for many years, and he was getting insulin. He was being treated by one doctor for all this time, and he got his A1C into the normal range, was on a low-carbohydrate diet, and the doctor retired, couldn't be found after his retirement. Two new doctors came in on the case, and they saw his A1C and said he couldn't be diabetic. They would not prescribe insulin for him. Now he wants to know what to do. [short: New doctors won't prescribe insulin]
+### This person belonged to a large medical plan that had been treating him for many years, and he was getting insulin. He was being treated by one doctor for all this time, and he got his A1c into the normal range, was on a low-carbohydrate diet, and the doctor retired, couldn't be found after his retirement. Two new doctors came in on the case, and they saw his A1c and said he couldn't be diabetic. They would not prescribe insulin for him. Now he wants to know what to do. [short: New doctors won't prescribe insulin]
 
 So I said he has to get away from this group and find a kindly family practice physician who would
 listen to him, but he also has a right to his medical records and has to demand that the insurance
@@ -389,7 +389,7 @@ curb the appetite. For others, they might be good for 3 months.
 For others, might be good for a year, and then the excess of appetite returns. But if you're
 treating the appetite continually, bombing receptors for the GLP-1 continually, day and night,
 as the Trulicity does, you really get adapted to it almost instantly, and I've not seen any effect upon appetite of the Trulicity. 
-So its effect on blood sugar is going to be minimal, might affect A1C 3 tenths of a unit or even less.
+So its effect on blood sugar is going to be minimal, might affect A1c 3 tenths of a unit or even less.
 
 ### What is your opinion of Tresiba long-acting insulin? I discovered that compared to 10 units of Toujeo (which is Lantus) 8 units of Tresiba works, and that Tresiba is better for overnight blood sugar control. [short: Tresiba vs Toujeo]
 

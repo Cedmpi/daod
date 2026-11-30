@@ -153,7 +153,7 @@ been successful speaking on this subject on Dr. Bernstein's Diabetes University 
 the near I hope future, but in the meanwhile take a look at these references and show them
 to her.
 
-### Since going on your diet A1C of 5.4, my LDL and cholesterol went up, triglycerides came down and it's my guess that the HDL probably went up. Don't want to go on Crestor.[short: Rising LDL and cholesterol on low carb diet?]
+### Since going on your diet A1c of 5.4, my LDL and cholesterol went up, triglycerides came down and it's my guess that the HDL probably went up. Don't want to go on Crestor.[short: Rising LDL and cholesterol on low carb diet?]
 
 Crestor is one of the drugs that lowers certain cholesterol and LDL.
 
@@ -183,7 +183,7 @@ So one should look at C-reactive protein and other markers of inflammation if yo
 worried about cardiac risk and of course if you want the best possible test would be an
 imaging test to look at your coronary artery calcium score or coronary angiography.
 
-### Type 1, 6 years old, diagnosed two years ago on your program 18 months, we use the Dexcom and still finger stick five to six times a day, thyroid normal but we cannot get her A1C below 5.7%. [short: A1C won't go below 5.7%?]
+### Type 1, 6 years old, diagnosed two years ago on your program 18 months, we use the Dexcom and still finger stick five to six times a day, thyroid normal but we cannot get her A1c below 5.7%. [short: A1c won't go below 5.7%?]
 
 Well the very first thing I would look at would be what meter are you using to check
 your blood sugars and to verify and reset the Dexcom.
@@ -246,7 +246,7 @@ that the parents are going to do what I asked them to do and as I said they feel
 the kids and they'd rather give them the sweets then have them survive.
 So I cannot take that risk I want to be around treating more patients down the road.
 
-### At what A1C level can complications begin and for how long?
+### At what A1c level can complications begin and for how long?
 
 It's a good question but I don't think that there's a simple answer the closest I can
 get to approximating an answer relates to studies we did many years ago long before I became a physician.
@@ -274,7 +274,7 @@ that we studied reversed in a matter of a few months,
 so also certain chemicals you measure in
 the blood like fibrinogen so these early changes apparently probably can happen very rapidly.
 
-How long does it take to go blind it depends how high your A1C, goes how much your blood sugar is varying
+How long does it take to go blind it depends how high your A1c, goes how much your blood sugar is varying
 up and down and so on and so forth so we can't be certain about this
 
 ### Is there a best time to exercise if you're a type 1 diabetic?
@@ -295,10 +295,10 @@ breakfast in the morning because it's convenient and during the week I exercise 
 have a gym at home and that's more convenient during the week.
 
 ### Thoughts on Farxiga for a type 1?
-*What are your thoughts on Farxiga for a type 1 since 1949* wow this person is a survivor had diabetes almost as long as I've had it *with all the complications and an A1C of 8% doctor wants to add it to lower my A1C*
+*What are your thoughts on Farxiga for a type 1 since 1949* wow this person is a survivor had diabetes almost as long as I've had it *with all the complications and an A1c of 8% doctor wants to add it to lower my A1c*
 
 Wow
-well an A1C of 8% is pretty darn high there's no excuse for having that high an A1C I have to think
+well an A1c of 8% is pretty darn high there's no excuse for having that high an A1c I have to think
 for a minute to calculate the average blood sugar it would be about 220 mg/dL.
 
 And the trick it is certainly Farxiga is an SGLT2 inhibitor it lowers the renal threshold for glucose
@@ -419,7 +419,7 @@ you give it with a longer needle in the muscle and it might finish most of its j
 If you give it to cover a meal which is usually unwise,
 but for some people it may be a good idea it can last 6 to 8 hours possibly longer but certainly 6 to 8 hours.
 
-### Type one A1C of 6.6% very thin started your low carb diet and lost 2 kilograms (4.4 pounds) how to best maintain weight on the diet [short: How to best maintain weight on low carb diet?]
+### Type one A1c of 6.6% very thin started your low carb diet and lost 2 kilograms (4.4 pounds) how to best maintain weight on the diet [short: How to best maintain weight on low carb diet?]
 
 Again I suggest you read my book Diabetes Solution.
 
@@ -434,16 +434,16 @@ should know what your blood sugars were before you went on a low carb diet,
 
 because let's say you were running around 200 and now you're running around 150 you might be feeling symptoms of hypoglycemia and that's why you can't concentrate.
 
-### Can a high or low RDW red blood cell distribution with cause a faulty A1C result?
+### Can a high or low RDW red blood cell distribution with cause a faulty A1c result?
 
-Absolutely if you increase the exposure time of red cells to the hemoglobin in the red cells to glucose the hemoglobin will attract more glucose and the hemoglobin A1C which is glycated hemoglobin will go up.
+Absolutely if you increase the exposure time of red cells to the hemoglobin in the red cells to glucose the hemoglobin will attract more glucose and the hemoglobin A1c which is glycated hemoglobin will go up.
 
 Now a wide red blood cell distribution that is red blood cells being bigger than normal, is also referred to as megaloblastic anemia these red cells are not splitting apart reproducing rapidly,
 they're hanging around a long time and they're exposed to glucose for a longer period of time now what causes megaloblastic anemia most common cause is folate deficiency possibly vitamin B12 deficiency.
 
 So there are tests that can be done to measure serum B12 levels folate levels and you can make corrections that will correct the megaloblastic anemia.
 
-It's also possible to have large red cells but have your total hematocrit or your total red cell volume still within the normal range and therefore they don't call it anemia but it's still abnormal enough to raise the A1C.
+It's also possible to have large red cells but have your total hematocrit or your total red cell volume still within the normal range and therefore they don't call it anemia but it's still abnormal enough to raise the A1c.
 
 ### Just got your book does it cover a 2 year old fussy eater just diagnosed?
 
@@ -460,7 +460,7 @@ And I've known a number of patients who are utilizing peritoneal dialysis and we
 
 they feel so exhausted they use the next day to recover and then on the third day they're back on hemodialysis again.
 
-### Type 1 45 years A1C of 6.6% what could be causing angina that gets worse after eating any suggestions [short: Angina that gets worse after eating?]
+### Type 1 45 years A1c of 6.6% what could be causing angina that gets worse after eating any suggestions [short: Angina that gets worse after eating?]
 
 Well angina he's probably experiencing what I experienced from gastroparesis he's getting chest pain in the upper chest upper to mid chest and it's burning and it's caused by gastric reflux
 

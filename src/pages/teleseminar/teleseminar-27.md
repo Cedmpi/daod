@@ -114,20 +114,20 @@ at acting, such as Humalog or maybe Novolog , and that works so fast that you mi
 to take it after a meal.
 But it's so potent that it's hard to get a dose that leads to fine control of blood sugar.
 
-### I have a teenage type 1 girl and borderline type 2 myself, kept in control by low carb diet. How can we use hemoglobin A1C to judge our success over time? What is a good target for type 1s? [short: Using A1C to judge success and a target for type 1s?]
+### I have a teenage type 1 girl and borderline type 2 myself, kept in control by low carb diet. How can we use hemoglobin A1c to judge our success over time? What is a good target for type 1s? [short: Using A1c to judge success and a target for type 1s?]
 
 Well, as I've said for years, what's important is blood sugars.
-That's more important than the hemoglobin A1C because there are certain catches in the
-accuracy or the significance of the A1C.
+That's more important than the hemoglobin A1c because there are certain catches in the
+accuracy or the significance of the A1c.
 
-If you're typical, you might want to have ideally an A1C in the high 4%, like 4.8 or
+If you're typical, you might want to have ideally an A1c in the high 4%, like 4.8 or
 5%.
 
 But I would concentrate on blood sugars.
 
 If you're checking your blood sugars frequently, including in the middle of the night from
 time to time, you'll have a more accurate picture of your blood sugar picture than a
-hemoglobin A1C can give you.
+hemoglobin A1c can give you.
 
 ### What do you recommend for cramps? I'm type 2 on Tresiba, 35 units a day in Glucophage, 2,000 milligrams a day, getting feet and hand cramps since recently starting Tresiba. [short: What do you recommend for cramps?]
 
@@ -205,13 +205,13 @@ like rheumatoid arthritis, but to try to focus on inflammation per se is quite d
 There are many blood markers of inflammation, there are so many that it would be pretty
 expensive to chronically keep track of them all.
 
-### I am comfortably getting my BG to 95, my A1C to 4.9, my daily readings using Dexcom are always between 75 and 130. What are the benefits of lowering my BG to 83 from 95? [short: Benefits of lowering BG from 95 to 83?]
+### I am comfortably getting my BG to 95, my A1c to 4.9, my daily readings using Dexcom are always between 75 and 130. What are the benefits of lowering my BG to 83 from 95? [short: Benefits of lowering BG from 95 to 83?]
 
 As I've said many times, the all-cause death in diabetics goes up with blood sugars, and
 the lowest mortality in several studies appears to be about 83.
 
 Now some studies were based upon fasting blood sugars of 83, some were based upon the hemoglobin
-A1C when corrected to give a blood sugar number, and that's the best I can tell you.
+A1c when corrected to give a blood sugar number, and that's the best I can tell you.
 
 How much does mortality go up between 83 and 95?
 
@@ -272,7 +272,7 @@ who's succeeded repeatedly in getting Medicare to pay for Tresiba insulin.
 It takes an effort, takes finding the right person at Medicare and so on but it probably
 can be done.
 
-### Female 47, Type 1, A1Cs consistently at 5.1% have been on insulin for nine years. Hypothyroid, following your diet rarely experiencing high highs or lows. I switched to Tresiba from Levemir insulin 12 months ago, love the flat lines however since I switched to Tresiba I've been steadily gaining weight about 5 kg despite no change in diet. Have any of your patients had issue with weight gain on Tresiba? I'm considering going back to Levemir along with intensified weight loss efforts. [short: Weight gain on Tresiba?]
+### Female 47, Type 1, A1cs consistently at 5.1% have been on insulin for nine years. Hypothyroid, following your diet rarely experiencing high highs or lows. I switched to Tresiba from Levemir insulin 12 months ago, love the flat lines however since I switched to Tresiba I've been steadily gaining weight about 5 kg despite no change in diet. Have any of your patients had issue with weight gain on Tresiba? I'm considering going back to Levemir along with intensified weight loss efforts. [short: Weight gain on Tresiba?]
 
 Well I've never heard of this.
 
@@ -294,7 +294,7 @@ When you get out of the normal range like all the others loses accuracy.
 So we do have better than 15% but that's only if you keep your blood sugars in the normal
 range.
 
-### Why does Dr. B equate hemoglobin A1C levels of 6% to a blood sugar of 140? Nearly twice his stated good target of 80. When charts I see online equate 6% to only 126. [short: Why equate an A1C of 6% to a blood sugar of 140?]
+### Why does Dr. B equate hemoglobin A1c levels of 6% to a blood sugar of 140? Nearly twice his stated good target of 80. When charts I see online equate 6% to only 126. [short: Why equate an A1c of 6% to a blood sugar of 140?]
 
 The reference that I use which was a very good study is cited in my book Diabetes Solution.
 
@@ -338,7 +338,7 @@ by the lower level doctors in the study who did the actual work.
 
 The big shots at the top of the study, who drew the conclusions, gave an ADA conclusion
 claiming that there were more deaths at lower blood sugars, where indeed there were more
-deaths at higher blood sugars, and the [retraction appeared in the Journal of Diabetes Care](https://diabetesjournals.org/care/article/33/5/983/27086/Epidemiologic-Relationships-Between-A1C-and-All) so
+deaths at higher blood sugars, and the [retraction appeared in the Journal of Diabetes Care](https://diabetesjournals.org/care/article/33/5/983/27086/Epidemiologic-Relationships-Between-A1c-and-All) so
 you could show that to your endo.
 
 Now if he's not willing to believe what he reads, then you probably have to do what so
@@ -438,7 +438,7 @@ since.
 This person, he should read my book and he'll see that we certainly recommend what he's
 recommending or she.
 
-### I was recently diagnosed with prediabetes with an elevated fasting blood sugar of 106. Blood work shows fasting glucose down to 92 and a 5.3% A1C. However, my anion gap is elevated. Should this be concerned, will I develop diabetic ketoacidosis with lower carb intake? [short: Elevated anion gap on a lower carb intake?]
+### I was recently diagnosed with prediabetes with an elevated fasting blood sugar of 106. Blood work shows fasting glucose down to 92 and a 5.3% A1c. However, my anion gap is elevated. Should this be concerned, will I develop diabetic ketoacidosis with lower carb intake? [short: Elevated anion gap on a lower carb intake?]
 
 I don't know why your anion gap is elevated.
 
@@ -528,7 +528,7 @@ So I doubt that this magical answer is going to reverse complications of diabete
 In fact, I've repeatedly said don't look for magical answers.  
 They ain't going to work.
 
-### I lost one of my maxillary teeth to periodontitis before being diagnosed as type 2 with an A1C of 5.8 four months ago. By the way, 5.8 is an average blood sugar of about 132 mg/dL. I follow your methods and maintain blood sugars between 80 and 100. My gum bleeding and gum ache has now stopped. With normal blood sugars, is there a chance my periodontitis can reverse or at least not get any worse? [short: Can periodontitis reverse with normal blood sugars?]
+### I lost one of my maxillary teeth to periodontitis before being diagnosed as type 2 with an A1c of 5.8 four months ago. By the way, 5.8 is an average blood sugar of about 132 mg/dL. I follow your methods and maintain blood sugars between 80 and 100. My gum bleeding and gum ache has now stopped. With normal blood sugars, is there a chance my periodontitis can reverse or at least not get any worse? [short: Can periodontitis reverse with normal blood sugars?]
 
 Well, I would suggest that you see a periodontist once you have an infection, just normalizing
 blood sugars is not necessarily going to cure it.

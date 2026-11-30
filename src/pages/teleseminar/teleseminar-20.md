@@ -87,7 +87,7 @@ he was on a low carbohydrate diet.
 
 Okay, the first question.
 
-### Type 2 diabetic gained 30 pounds (14 kg) since taking insulin. Is there any way possible to get off the insulin and control diabetes with just diet and exercise? My A1C averages 8 to 10 percent. [short: Control diabetes with just diet and exercise?]
+### Type 2 diabetic gained 30 pounds (14 kg) since taking insulin. Is there any way possible to get off the insulin and control diabetes with just diet and exercise? My A1c averages 8 to 10 percent. [short: Control diabetes with just diet and exercise?]
 
 That means average blood sugars of about 220 to 300 mg/dL.
 So I would say that this person first of all should read my book Diabetes Solution.
@@ -122,23 +122,23 @@ It didn't work for me.
 
 Next question.
 
-### Type 1 6-year-old daughter diagnosed two years ago on your diet last one and a half years. Blood sugar on Dexcom 88 to 94 mg/dL. By the way, Dexcom is a continuous blood sugar monitor. But her A1C in the lab has been 5.7 to 6.1%. Have tested her glucometer using your methods and results are good. Thyroid results normal. Could there be another medical condition preventing her from getting an A1C below 5.1%? [short: Condition preventing getting an A1C below 5.1% ?]
+### Type 1 6-year-old daughter diagnosed two years ago on your diet last one and a half years. Blood sugar on Dexcom 88 to 94 mg/dL. By the way, Dexcom is a continuous blood sugar monitor. But her A1c in the lab has been 5.7 to 6.1%. Have tested her glucometer using your methods and results are good. Thyroid results normal. Could there be another medical condition preventing her from getting an A1c below 5.1%? [short: Condition preventing getting an A1c below 5.1% ?]
 
 Okay, there are a number of them.
-First of all, hypothyroidism can cause an artificially high hemoglobin A1C.
+First of all, hypothyroidism can cause an artificially high hemoglobin A1c.
 So you have to check her free T3.
 
 Hemolytic anemia which can be caused by B12 folate deficiencies or an iron deficiency
-can result in an artificially elevated A1C.
+can result in an artificially elevated A1c.
 
 A high hematocrit which is high concentration of red cells in the blood which can occur
-when you're dehydrated so if she's not getting enough fluid the A1C can be artificially elevated.
+when you're dehydrated so if she's not getting enough fluid the A1c can be artificially elevated.
 
 Meaning that prolongs red blood cell age or restricts the division of red blood cells
 as some of the aforementioned.
 
 Also there's another potential problem.
-Different labs do purchase different kits for measuring A1C.
+Different labs do purchase different kits for measuring A1c.
 A kit is a set of chemicals and standard solutions that are used in the measurement process.
 Some kits may give higher values than other kits.
 
@@ -148,7 +148,7 @@ see if you get different results.
 
 So there are all these possibilities and maybe even other ones.
 
-### Does an A1C of 7.5 bring on frozen shoulder, trigger finger and wrist tendonitis?
+### Does an A1c of 7.5 bring on frozen shoulder, trigger finger and wrist tendonitis?
 
 Well 7.5 is an average blood sugar of 200 and certainly at average blood sugars of 200
 you could get glycosylation of collagen and tendons and all of these complications.
@@ -360,7 +360,7 @@ It's not likely to lower your blood sugar more at any point in time.
 In fact, I've found that most people must take a little bit more Tresiba than Levemir
 because it's spread out over a longer period of time.
 
-### 49-year-old female type 1 for 35 years. A1C is 4.9. Following your diet for four months. My immune system is weak. Keep getting the flu and colds. Took flu and pneumonia shots but keep getting sick. Work in hospital. How can I build my system to be stronger? [short: How to build my system to be stronger?]
+### 49-year-old female type 1 for 35 years. A1c is 4.9. Following your diet for four months. My immune system is weak. Keep getting the flu and colds. Took flu and pneumonia shots but keep getting sick. Work in hospital. How can I build my system to be stronger? [short: How to build my system to be stronger?]
 
 So this lady I guess is a survivor.
 
@@ -499,13 +499,13 @@ Dr. Dikeman.
 Low carb is essential for all diabetic children.
 They're not going to do well on a high carb diet and their brains will not do well.
 
-### A survivor of fifty-eight years with gastroparesis, what hemoglobin A1C level could you live with?
+### A survivor of fifty-eight years with gastroparesis, what hemoglobin A1c level could you live with?
 
-I recommend normal A1C's which would be under five percent for everybody when it's possible.
+I recommend normal A1c's which would be under five percent for everybody when it's possible.
 With gastroparesis it may be impossible but you go for the lowest value you can.
 
 I have seen gastroparesis reversed first in myself and also in my patients when we have
-A1C's under five, even maybe at five percent.
+A1c's under five, even maybe at five percent.
 The game plan is to get blood sugars down.
 
 ### Twenty-two year old diagnosed six years ago take twenty-three to twenty-six units of Lantus. Can I reduce this dosage? Not overweight. Would it be more effective to split the dose before bedtime? [short: Reducing or splitting the Lantus dose?]
@@ -617,7 +617,7 @@ urge you to read my book Diabetes Solution because normal blood sugars are essen
 and you want to preserve your beta cells and we know that high blood sugars are toxic to
 beta cells so read the book Diabetes Solution.
 
-### Can you do quite strenuous exercise while taking very small amounts of insulin? Need to get blood sugar down after exercise? Trained for a half marathon and A1C went from 6.1 to 7.1. Dietitian said snack before exercise. [short: Strenuous exercise while taking small amounts of insulin?]
+### Can you do quite strenuous exercise while taking very small amounts of insulin? Need to get blood sugar down after exercise? Trained for a half marathon and A1c went from 6.1 to 7.1. Dietitian said snack before exercise. [short: Strenuous exercise while taking small amounts of insulin?]
 
 Well here's the problem, the dietitian is probably telling you to eat a lot of carbohydrate
 before exercise, that ain't the way to do it.
@@ -710,7 +710,7 @@ But basically the conclusion is that blood glucose is kind of a continuous risk 
 As you rise from 83 and go higher and higher, your risk of complications go up.
 And the complications are coming on a lot faster than what people believe.
 
-For example, damage to the child brain within the current guidelines of A1C is something
+For example, damage to the child brain within the current guidelines of A1c is something
 that's been reported recently in the ADA literature.
 Dr. Bernstein reports a lot on his physical exam which tests for over 100 complications
 of diabetes and he finds them in children who were just recently diagnosed and have
@@ -901,7 +901,7 @@ Powerful parenting is leadership.
 And my wife does the same, and his little brother does the same.
 
 And I think if you do it all together as a family, and you keep feeding your kid delicious
-nutritious foods, and he keeps seeing the flat lines on the CGM and the normal A1Cs,
+nutritious foods, and he keeps seeing the flat lines on the CGM and the normal A1cs,
 it's very unlikely that they're going to go back to the high carb, unhealthy foods, roller
 coaster blood sugars, and eventually develop diabetic complications.  
 That's it.

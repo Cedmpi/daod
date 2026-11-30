@@ -92,7 +92,7 @@ These people who may have blood sugars that are one and a half times normal freq
 autonomic neuropathy and autonomic neuropathy can cause things, problems such as gastroparesis.
 
 I've actually found type 1 and type 2 diabetics, people whom I diagnosed as diabetic, let's say they
-had an A1C of 6.3 or 6.4, the ADA would say they're not diabetic and they already have autonomic
+had an A1c of 6.3 or 6.4, the ADA would say they're not diabetic and they already have autonomic
 neuropathy and even gastroparesis.
 
 This is an article from the ADA Journal of Diabetes Care that actually reiterates what I've
@@ -201,14 +201,14 @@ committing suicide.
 
 So he had an implant that didn't work.
 
-### I had gestational diabetes. I worry my children will have higher risk of developing diabetes. I started to use a low-carb diet for them and thought about A1C tests every year, but not sure at what age is the best to start testing it. [short: Testing children after gestational diabetes?]
+### I had gestational diabetes. I worry my children will have higher risk of developing diabetes. I started to use a low-carb diet for them and thought about A1c tests every year, but not sure at what age is the best to start testing it. [short: Testing children after gestational diabetes?]
 
-Well, I actually do recommend that you test your children for A1C if you're a type 1 diabetic, but I
+Well, I actually do recommend that you test your children for A1c if you're a type 1 diabetic, but I
 don't recommend that you go sticking, doing venipultures on little kids just to get this one test.
 
 Usually pediatricians draw blood once a year and do a lot of tests.
 
-The thing to do is to ask the pediatrician to add a hemoglobin A1C to his test whenever he draws
+The thing to do is to ask the pediatrician to add a hemoglobin A1c to his test whenever he draws
 blood on each of your children.
 
 That way you don't have to torment them with really unnecessary sticks.
@@ -347,9 +347,9 @@ you need from reading my book.
 He's not going to know what to do in all likelihood.  
 You're going to have to figure it out by reading the book.
 
-### I'm a 49 year old female with type 1 for 25 years. [short: A1C 9.5% after 25 years with type 1]
+### I'm a 49 year old female with type 1 for 25 years. [short: A1c 9.5% after 25 years with type 1]
 
-This lady is a survivor, A1C9.5. That's indeed a problem.
+This lady is a survivor, A1c9.5. That's indeed a problem.
 
 That's an average blood sugar of about 280 mg/dL.
 

@@ -33,7 +33,7 @@ and will prohibit ties.
 
 Okay, now we'll get down with the first question.
 
-### Type 2 diabetes for more than 15 years, now 66 years old. I decided to check my A1C, (which was 20.8, which is, according to my calculations, over 700 mg/dL, which is pretty darn high). How do I correct the insulin resistance and increase my insulin sensitivity without taking any medication? [short: How can I correct insulin resistance without medication?]
+### Type 2 diabetes for more than 15 years, now 66 years old. I decided to check my A1c, (which was 20.8, which is, according to my calculations, over 700 mg/dL, which is pretty darn high). How do I correct the insulin resistance and increase my insulin sensitivity without taking any medication? [short: How can I correct insulin resistance without medication?]
 
 With that high of blood sugar, you're probably a type 1 diabetic by now. Unless you've been eating
 sweets all day long, it's very hard for type 2 to get up to 700 mg/dL. So I
@@ -353,13 +353,13 @@ It should be possible to get Glucophage from other countries. I know there are s
 Canada that will ship overseas, and you could look around on the internet. What it will cost you, I
 don't know.
 
-### In your opinion, what is the safe A1C range to avoid having diabetes-related complications in the future? [short: What is a safe A1C range?]
+### In your opinion, what is the safe A1c range to avoid having diabetes-related complications in the future? [short: What is a safe A1c range?]
 
 I would say normal range, and that would be probably 4.2 to 4.6%. You have that for a lifetime, and
 I certainly would not expect you to get any diabetic complications.
 
-Now it happens that, as I explained on a prior video, that the A1C recommendations used by the
-American Diabetes Association and their formulas for converting A1C to average blood sugar are
+Now it happens that, as I explained on a prior video, that the A1c recommendations used by the
+American Diabetes Association and their formulas for converting A1c to average blood sugar are
 erroneous. I went into the story on a prior video of how this became erroneous. It had something to
 do with money, but it's a long story.
 
@@ -416,7 +416,7 @@ have to do it over again. So that's what I would recommend. At least give it a t
 
 But he should be on a very low-carb diet as we said to the other listeners or viewers.
 
-### My A1C is 4.5%. Last month it was 4.4%. Thanks to you, but my uric acid is 8.1%, last month 7.2%. I weigh 64 kilograms (which is 141 pounds). 28 years old, drink 2 liters of fluid daily and that would be about 2 quarts. Type 1 diabetic. Have not had gout attack yet. What's your suggestion? [short: What should I do about high uric acid?]
+### My A1c is 4.5%. Last month it was 4.4%. Thanks to you, but my uric acid is 8.1%, last month 7.2%. I weigh 64 kilograms (which is 141 pounds). 28 years old, drink 2 liters of fluid daily and that would be about 2 quarts. Type 1 diabetic. Have not had gout attack yet. What's your suggestion? [short: What should I do about high uric acid?]
 
 Well, first of all, for some in your size, 2 liters of water a day is a bit too little and
 especially if you're in a warm climate. So I would up to 2.5 to 3 liters a day and see what happens

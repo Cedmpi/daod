@@ -300,7 +300,7 @@ if you have gastroparesis.
 So, there are many
 reasons to check at different times and that's why you should read the book.
 
-### Pre-diabetic with an A1C of 6.0. I just started following your diet and I feel more tired. I stopped all fruits. Your thoughts? [short: Pre-diabetic feeling tired]
+### Pre-diabetic with an A1c of 6.0. I just started following your diet and I feel more tired. I stopped all fruits. Your thoughts? [short: Pre-diabetic feeling tired]
 
 Well, first of all, I would check my blood sugar when I feel
 tired because we frequently find that when blood sugar is lowered from a high value to a less high
@@ -308,8 +308,8 @@ value, people feel hypoglycemic and one of the signs of hypoglycemia is fatigue.
 
 Now, I've found
 much more drop in blood sugar from diet than from any of the oral agents. So, a person may be
-walking around with a high A1C. So, we've seen people with A1C's of 11 come down to
-an A1C of 7 just by a low carbohydrate diet and then it takes medications to do the rest of the
+walking around with a high A1c. So, we've seen people with A1c's of 11 come down to
+an A1c of 7 just by a low carbohydrate diet and then it takes medications to do the rest of the
 job to get them down to say 4.2 to 4.6.
 
 So, just a big drop in average blood sugar can make you feel
@@ -323,7 +323,7 @@ between the time you feel tired and you don't feel tired
 and read my book.
 
 ### Why does Metformin make me hungry? 
-*I have been a diet controlled diabetic for years with A1C under 7. At 6.8 I decided to try metformin. My fasting blood sugar went from 156 to 146 but it made me very hungry and I gained 10 pounds. My endocrinologist told me to stop the metformin. Now my fasting sugar is 170 to 200. How could this be?*
+*I have been a diet controlled diabetic for years with A1c under 7. At 6.8 I decided to try metformin. My fasting blood sugar went from 156 to 146 but it made me very hungry and I gained 10 pounds. My endocrinologist told me to stop the metformin. Now my fasting sugar is 170 to 200. How could this be?*
 
 Well, I'd have to see much tighter details of your history but one problem that I see from
 the very beginning is that you are using metformin instead of Glucophage and as I've said over and
@@ -369,8 +369,8 @@ I would much rather use insulin than Invokana.
 
 Trulicity, and I've discussed this in other teleseminars,
 Trulicity is a GLP-1 agonist that supposedly works continually for a week.
-Now, I only use GLP-1 agonists to control appetite. Their effect on blood sugar and A1C
-is very small. Depending upon the study that you look at, it might affect A1C
+Now, I only use GLP-1 agonists to control appetite. Their effect on blood sugar and A1c
+is very small. Depending upon the study that you look at, it might affect A1c
 from 0.1% to 0.3%, which is very little effect upon blood sugar.
 
 But it can affect carbohydrate
@@ -423,10 +423,10 @@ it gets approved by the FDA as if it's going to be a magical solution.
 
 ### Does your regimen for Levemir apply to the Tresiba?
 
-*I'm an LADA (Latent Autoimmune Diabetes). Diagnosed 2011 at age 42. Currently using an insulin pump with your regimen, achieving 4.8 to 5.2 A1Cs. I just convinced my endo to prescribe regular insulin and Tresiba. Does your regimen for Levemir apply to the Tresiba?*
+*I'm an LADA (Latent Autoimmune Diabetes). Diagnosed 2011 at age 42. Currently using an insulin pump with your regimen, achieving 4.8 to 5.2 A1cs. I just convinced my endo to prescribe regular insulin and Tresiba. Does your regimen for Levemir apply to the Tresiba?*
 
 Well, if you're using an insulin pump, you're clearly not
-using my regimen. Let's see what's happening. Achieving 4.8 to 5.2 A1Cs. Well, that's pretty
+using my regimen. Let's see what's happening. Achieving 4.8 to 5.2 A1cs. Well, that's pretty
 amazing. I just convinced my endo to prescribe regular insulin and Tresiba.
 
 *My question is,
@@ -561,7 +561,7 @@ discussed.
 
 ### Developed carpal tunnel in my right hand and that my feet don't sweat
 
-*Last year I was diagnosed with LADA, A1C of 13. I'm now down to 5.5. I noticed that I developed carpal tunnel in my right hand and that my feet don't sweat. As I move my A1C lower against doctor's orders, is there a good chance my feet will recover and hands stop tingling or do I have to just accept what is done?*
+*Last year I was diagnosed with LADA, A1c of 13. I'm now down to 5.5. I noticed that I developed carpal tunnel in my right hand and that my feet don't sweat. As I move my A1c lower against doctor's orders, is there a good chance my feet will recover and hands stop tingling or do I have to just accept what is done?*
 
 Lower blood sugars will reverse neuropathies that's the
 foot problem. They will not reverse carpal tunnel syndrome which is due to glycation of

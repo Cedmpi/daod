@@ -387,8 +387,8 @@ making.
 And if it's well below the middle of normal, you are probably not making enough insulin.
 But that test is very much dependent upon what you ate recently.
 
-You should also check the hemoglobin A1C.
-And the normal value for hemoglobin A1C is somewhere between 4.2 and 4.6.
+You should also check the hemoglobin A1c.
+And the normal value for hemoglobin A1c is somewhere between 4.2 and 4.6.
 And the higher it is above that, the more impaired is your glucose tolerance.
 
 ### Newly diagnosed type 2, lost 12 kilograms, taking 1,000 milligrams of metformin twice daily. Still having fasting blood sugars between 100 and 110, and two hours after meals 110 to 150. Cannot exercise due to long hours at desk job and osteoarthritis. Should I start insulin to let my pancreas rest and recover? [short: Newly diagnosed type 2, cannot exercise?]

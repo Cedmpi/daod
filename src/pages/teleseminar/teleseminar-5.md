@@ -34,7 +34,7 @@ Medical Journal 2010, number 103, pages 265 to 267.
 
 Okay, now we're going to go for today's questions.
 
-### Type one with a A1C of 6.6 for two years. What is the best test to see if I have any heart damage besides a stress test? [short: Best test for heart damage]
+### Type one with a A1c of 6.6 for two years. What is the best test to see if I have any heart damage besides a stress test? [short: Best test for heart damage]
 The best
 test I've told you before on these seminars is a coronary artery calcium score plus a CT angiogram
 plus coronary artery density, calcium density. The high density calcium in the coronary arteries
@@ -45,9 +45,9 @@ coronary arteries.
 
 Next question.
 
-### In your conferences, you often quote A1C to glucose, milligram per deciliter readings, but your conversion differs significantly from those I find online. Why are your glucose averages so much higher than the reference that I've been seeing online? [short: A1C to glucose conversion]
+### In your conferences, you often quote A1c to glucose, milligram per deciliter readings, but your conversion differs significantly from those I find online. Why are your glucose averages so much higher than the reference that I've been seeing online? [short: A1c to glucose conversion]
 
-What this person is talking about is the conversion of A1C readings
+What this person is talking about is the conversion of A1c readings
 to blood sugar readings. Well,
 I've explained this before. I'll do it again. A deal was made between a couple of doctors and the
 company that makes the lowest reading blood sugar monitor on the market. It also is the one with
@@ -58,9 +58,9 @@ sugar readings that were secured were not very accurate.
 
 In fact, they were way off, and they
 tended to read quite low. Yet, the American Diabetes Association accepted these readings
-for blood sugar, which were then correlated with A1C readings for various patients. So, the ADA, of
-course, likes to show low blood sugars for their A1C readings because they've been recommending very
-high A1C readings. That's the story.
+for blood sugar, which were then correlated with A1c readings for various patients. So, the ADA, of
+course, likes to show low blood sugars for their A1c readings because they've been recommending very
+high A1c readings. That's the story.
 
 I'm not going to give you the names of the physicians who are
 involved, but you can look them up if you're very careful. And I'm not going to tell you the name
@@ -68,7 +68,7 @@ of the meter that was so inaccurate, but you can look that up if you're that int
 By the way, the study that we used is mentioned in my book, Diabetes Solution. It was actually
 published in the journal Diabetes Care, and in those days, the people who did the study got
 accurate results. And they matched, at least for blood sugars near 100, they matched the results
-that I had gotten for A1Cs when I looked at many patients.
+that I had gotten for A1cs when I looked at many patients.
 
 ### Nutrition for dummies
 
@@ -285,8 +285,8 @@ with gastroparesis and if it's very severe, it might require surgery, which is r
 It doesn't have direct effect on diabetes, but a large diaphragmatic hernia can affect digestion
 and a small diaphragmatic hernia can have small effect on digestion.
 
-### How reliable and accurate is the A1C in measuring average blood sugar control?
-When I do a fructosamine test, it seems to indicate much higher results than the A1C
+### How reliable and accurate is the A1c in measuring average blood sugar control?
+When I do a fructosamine test, it seems to indicate much higher results than the A1c
 and my daily blood sugars indicate. What should I follow? Well, to me, the fructosamine test
 has only one application that I could think of.
 
@@ -303,9 +303,9 @@ measure that should be used week by week for type 1 diabetics who are not pregna
 There is no
 number that you could look up for what blood sugar the fructosamine corresponds to,
 go by the numbers that you get on your meter, assuming you're using an accurate meter.
-The only time your blood sugar meter should show a discrepancy from the hemoglobin A1C
+The only time your blood sugar meter should show a discrepancy from the hemoglobin A1c
 would be if you're not getting blood sugars during the middle of the night. Your blood sugars at
-night might be different than they are during the day, and that, of course, could affect the A1C
+night might be different than they are during the day, and that, of course, could affect the A1c
 reading, but going after fructosamine, if you're not pregnant, to me doesn't make any sense.
 
 ### Low-carb diet and depression
@@ -352,7 +352,7 @@ microbiome are probably fabricating stories.
 
 ### Why do I get different readings of 103 on my right hand and 130 on my left hand?
 Well, first of all, it depends what meter you use. If you use the meter that I was talking
-about earlier that was used to determine the current ADA hemoglobin A1C recommendations,
+about earlier that was used to determine the current ADA hemoglobin A1c recommendations,
 that meter can give you 80 in one hand and 150 in the other hand immediately thereafter.
 
 That's how inaccurate I found it to be and variable. So it really depends on the meter.
@@ -443,7 +443,7 @@ when I train them.
 ### Bodybuilding exercise
 *You talk about the benefits of bodybuilding exercise there are reports of
 studies that have shown this kind of exercise along with creatine supplementation can significantly
-reduce A1C when compared to exercise alone is this your opinion also?*
+reduce A1c when compared to exercise alone is this your opinion also?*
 
 I've never tried it.
 I've had occasional patients who did try it and they didn't see a difference what I read
@@ -463,7 +463,7 @@ who had a cookie store in the ground floor of her apartment building and she wou
 off there and eat cookies and her blood sugar go sky high and if she took vanadyl sulfate it didn't
 go as high,
 
-in fact her A1C's were the best I had seen in her with the vanadyl sulfate
+in fact her A1c's were the best I had seen in her with the vanadyl sulfate
 now there are two problems vanadyl sulfate is packaged differently by different suppliers
 and even from the same supplier you have no evidence that you're getting the same amount
 in every capsule or in every bottle so there's no guaranteed consistency of it

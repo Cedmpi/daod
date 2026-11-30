@@ -240,7 +240,7 @@ if they keep their blood sugars normal.
 
 Now, next question.
 
-### Type 2 diabetic, A1C is 5%. After losing 60 pounds, I suffer from chronic hypoglycemia with blood sugar sometimes 60 mg/dL or less with symptoms. The low blood sugar happens when I exercise and even when I do not exercise. Why is my blood sugar always too low? [short: Chronic hypoglycemia after weight loss]
+### Type 2 diabetic, A1c is 5%. After losing 60 pounds, I suffer from chronic hypoglycemia with blood sugar sometimes 60 mg/dL or less with symptoms. The low blood sugar happens when I exercise and even when I do not exercise. Why is my blood sugar always too low? [short: Chronic hypoglycemia after weight loss]
 
 Well, there are several possible answers to this.
 One is if you're taking medications.
@@ -305,9 +305,9 @@ There's also Cisapride, which you get from Canada, which may also work or help.
 
 Next question.
 
-### Formula for converting A1C to blood sugar [short: A1C to blood sugar conversion]
+### Formula for converting A1c to blood sugar [short: A1c to blood sugar conversion]
 
-Dr. Bernstein's formula for converting A1C to blood sugar,and he gives not my formula,
+Dr. Bernstein's formula for converting A1c to blood sugar,and he gives not my formula,
 but a formula that was scientifically developed by a research team about 15 or so years ago,
 and it was published in Diabetes Care, and I use that formula, it's not mine, I use it.
 According to the ADA, the formula is, and he gives the ADA formula, why such wide discrepancy?
@@ -318,7 +318,7 @@ that ran chronically low to support their research.
 
 The drug company paid the investigators a very large sum of money to use their meter.
 The net result was that they got a lot of low blood sugars lower than they really were,
-and they measured the A1C's, and for example, they'd say that an A1C of 7 might be 140,
+and they measured the A1c's, and for example, they'd say that an A1c of 7 might be 140,
 where in reality a 7 might correspond to an average blood sugar of 180.
 
 So where'd they get the 140 from? From the meter that reads too low.
@@ -408,7 +408,7 @@ And I don't know if there have been studies separating the overweight situation 
 So there are two possibilities.  
 But it is related to diabetes.  
 
-### I'm 35 years old planning to get pregnant. A1C is 6.7%.
+### I'm 35 years old planning to get pregnant. A1c is 6.7%.
 
 So right off the bat, we know that that's too high for pregnancy.
 It's an average blood sugar of about 168 or thereabouts.
@@ -461,9 +461,9 @@ and I'd recommend the chapter on gastroparesis in my book, Diabetes Solution.
 
 Next question.
 
-### 62-year-old female type 2, A1C 6.1. When my blood sugar is 85, I get confused and shaky. Is this related to low adrenal function or something else? [short: Hypoglycemia symptoms at normal BG]
+### 62-year-old female type 2, A1c 6.1. When my blood sugar is 85, I get confused and shaky. Is this related to low adrenal function or something else? [short: Hypoglycemia symptoms at normal BG]
 
-Well, if your A1C is 6.1, your average blood sugar is about 144.
+Well, if your A1c is 6.1, your average blood sugar is about 144.
 So when you're 85, your blood sugar is way below what it usually is.
 And what happens to me when my blood sugar is way below what it usually is?
 I get shaky and confused and feel hypoglycemic.
@@ -587,7 +587,7 @@ Next question.
 
 ### Type 1 since 1950 [short: Folliculitis and diabetes]
 Type 1 since 1950 so that's four years less than me, so this person is really a survivor.
-Okay, usual A1Cs are from 6.6 to 6.9, so let's say that he averages 6.7.
+Okay, usual A1cs are from 6.6 to 6.9, so let's say that he averages 6.7.
 That would be an average blood sugar of 168, more or less, which is double normal.
 
 *I have perforating folliculitis on my scalp. The doctor said that this is a complication of diabetes and it's very difficult to treat.

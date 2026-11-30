@@ -194,7 +194,7 @@ you take enough to bring you up to the normal range for selenium.
 
 Next question,
 
-### The A1C test can be the same for two different people because it is just an average over, (this person says 90 days, I would say 120 days). It does not show you the spikes which can be harmful. Is there a better test? [short: A1C test does not show glucose spikes?]
+### The A1c test can be the same for two different people because it is just an average over, (this person says 90 days, I would say 120 days). It does not show you the spikes which can be harmful. Is there a better test? [short: A1c test does not show glucose spikes?]
 
 Yes, the best test is blood sugar self-monitoring.
 You could supplement that with continuous glucose monitoring which has potential errors
@@ -453,14 +453,14 @@ we recommend in my book and also low carbohydrate diet.
 
 well those who are diagnosed with prediabetes frequently have diabetes.
 
-For example they'll say that someone with an A1C of 5.9 is prediabetic, well that's
+For example they'll say that someone with an A1c of 5.9 is prediabetic, well that's
 an average blood sugar, an average of 136 mg/dL.
 
 To me as a physician I would treat that patient as if you were diabetic and I would do whatever
-is necessary to get his A1C down and to get his blood sugars all around 83 mg/dL if it's an adult.
+is necessary to get his A1c down and to get his blood sugars all around 83 mg/dL if it's an adult.
 
 Now if they're prediabetic based upon genetics that is they have family who are diabetic
-or the patient is overweight or physically inactive if there are other reasons than A1C
+or the patient is overweight or physically inactive if there are other reasons than A1c
 and blood sugar for calling him prediabetic then I'd recommend diet, exercise if necessary
 weight loss and even there's always the possibility of even using things like Glucophage XR which
 lowers insulin resistance and can facilitate weight loss also for some people reduces appetite.
@@ -505,7 +505,7 @@ So I have not treated any type 2 diabetics and made their diabetes go away.
 By the time they come to see me they usually have been diabetic for long enough to cause
 a lot of beta cell burnout.
 
-### I'm 70 female with type 2 diabetes A1C 4.9 and on your diet for 4 years. When I restrict carbohydrates to the level you recommend I lose weight. My total weight is 120 (54 kg) I go down to 114 (51.6 kg). Doctor encourages me to eat more protein but I already eat so much protein that I lose my appetite and skip meals. Do you have any suggestions other than eating more protein? I'm getting discouraged. [short: Gaining more weight other than eating more protein?]
+### I'm 70 female with type 2 diabetes A1c 4.9 and on your diet for 4 years. When I restrict carbohydrates to the level you recommend I lose weight. My total weight is 120 (54 kg) I go down to 114 (51.6 kg). Doctor encourages me to eat more protein but I already eat so much protein that I lose my appetite and skip meals. Do you have any suggestions other than eating more protein? I'm getting discouraged. [short: Gaining more weight other than eating more protein?]
 
 Well what I suggest is what your doctor suggested but you could make it easier by having protein
 shakes.

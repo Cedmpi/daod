@@ -91,9 +91,9 @@ So you cannot get away without doing finger sticks. It's absolutely essential.
 
 Okay, now we'll go to the first question.
 
-### Type 1 diabetic, no nerve damage in my feet. I eat 45 to 50 grams of carbohydrate daily. My A1C is 5.5%. I get itchy skin. What can I do that will help this? [short: What can I do about itchy skin?]
+### Type 1 diabetic, no nerve damage in my feet. I eat 45 to 50 grams of carbohydrate daily. My A1c is 5.5%. I get itchy skin. What can I do that will help this? [short: What can I do about itchy skin?]
 
-Well, right away I advise him to cut back on the carb to 30 grams and lower his A1C a little bit.
+Well, right away I advise him to cut back on the carb to 30 grams and lower his A1c a little bit.
 
 My guess here is that like 98% of diabetics, you probably have psoriasis. It's only recently that
 physicians have been advised that people with psoriasis have a high incidence of diabetes and people
@@ -148,14 +148,14 @@ untreated but even when I got my thyroid treated when my blood sugars were jumpi
 I was chronically tired. I was always exhausted so diabetes can be associated with another its
 own form of chronic fatigue.
 
-### I told my endo I want to get my A1C down to 5. She replied if I achieved this she would know I was having a lot of hypo's which would put my driver's license in jeopardy. How do I handle this attitude? [short: How do I handle my endo's objection to a low A1C?]
+### I told my endo I want to get my A1c down to 5. She replied if I achieved this she would know I was having a lot of hypo's which would put my driver's license in jeopardy. How do I handle this attitude? [short: How do I handle my endo's objection to a low A1c?]
 
 Well I get these questions every month and I'm tempted out of my promise to the listeners not to
 answer it but I feel so sympathetic to this and it's just so prominent like universal that endos
 don't want to see normal blood sugars.
 
 If you search the internet you'll find several articles I believe there are three out there that
-point out that low A1C's are associated with less hyperglycemia not more hyperglycemia. And if
+point out that low A1c's are associated with less hyperglycemia not more hyperglycemia. And if
 you cannot persuade your endo you do what so many other people have done you find a kindly family
 practice physician who will listen to logic and cooperate with the prescriptions you need. As I've
 said many people have done this.
@@ -252,8 +252,8 @@ really had elevated blood sugars for much longer and have developed gastroparesi
 
 I've seen people who are not diagnosed diabetic who had symptoms of gastroparesis like
 gastroesophageal reflux when they lie down at night and I've checked them for a done an RR study on
-them and found that they had severe autonomic neuropathy and their A1C were slightly elevated, maybe
-5.4 to 5.6. So just a slight elevation of hemoglobin A1C for 10 years appears to be able to cause
+them and found that they had severe autonomic neuropathy and their A1c were slightly elevated, maybe
+5.4 to 5.6. So just a slight elevation of hemoglobin A1c for 10 years appears to be able to cause
 gastroparesis.
 
 So number one, if you can possibly get an RR study done, do that. I wrote an article on that, I
@@ -268,7 +268,7 @@ gastroparesis like motilium or zofran and see if the blood sugars become more pr
 sign of gastroparesis is low blood sugar after the evening meal, but then a high blood sugar the
 next morning.
 
-### Under care by the U.S. Veterans Administration, hemoglobin A1C was 8 to 9. Your book has given me new hope. Last A1C was 5.8. I just have trouble with bolus regular insulin. It hangs around for up to nine hours and sneaks up and causes problems. [short: Why does regular insulin last so long?]
+### Under care by the U.S. Veterans Administration, hemoglobin A1c was 8 to 9. Your book has given me new hope. Last A1c was 5.8. I just have trouble with bolus regular insulin. It hangs around for up to nine hours and sneaks up and causes problems. [short: Why does regular insulin last so long?]
 
 Well, we find that for people who are overweight, who have a lot of fat near the injection site, the
 regular seems to last longer.
@@ -365,7 +365,7 @@ blood sugars or dehydration.
 To my knowledge, no. In fact, I've had protests from patients in Toronto saying that their
 endocrinologists object to normal blood sugars and low carbohydrate diet.
 
-### A 43-year-old male raised as a strict lacto-vegetarian due to Brahmin religion. Recently diagnosed type 2 diabetic A1C 9.0. I've managed to reduce it to 6.6 with the diet restrictions and exercise, but I'm feeling tired most of the time. I'm on metformin, 500 mg delayed release, two of them every night, and atorvastatin, that's for cholesterol. If I eat salad, I am passing the salad as is and get very gassy. I am passing the metformin tablet as is as well. What test treatments available to fix my digestion issues? How should I start eating food that is not carbohydrate and is able to be digested by my body? Do I have to start eating non-vegetarian food to get enough protein? Apart from religious and familiar concerns, it's something I've never done. [short: Getting enough protein as lacto-vegetarian?]
+### A 43-year-old male raised as a strict lacto-vegetarian due to Brahmin religion. Recently diagnosed type 2 diabetic A1c 9.0. I've managed to reduce it to 6.6 with the diet restrictions and exercise, but I'm feeling tired most of the time. I'm on metformin, 500 mg delayed release, two of them every night, and atorvastatin, that's for cholesterol. If I eat salad, I am passing the salad as is and get very gassy. I am passing the metformin tablet as is as well. What test treatments available to fix my digestion issues? How should I start eating food that is not carbohydrate and is able to be digested by my body? Do I have to start eating non-vegetarian food to get enough protein? Apart from religious and familiar concerns, it's something I've never done. [short: Getting enough protein as lacto-vegetarian?]
 
 Okay, first of all, the most logical, the most likely cause of your problem is the metformin.
 There's a very high incidence of diarrhea with metformin. It can irritate certain cells in the
@@ -398,7 +398,7 @@ range. As it goes above 120 or so, it becomes more and more inaccurate.
 So you might want to try the meter that we recommend and if you're really going low most of the
 time, you would probably be wise to eat small protein snacks all day long.
 
-### I've been eating a low carb diet for the most part for a year. My A1C has gone from 5.9 to 5.3. Fasting blood sugar is usually 100 plus or minus 5. Why so high? I have been losing weight but I'm still around 60 to 70 pounds (27 - 31 kg) overweight. I am a 70 year old woman. [short: Why is my fasting blood sugar still high?]
+### I've been eating a low carb diet for the most part for a year. My A1c has gone from 5.9 to 5.3. Fasting blood sugar is usually 100 plus or minus 5. Why so high? I have been losing weight but I'm still around 60 to 70 pounds (27 - 31 kg) overweight. I am a 70 year old woman. [short: Why is my fasting blood sugar still high?]
 
 Well, I hate to disappoint you but it looks like you have diabetes and people with diabetes have
 elevated blood sugars unless they do everything that's necessary to normalize the blood sugar. So it
@@ -452,20 +452,20 @@ mentioning.
 So, if your blood sugars remain around 83 mg/dL for four hours after you consume this, great. As Yogi
 Berra told me, what works, works.
 
-### I'm a 28-year-old male with LADA, and a total A1C of 5.7%. Last summer, fasting blood sugars no more than 90 mg/dL and elevated post-meal blood sugars up to 210. After starting a low-carb diet, my A1C dropped to 5.0, but now my A1C increased to 5.4 and my fasting blood sugars increased to 108, though post-meal blood sugars are never more than 130. Should I start taking insulin now? [short: Should I start insulin for LADA?]
+### I'm a 28-year-old male with LADA, and a total A1c of 5.7%. Last summer, fasting blood sugars no more than 90 mg/dL and elevated post-meal blood sugars up to 210. After starting a low-carb diet, my A1c dropped to 5.0, but now my A1c increased to 5.4 and my fasting blood sugars increased to 108, though post-meal blood sugars are never more than 130. Should I start taking insulin now? [short: Should I start insulin for LADA?]
 
 Probably. In fact, as I mentioned earlier, LADA is progressive and the recommendations are that you
 do everything up front to keep blood sugars normal in the hope, not certainty, but hope of
 preventing progression.
 
-### 66-year-old male, seven years, elevated blood sugar at I guess an A1C of 5.1 to 5.5, have been exercising nearly three weeks strenuously. Wake up mid-evening with a little sweat, parched mouth, hydration only goes so far, adding a little salt to water seems to help. Lots of tingling in toes and feet. Should I discontinue exercise? [short: Stop exercising because tingling in toes and feet?]
+### 66-year-old male, seven years, elevated blood sugar at I guess an A1c of 5.1 to 5.5, have been exercising nearly three weeks strenuously. Wake up mid-evening with a little sweat, parched mouth, hydration only goes so far, adding a little salt to water seems to help. Lots of tingling in toes and feet. Should I discontinue exercise? [short: Stop exercising because tingling in toes and feet?]
 
 Well, first of all, I think you should check your blood sugar with an accurate meter when you're
 thirsty. My guess is that you're thirsty because you're dehydrated because of high blood sugars.
 
 You don't mention whether you're urinating a lot, but people with high blood sugars tend to urinate
 a lot and become dehydrated and they get thirsty. So check this all out first. By the way, there are
-certain situations that can cause an A1C to be low even though blood sugars are high.
+certain situations that can cause an A1c to be low even though blood sugars are high.
 
 ### Is there a way to increase C-peptide levels?
 
@@ -497,7 +497,7 @@ digestion of fat but also protein.
 So, although I wouldn't change my diet, I would take oral enzymes with meals to help with the
 digestion and again a good gastroenterologist should know what the enzyme products would be best.
 
-### A 68 year old vegan, how can I modify your dietary insulin program to manage my type 1 diabetes? My current A1C is 6.9 percent. [short: Low-carb for vegan with type 1?]
+### A 68 year old vegan, how can I modify your dietary insulin program to manage my type 1 diabetes? My current A1c is 6.9 percent. [short: Low-carb for vegan with type 1?]
 
 Well, that's an average blood sugar of around 175. It's pretty darn high and if your vegan diet
 includes eggs, I would say that you consume a lot of eggs.
@@ -540,8 +540,8 @@ milligrams per day. Every dipstick protein test I had was four plus, it was maxi
 I started a low carbohydrate high protein diet, started blood sugar self-monitoring and pre-meal
 insulin doses normalized my blood sugars.
 
-At the very beginning we didn't have A1C but by the time we had it in say 1973 or 4 I had normal
-A1Cs and the proteinuria went away and now I'm 83 years old and I'm almost 84 and I have normal
+At the very beginning we didn't have A1c but by the time we had it in say 1973 or 4 I had normal
+A1cs and the proteinuria went away and now I'm 83 years old and I'm almost 84 and I have normal
 kidney function.
 
 ### Could you please provide us with a list of the 25 to 30 weightlifting exercises you do every week as a reference point? [short: What weightlifting exercises do you do?]

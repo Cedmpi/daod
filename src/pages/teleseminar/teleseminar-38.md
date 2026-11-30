@@ -127,7 +127,7 @@ and I think this is of great value, especially for children and for the elderly,
 me right now whether you can have followers with Dexcom-6. I don't believe you can have them with
 the competitive CGMs.
 
-### Thanks to your diet, I managed to reduce my A1C from 6.4% to 5.6% within 12 months. I also lost 25 pounds (11 kg), but my total cholesterol went up 60 and my LDL went up, total cholesterol went up to 260 and LDL went up to 175, my HDL is 60, my triglycerides are 122. What would you recommend in this case, cut out fat? [short: Cholesterol rise on a low-carb diet?]
+### Thanks to your diet, I managed to reduce my A1c from 6.4% to 5.6% within 12 months. I also lost 25 pounds (11 kg), but my total cholesterol went up 60 and my LDL went up, total cholesterol went up to 260 and LDL went up to 175, my HDL is 60, my triglycerides are 122. What would you recommend in this case, cut out fat? [short: Cholesterol rise on a low-carb diet?]
 
 First of all, and I've said this over and over, and I guess this may be a new listener or new
 viewer, total cholesterol is not a predictor of heart disease, nor is total LDL. High triglycerides
@@ -186,7 +186,7 @@ endocrinologist and he will give her the right test. To explore this on her own 
 
 Well first of all, if he's diabetic, he might be losing weight because he has high blood sugars and
 he's spilling glucose into the urine that he could be peeling away calories. So he's not mentioned
-anything about hemoglobin A1C or blood sugars. So all I can say here is that my guess is that blood
+anything about hemoglobin A1c or blood sugars. So all I can say here is that my guess is that blood
 sugars are elevated and they're not controlled and that's why you're losing weight.
 
 I suggest also that you read my book Diabetes Solution and I'll give you one more tip.
@@ -308,14 +308,14 @@ food gets converted to glucose, the body starts making insulin.
 For non-diabetic, insulin actually gets a jump on the food, and this I believe is discussed in my
 book.
 
-### Currently my supposedly diabetic 9 year old son wanted to take a home A1C test, and I did one. My results were higher than my usual, 5.8 is my usual, but my son's results came out much higher, 6.5. My husband and mother also did one, also with high results, 6.1 and 6.8. We then did various finger pricks and found his fasting numbers are around 95 to 110 with spikes from 120 to 220 after meals, depending on carb content. What would you recommend as the next steps in terms of testing blood work? Neither of us have any symptoms of diabetes at this point. [short: What should we do about high home A1C results?]
+### Currently my supposedly diabetic 9 year old son wanted to take a home A1c test, and I did one. My results were higher than my usual, 5.8 is my usual, but my son's results came out much higher, 6.5. My husband and mother also did one, also with high results, 6.1 and 6.8. We then did various finger pricks and found his fasting numbers are around 95 to 110 with spikes from 120 to 220 after meals, depending on carb content. What would you recommend as the next steps in terms of testing blood work? Neither of us have any symptoms of diabetes at this point. [short: What should we do about high home A1c results?]
 
 First of all, I would make sure that you have an accurate meter for doing the blood tests. We
 recommend the Freestyle Freedom or the Freedom Light.
 
-Then I would recommend that you not use a take-home A1C test because we found major errors in the
+Then I would recommend that you not use a take-home A1c test because we found major errors in the
 ones we've tested, that you go to the doctor, get your blood drawn, and see what a clinical
-laboratory A1C test looks like.
+laboratory A1c test looks like.
 
 If it turns out that any of you are diabetic, you should follow my book, Diabetes Solution.
 
@@ -348,12 +348,12 @@ sometimes this works.
 The trouble with gastroparesis is that it's not predictable, so it's more important to treat the
 stomach emptying problem first before you address the insulin problem.
 
-### How do you gain weight and still eat low-carb? I am diabetic type 2 and have lost too much weight. A1C is 7. After eating more, I get an A1C of 8.2 and feel terrible. After up my metformin, very frustrated. [short: How can I gain weight on low carb?]
+### How do you gain weight and still eat low-carb? I am diabetic type 2 and have lost too much weight. A1c is 7. After eating more, I get an A1c of 8.2 and feel terrible. After up my metformin, very frustrated. [short: How can I gain weight on low carb?]
 
 So what I would suggest is that you eat more protein and that you cover it with insulin and keep
 your blood sugars normal.
 
-Certainly with an A1C of 8, that's an average blood sugar of about 220, you're spilling glucose into
+Certainly with an A1c of 8, that's an average blood sugar of about 220, you're spilling glucose into
 the urine, so you're literally losing body muscle mass. You're peeing it away, and it looks like
 you'd probably do better with insulin.
 
@@ -373,7 +373,7 @@ so it's the job of you and your physician to decide whether you want to consider
 Chances are that you need insulin, but if you do need insulin, you have to know how to use it
 properly, and that's where my book Diabetes Solution comes in.
 
-### I'm a type 1 diabetic for 40 years. I currently wear a Dexcom 5. My last A1C was 5.9. That's an average blood sugar of around 136. My endocrinologist is trying to convince me to add on the Dexcom 6 insulin pump. I'm concerned that the technology is still nowhere where it needs to be. Appreciate your opinion. [short: Should I add the Dexcom 6 insulin pump?]
+### I'm a type 1 diabetic for 40 years. I currently wear a Dexcom 5. My last A1c was 5.9. That's an average blood sugar of around 136. My endocrinologist is trying to convince me to add on the Dexcom 6 insulin pump. I'm concerned that the technology is still nowhere where it needs to be. Appreciate your opinion. [short: Should I add the Dexcom 6 insulin pump?]
 
 Well, first of all, read my book Diabetes Solution. There are many reasons not to use an insulin
 pump. They're all detailed in the book, and it's not just a matter of algorithms for the pump that
@@ -414,7 +414,7 @@ I've been on a low carbohydrate diet for 45 years now, 84 years old, and I never
 ketones. Having ketones in your blood is part of humanity. It certainly is not adversely affecting
 me nor my patients.
 
-### I've lost 60 pounds (27 kg) and reduced A1C from 14.2 to 5.9 eating a low carb diet and only eating between 10 a.m. and 6 p.m. I stopped taking Invokana, which is an SGLT2 inhibitor that causes you to pee excess glucose into your urine. I stopped taking Invokana many months ago, and my doctor stopped Metformin 2 months ago, but now my fasting number is up to 120, and I have to walk at least three miles to get my numbers under 100 at all. I have no problems with Metformin if my next A1C is up again. How can I convince my doctor to prescribe Metformin again? [short: How can I get my doctor to restart metformin?]
+### I've lost 60 pounds (27 kg) and reduced A1c from 14.2 to 5.9 eating a low carb diet and only eating between 10 a.m. and 6 p.m. I stopped taking Invokana, which is an SGLT2 inhibitor that causes you to pee excess glucose into your urine. I stopped taking Invokana many months ago, and my doctor stopped Metformin 2 months ago, but now my fasting number is up to 120, and I have to walk at least three miles to get my numbers under 100 at all. I have no problems with Metformin if my next A1c is up again. How can I convince my doctor to prescribe Metformin again? [short: How can I get my doctor to restart metformin?]
 
 Ask him why he stopped it.
 
@@ -492,7 +492,7 @@ gastroparesis so something right off the bat is strange about this.
 She's been living with undiagnosed diabetes for years. She may have many other complications, but
 anyway the book deals with gastroparesis in great detail.
 
-### My 13 year old daughter was diagnosed with type 1 in February. She is of normal weight and height and her last A1C was 6.4 (that's around an average blood sugar of 156). She recently started following an extremely low carb diet. At first her blood sugar levels were low and predictable, but then without any change in diet became high and unpredictable. The low carb diet was making her insulin resistant and said she must up her carbs to 90 grams per day. Please give me your take on this. [short: Is the low-carb diet causing insulin resistant?]
+### My 13 year old daughter was diagnosed with type 1 in February. She is of normal weight and height and her last A1c was 6.4 (that's around an average blood sugar of 156). She recently started following an extremely low carb diet. At first her blood sugar levels were low and predictable, but then without any change in diet became high and unpredictable. The low carb diet was making her insulin resistant and said she must up her carbs to 90 grams per day. Please give me your take on this. [short: Is the low-carb diet causing insulin resistant?]
 
 It sounds like she probably had beta cell burnout which could occur when you have high blood sugars
 and an average blood sugar of 156 is certainly high enough to facilitate beta cell burnout, but

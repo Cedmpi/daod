@@ -29,24 +29,24 @@ of most ketogenic diets is that they underfeed protein and if you're underfeedin
 you're likely to have muscle weakness independently of everything else, so read my book Diabetes
 Solution, eat enough protein and keep your blood sugars absolutely normal.
 
-### Do I have a problem if my A1C readings are in the high 3s rather than 4s?
+### Do I have a problem if my A1c readings are in the high 3s rather than 4s?
 
 Well it looks to me like the 4s would be in the 70s and 80s and the 3s would be in
-the 60s but it all depends where you get the A1Cs done, for example there's a commercial
-A1C system for you to do at home that's grossly inaccurate and I certainly wouldn't use that
-as a gold standard for my A1Cs.
+the 60s but it all depends where you get the A1cs done, for example there's a commercial
+A1c system for you to do at home that's grossly inaccurate and I certainly wouldn't use that
+as a gold standard for my A1cs.
 
-If you go to a clinical laboratory and your A1Cs are in the 3s and 4s you'll be the first
+If you go to a clinical laboratory and your A1cs are in the 3s and 4s you'll be the first
 person I've met to be in the 3s, I have a number of patients in the 4s but I would say
 that there's a question in my mind as to how a person manages to get so low
 
 and I would
-think that what you should be looking at is your blood sugars not your A1Cs, there are
-certain hematologic conditions that will give low A1Cs and different labs do have different
-normal ranges but I would look at the blood sugars not the A1Cs, read my book Diabetes
+think that what you should be looking at is your blood sugars not your A1cs, there are
+certain hematologic conditions that will give low A1cs and different labs do have different
+normal ranges but I would look at the blood sugars not the A1cs, read my book Diabetes
 Solution to see what your blood sugars should be.
 
-### My doctors have been so useless and have made me a lot worse with their outdated and inflexible methods but I am a young woman 24 years old and have been type 1 diabetic for 13 years. My feet are going numb after 6 years of pain and my hemoglobin A1C ranges from 7.4 to 8.2. My doctor says it is dangerous to lower it below 7.5. [short: Is it dangerous to lower A1C below 7.5?]
+### My doctors have been so useless and have made me a lot worse with their outdated and inflexible methods but I am a young woman 24 years old and have been type 1 diabetic for 13 years. My feet are going numb after 6 years of pain and my hemoglobin A1c ranges from 7.4 to 8.2. My doctor says it is dangerous to lower it below 7.5. [short: Is it dangerous to lower A1c below 7.5?]
 
 Well this is a typical statement, I get tempted to answer this every month practically because
 it's such a sad thing, it's almost universal.
@@ -93,7 +93,7 @@ units in a site, the absorption is less predictable.
 Now if you have a big fat belly and want to inject 15 units, it might not be a problem.
 So it really depends upon the individual.
 
-### Nineteen-year-old daughter A1C 4.6 diagnosed two years ago with type 1 diabetes, still on honeymoon by following your low-carb diet. No bolus dosing, only 3 units of Tresiba per day was told by a new endocrinologist that she could die in her sleep because she's not eating enough carbs to produce glycogen stores in the liver. How many extra carbs are necessary to produce life-saving glycogen that endocrinologist says is not provided by fat? [short: How many extra carbs are necessary to produce life-saving glycogen?]
+### Nineteen-year-old daughter A1c 4.6 diagnosed two years ago with type 1 diabetes, still on honeymoon by following your low-carb diet. No bolus dosing, only 3 units of Tresiba per day was told by a new endocrinologist that she could die in her sleep because she's not eating enough carbs to produce glycogen stores in the liver. How many extra carbs are necessary to produce life-saving glycogen that endocrinologist says is not provided by fat? [short: How many extra carbs are necessary to produce life-saving glycogen?]
 
 Well, it's not provided by fat but if she's getting adequate protein in her diet to maintain
 her muscles and grow, any excess of protein above that will be slowly converted to glucose
@@ -119,12 +119,12 @@ to rather suddenly change everything, change your carb and your insulin or whate
 other medications are at the same time.
 
 If you are writing from the United Kingdom and happen to be in London, I have a patient
-who goes to St. Thomas' Hospital where he has the lowest hemoglobin A1C that any of
+who goes to St. Thomas' Hospital where he has the lowest hemoglobin A1c that any of
 their staff have seen in diabetics and they are so impressed that his physician there
 goes along with whatever he requests.
 
 I can't tell you his last name but if you go to St. Thomas' Hospital and say you want
-the physician who treats Simon with the low A1Cs and if you are very lucky, you will get
+the physician who treats Simon with the low A1cs and if you are very lucky, you will get
 a physician who will cooperate with you.
 
 This is a universal problem.  
@@ -154,7 +154,7 @@ sugar.
 It may be inconvenient but it's pretty dangerous to be scuba diving and not knowing your blood
 sugars.
 
-### My son is 25 years old and has been diabetic for 11 years. His doctor told us to eat what you want but take your insulin dosage to cover as needed. His A1C is now so high, it won't even register and he's already having neuropathy. A new doctor says that within a year, he will be on dialysis if we don't get it under control. When asked how to do all this, all they say is eat better. [short: What do to about high A1C?]
+### My son is 25 years old and has been diabetic for 11 years. His doctor told us to eat what you want but take your insulin dosage to cover as needed. His A1c is now so high, it won't even register and he's already having neuropathy. A new doctor says that within a year, he will be on dialysis if we don't get it under control. When asked how to do all this, all they say is eat better. [short: What do to about high A1c?]
 
 This is a classic case for reading my book, Diabetes Solution.
 
@@ -225,11 +225,11 @@ You have to watch out for diarrhea, which usually is preventable if you use it p
 and that's all covered in the book, but it's covered when we talk about type 2 diabetes
 in the book.
 
-### Type 2 for 13 years, good control thanks to your words and books, but found atrial fibrillation early May and am now on warfarin, that's an anticoagulant. Any comments on watching to keep good A1C or any other side effects to watch for? [short: Any side effects of warfarin to watch for?]
+### Type 2 for 13 years, good control thanks to your words and books, but found atrial fibrillation early May and am now on warfarin, that's an anticoagulant. Any comments on watching to keep good A1c or any other side effects to watch for? [short: Any side effects of warfarin to watch for?]
 
-Well, I haven't seen any adverse effects of warfarin upon the hemoglobin A1C.
+Well, I haven't seen any adverse effects of warfarin upon the hemoglobin A1c.
 
-This fellow says, or it could be a lady, his A1C goes from 5.2 to 5.4, which is an average
+This fellow says, or it could be a lady, his A1c goes from 5.2 to 5.4, which is an average
 blood sugar of 108 to 116, so he could try to get his blood sugars a little bit lower.
 
 Let's see what the next question says.
@@ -496,10 +496,10 @@ preserve your beta cells and I have seen this occur over periods of 20 years whe
 Okay, let us see what we have here. This is a very long question but I will tell you what
 I will read it anyway.
 
-### I was diagnosed with diabetes 9 months ago, 45 years old with an A1C of 11.3 (which I do not even know how high that is but it is probably somewhere around an average blood sugar of 300 mg/dL), a BMI of 22 (so this person is a little overweight, not very overweight). I switched to a very low carbohydrate diet, recently fine-tuning with your food lists and have had an A1C of 6.1 and a BMI of 19 for the past 7 months (so 19 is pretty normal). My fasting C peptide is below the normal range and I have no phase 1 insulin response. I have continued to exercise 2 times 50 minute running intervals, first and last thing of the day and 15 minute walks after eating and 2 hours after eating. I have had polycystic ovarian syndrome (so this is a lady), since I was 18 and I am on metformin my GP does not think I need insulin but my 2 hour after eating blood sugars range from 8 mmol/l to 11, so this is someone from the United Kingdom, that would be from 96 mg/dl to let us say about 120. My specialist consultant thinks I am honeymoon period type 1 diabetic but I am still hoping I am type 2, I am a thin type 2, should I consider taking insulin. [short: Considering taking insulin as a thin type 2 with low C peptide?]
+### I was diagnosed with diabetes 9 months ago, 45 years old with an A1c of 11.3 (which I do not even know how high that is but it is probably somewhere around an average blood sugar of 300 mg/dL), a BMI of 22 (so this person is a little overweight, not very overweight). I switched to a very low carbohydrate diet, recently fine-tuning with your food lists and have had an A1c of 6.1 and a BMI of 19 for the past 7 months (so 19 is pretty normal). My fasting C peptide is below the normal range and I have no phase 1 insulin response. I have continued to exercise 2 times 50 minute running intervals, first and last thing of the day and 15 minute walks after eating and 2 hours after eating. I have had polycystic ovarian syndrome (so this is a lady), since I was 18 and I am on metformin my GP does not think I need insulin but my 2 hour after eating blood sugars range from 8 mmol/l to 11, so this is someone from the United Kingdom, that would be from 96 mg/dl to let us say about 120. My specialist consultant thinks I am honeymoon period type 1 diabetic but I am still hoping I am type 2, I am a thin type 2, should I consider taking insulin. [short: Considering taking insulin as a thin type 2 with low C peptide?]
 
 First of all, read my book and you do whatever it takes to keep blood sugars normal to preserve
-beta cells. Now, current A1C of 6.1 is an average blood sugar of about 144, so we know
+beta cells. Now, current A1c of 6.1 is an average blood sugar of about 144, so we know
 that elevated blood sugars are toxic to beta cells, you want to preserve them, so you do
 whatever it takes, you read my book and figure out what you have to do.
 

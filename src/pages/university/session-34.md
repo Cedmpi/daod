@@ -9,14 +9,14 @@ source: https://www.youtube.com/watch?v=DoJmdHaSShc
 This time we're going to examine the question of why people in authority are
 distorting the results of scientific studies to make it seem that normal blood
 sugars are to be avoided in diabetes. In particular we're going to talk this time
-about the [ACCORD trial](https://diabetesjournals.org/care/article/33/5/983/27086/Epidemiologic-Relationships-Between-A1C-and-All).
+about the [ACCORD trial](https://diabetesjournals.org/care/article/33/5/983/27086/Epidemiologic-Relationships-Between-A1c-and-All).
 
 Let's see if we could figure out what that
 stands for. Action to Control Cardiovascular Risk in Diabetes. Now this
 was a study that was reported in the 88 journals in 2010.
 
 As published in the journal it came to the conclusion that when they tried to improve blood sugars, not to
-normalize them, but get A1Cs down to 6 or below, under 7 certainly, that they
+normalize them, but get A1cs down to 6 or below, under 7 certainly, that they
 were increasing mortality.
 
 It's interesting that I ran into one of the
@@ -41,26 +41,26 @@ study carefully you'll see that his analysis was far more correct and this
 is what he says, published in the same issue of the journal Diabetes Care, but
 at the end of the issue, where you'll only get to it if you're exhausted from
 reading everything else, if you're not exhausted from reading everything else,
-overall they found no evidence to suggest that lower average A1C was
+overall they found no evidence to suggest that lower average A1c was
 associated with higher mortality as would have been expected if hypoglycemia
 had been the cause of death.
 
 Now the ADA conclusion, of course, was just the
 opposite of what the data said. In fact, a higher mortality rate was observed in
 both the intensive and standard therapy arms for individuals with a higher
-average and average and last recorded A1C.
+average and average and last recorded A1c.
 
-In other words, if the last A1C in
-the study was high or if the average A1C was high, those are the patients who
+In other words, if the last A1c in
+the study was high or if the average A1c was high, those are the patients who
 died. 
 
-The patients with A1Cs at the low end were the ones who survived.
+The patients with A1cs at the low end were the ones who survived.
 
 So the study, even though it was something like three and a half years long, was not very
-long, did demonstrate that lowering the A1C provides cardiac benefits. Now this
+long, did demonstrate that lowering the A1c provides cardiac benefits. Now this
 accord study, because of the erroneous press release by the ADA, and that's what
 hit the newspapers, we have endocrinologists, regular doctors, all
-kinds of people concluding that low A1Cs are bad for the heart and are
+kinds of people concluding that low A1cs are bad for the heart and are
 to be avoided.
 
 Now why do you think erroneous conclusions were drawn? Are
@@ -109,7 +109,7 @@ you have much lower risk of hypoglycemia.
 
 Well, that's not quite true
 because studies have been done showing that there are as many major
-hypoglycemic episodes for people with high A1Cs as with low A1Cs. So it's a
+hypoglycemic episodes for people with high A1cs as with low A1cs. So it's a
 myth that you're going to be doing them any benefit.
 
 But all in all, this study

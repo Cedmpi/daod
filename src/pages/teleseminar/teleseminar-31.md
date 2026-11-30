@@ -98,7 +98,7 @@ two weeks for most people to lose their addiction.
 Now, not everyone loses their addiction and for the people who don't, we have tricks that are
 discussed in my book, Diabetes Solution.
 
-### My nine-year-old son was on insulin for about three weeks. He kept running low, eventually stopped the insulin. Low carb diet made his numbers drop. C-peptide is now positive (that means he's making insulin). A1C is 4.8. How long can we expect his pancreas to continue producing? [short: How long can my son's pancreas keep producing insulin?]
+### My nine-year-old son was on insulin for about three weeks. He kept running low, eventually stopped the insulin. Low carb diet made his numbers drop. C-peptide is now positive (that means he's making insulin). A1c is 4.8. How long can we expect his pancreas to continue producing? [short: How long can my son's pancreas keep producing insulin?]
 
 Very good question. The answer is that we really don't know. We do know that glucose, high blood
 sugars I should say, are toxic to the beta cells of the pancreas.
@@ -169,18 +169,18 @@ I do have a
 few very obese type 2 diabetics who need a small dose of Humalog on a rising in the morning to fight
 the dawn phenomenon. So that's an interesting special situation.
 
-### Should I apply the formula from your book for converting A1C values to average blood sugar when I use the A1C now test kit? [short: A1CNow test kit?]
+### Should I apply the formula from your book for converting A1c values to average blood sugar when I use the A1c now test kit? [short: A1cNow test kit?]
 
-Well in my experience the A1CNow test kit is not very accurate so whatever formula you apply is
-likely to come out with an incorrect answer since the A1C is likely to be incorrect. The test kit is
+Well in my experience the A1cNow test kit is not very accurate so whatever formula you apply is
+likely to come out with an incorrect answer since the A1c is likely to be incorrect. The test kit is
 also highly dependent upon the user. It requires you to fill a capillary tube to a certain mark etc.
 and it requires a great deal of skill.
 
-So I don't advise you to use this system. If you're interested in A1C's you can get the blood drawn
+So I don't advise you to use this system. If you're interested in A1c's you can get the blood drawn
 through Quest Lab or another national clinical laboratory.
 
 I'm trying to think whether the other bit of advice I would give is go buy blood sugars not buy
-A1C's but that requires that you sometimes get blood sugars in the middle of the night because if
+A1c's but that requires that you sometimes get blood sugars in the middle of the night because if
 you skip the nighttime blood sugars you're going to miss some important information.
 
 ### Should supplementation with vitamin C be avoided in diabetics because of concerns that it elevates blood sugars? [short: Is vitamin C safe for diabetics?]
@@ -405,7 +405,7 @@ medicine and many of these are due to bribery.
 Now I usually don't answer long questions, but apparently I decided I'd be willing to read this long
 one.
 
-### Diagnosed five and a half years ago, mostly following your program. Last A1C is 4.3. Recently diagnosed with invasive squamous cell carcinoma, which normally is treated with chemo radiation. Given the usual treatment side effects of nausea, vomiting, diarrhea, and loss of appetite, do you have any recommendations on how to handle mealtime insulin doses? Seems like using post-meal Novolog based on what actually gets eaten or should say digested could be preferable to constantly trying to treat hypos from pre-meal injections. [short: How should I handle mealtime insulin during chemo?]
+### Diagnosed five and a half years ago, mostly following your program. Last A1c is 4.3. Recently diagnosed with invasive squamous cell carcinoma, which normally is treated with chemo radiation. Given the usual treatment side effects of nausea, vomiting, diarrhea, and loss of appetite, do you have any recommendations on how to handle mealtime insulin doses? Seems like using post-meal Novolog based on what actually gets eaten or should say digested could be preferable to constantly trying to treat hypos from pre-meal injections. [short: How should I handle mealtime insulin during chemo?]
 
 Well first of all, I would recommend that you reread this section of my book, which I think is a
 whole chapter dealing with gastroparesis. We find that certain drugs used to treat the nausea
@@ -462,7 +462,7 @@ content, so you have to beware of these things.
 
 I'd say go buy my book and don't search for new things.
 
-### 50-year-old male with type 1 for at least for the last 40 years, I've followed your carb diet for 2 years. My A1C has dropped from 6.2% to 5%. During the same time, I stopped high-dose lovastatin, but my cholesterol levels have skyrocketed. [short: Why did my cholesterol rise after stopping lovastatin?]
+### 50-year-old male with type 1 for at least for the last 40 years, I've followed your carb diet for 2 years. My A1c has dropped from 6.2% to 5%. During the same time, I stopped high-dose lovastatin, but my cholesterol levels have skyrocketed. [short: Why did my cholesterol rise after stopping lovastatin?]
 
 So this guy is a survivor.
 

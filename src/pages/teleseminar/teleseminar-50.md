@@ -77,10 +77,10 @@ could be associated with diabetes.
 The question, of course, arises, was it due to the diabetes that preceded the islet cell transplants
 or was it because the blood sugars after the islet cell transplants were not that great?
 
-Their target A1C was, I believe 6.5%, which would have been an average blood sugar
+Their target A1c was, I believe 6.5%, which would have been an average blood sugar
 of 160 mg/dL, which is about double normal.
 
-What they actually achieved was a range of A1C values from 6.1%, which would be about 144 mg/dL average,
+What they actually achieved was a range of A1c values from 6.1%, which would be about 144 mg/dL average,
 to 8.0%, which would be an average of 220 mg/dL.
 
 These people throughout the study did not have normal blood sugars and could have developed diabetic
@@ -108,7 +108,7 @@ to find people who specialize in it.
 It's interesting that when I was in medical school, the chairman of our department of medicine was a
 specialist in neuroendocrine tumors so they do exist.
 
-### After 35 years of rollercoaster blood sugars and high A1C, I found Dr. Bernstein's book. This was too light to prevent heart disease and on June 11th of this year, I had quintuple coronary bypass surgeries. My cardiologists are telling me to eat low saturated fat to protect the new vessels. I have attempted but again my blood sugars cannot be controlled eating so much carbohydrate. After 3 months, I have again returned to Dr. Bernstein's plan and my blood sugars are in the 80s. Is low A1C more important than low saturated fat to keep these vessels clear? [short: Low A1C more important than low saturated fat after bypass surgery?]
+### After 35 years of rollercoaster blood sugars and high A1c, I found Dr. Bernstein's book. This was too light to prevent heart disease and on June 11th of this year, I had quintuple coronary bypass surgeries. My cardiologists are telling me to eat low saturated fat to protect the new vessels. I have attempted but again my blood sugars cannot be controlled eating so much carbohydrate. After 3 months, I have again returned to Dr. Bernstein's plan and my blood sugars are in the 80s. Is low A1c more important than low saturated fat to keep these vessels clear? [short: Low A1c more important than low saturated fat after bypass surgery?]
 
 Well, if you've watched my videos, you've heard me repeatedly talk about the cholesterol myth or the
 fat myth which was debunked many years ago.
@@ -251,7 +251,7 @@ chapter on it in my book. We use substances to stop the nausea and vomiting. We 
 solutions for rehydrating. We have a whole protocol for how to normalize the blood sugars, et
 cetera.
 
-### I'm 39 years old and pregnant with my third son. For all 3 pregnancies, I've had gestational diabetes. My A1C post-pregnancy after my first child was 6.0. Now 4 years later, my A1C is 6.3, taken while 12 weeks pregnant. Should I be treating myself as if I'm already diabetic? [short: Should gestational diabetes treated as diabetic?]
+### I'm 39 years old and pregnant with my third son. For all 3 pregnancies, I've had gestational diabetes. My A1c post-pregnancy after my first child was 6.0. Now 4 years later, my A1c is 6.3, taken while 12 weeks pregnant. Should I be treating myself as if I'm already diabetic? [short: Should gestational diabetes treated as diabetic?]
 
 Well 6.3 is an average blood sugar of 152. And I don't think that that is very good for the fetus. I
 think that most pregnant women, non-diabetics, have blood sugars in the 60s. So certainly you should
@@ -259,7 +259,7 @@ normalize your blood sugars, very important. That means treating yourself as if 
 would call it diabetes. I don't know what your endocrinologist would call it.
 
 I might add that I've seen disasters from happening to women whose obstetricians told them that
-A1C's in the 6s were normal and the fetuses suffered therefrom.
+A1c's in the 6s were normal and the fetuses suffered therefrom.
 
 ### I eat low carb, some whole wheat pasta, chickpea products, buckwheat for pancakes, and waffles. I know I should eat one, but I eat two waffles. A light English muffin with egg and bacon shot my blood sugar up. Are my portions too much? How do I lower blood sugar without feeling so hungry? [short: Lowering blood sugar without hunger?]
 
@@ -291,14 +291,14 @@ them, have found that genetically, diabetes is a multifactorial disease with som
 only one known genetic abnormality and some having many known genetic abnormalities. But my
 technique would have been a thorough way of finding out what are the major differences.
 
-### My last A1C was 5.3%. What would you suggest?
+### My last A1c was 5.3%. What would you suggest?
 
-Well, it's a good question because the ADA would say that your A1C is well within the normal range
+Well, it's a good question because the ADA would say that your A1c is well within the normal range
 but it's an average blood sugar of about 112 mg/dL and when people, when non-diabetics go on low-carb
-diets, they end up with A1C's between 4.2% and 4.6%.
+diets, they end up with A1c's between 4.2% and 4.6%.
 
 So I would first of all see what happens if you lower your carbohydrate intake, then you could check
-your A1C and see where it is. If you get it down to 4.2, you're certainly not diabetic and even if
+your A1c and see where it is. If you get it down to 4.2, you're certainly not diabetic and even if
 you're 4.6, you may not be but it's sort of uncertain.
 
 I would say 5.3 is sort of a borderline thing. I would treat it but most endocrinologists would not,
@@ -371,10 +371,10 @@ probably what's happening in your case.
 You're getting more than a basal dose, very common. In fact, as I see it, it's much more common than
 not. Most of the people getting long-acting insulin, at least in the USA, are getting too much.
 
-### How can I be diagnosed as a type 2 diabetic when my doctor and lipid specialist keep telling me my fasting glucose, 107, is in normal range, as is my A1C of 4.9 to 5.3? [short: How can I be diagnosed with type 2?] 
+### How can I be diagnosed as a type 2 diabetic when my doctor and lipid specialist keep telling me my fasting glucose, 107, is in normal range, as is my A1c of 4.9 to 5.3? [short: How can I be diagnosed with type 2?] 
 
 Well, if you're already on a low-carbohydrate diet, I would say that you're probably diabetic. But
-if you're not following a low-carbohydrate diet, and you have an A1C as high as 5.3, it's sort of a
+if you're not following a low-carbohydrate diet, and you have an A1c as high as 5.3, it's sort of a
 question mark and should be looked at more carefully. Might want to check your blood sugar after
 meals and so on. Take a look at my book, Diabetes Solution.
 

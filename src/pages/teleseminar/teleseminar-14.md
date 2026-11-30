@@ -16,7 +16,7 @@ a lot of knowledge. That's it.
 
 ### Special subject: Origin of the ADA's high carb guidelines
 
-New report to show your physician explaining the origin of the ADA's high carb, high blood sugar, and high A1C guidelines.
+New report to show your physician explaining the origin of the ADA's high carb, high blood sugar, and high A1c guidelines.
 I repeatedly get questions, what do I show my physician
 as evidence that what he's telling me is wrong, that my blood sugar shouldn't be so
 high, that I should be eating less carbohydrate, that I shouldn't be restricting fat. All these
@@ -118,12 +118,12 @@ to prevent it.
 
 Well, first of all, the reason for this statement, which
 stems from the ADA, is because of the ADA's desire that blood sugars always be elevated
-and that A1Cs always be elevated. And therefore, that diabetics be at very high risk of heart
+and that A1cs always be elevated. And therefore, that diabetics be at very high risk of heart
 disease. 
 
 So if you can eliminate the risk, why should you give them statins? Again, you
 can take the articles that I cited earlier in this seminar and point them out to your
-doctor. If your blood sugars are normal around the clock, if you have an A1C in the fours,
+doctor. If your blood sugars are normal around the clock, if you have an A1c in the fours,
 you're probably at no greater risk than a non-diabetic.
 
 But if you've had years of high
@@ -335,7 +335,7 @@ sugars if I were to use Humalog.
 
 ### Gained weight on a low-carb diet?
 
-*I started following a low carb diet in April 2016. I was eating 60 to 100 grams of carb before and my A1C was 6.4%. Now I eat 30 grams a day and my A1C came down to 5.7%, but I gained 10 pounds (4.5 kg). What is causing this and how can I stop or reverse it?*
+*I started following a low carb diet in April 2016. I was eating 60 to 100 grams of carb before and my A1c was 6.4%. Now I eat 30 grams a day and my A1c came down to 5.7%, but I gained 10 pounds (4.5 kg). What is causing this and how can I stop or reverse it?*
 
 Well, I can see several things that
 you're doing that are wrong and you're not really following my low carb diet. First of all, you're
@@ -358,7 +358,7 @@ reduce their free T3 levels so that should be studied. I suggest strongly that y
 book and do what it says so that you're really on my diet.
 
 ###  Better treatment for my diabetes?
-*What would you say is the better treatment for my diabetes? I've been taking NovoMix 30/70 for 19 years and my A1C is 6.3% but have recently lost a toe due to infection. Diabetic educator suggests Lantus at night and NovoRapid, but my GP doesn't agree.*
+*What would you say is the better treatment for my diabetes? I've been taking NovoMix 30/70 for 19 years and my A1c is 6.3% but have recently lost a toe due to infection. Diabetic educator suggests Lantus at night and NovoRapid, but my GP doesn't agree.*
 
 Well, with
 an average blood sugar of 152 which is about double normal, I could understand why you lost
@@ -441,7 +441,7 @@ the refrigerator for those 10 or 12 days. But room temperature would be up to ab
 Well, we really focus
 incretin mimetics on certain times of the day in order to control overeating. I don't use them to lower
 blood sugar because their effects directly upon blood sugar are trivial, like published results lower
-A1C 0.3%, which is something like 12 mg/dL on average blood sugar. So it depends on the
+A1c 0.3%, which is something like 12 mg/dL on average blood sugar. So it depends on the
 time of the day that you're overeating. 
 
 That's why we may use Victoza, we may use Byetta, and we may use
@@ -452,16 +452,16 @@ after you finish dinner and might last until bedtime. The others are more rapid.
 
 ### Does low-carb diet not work for certain people?
 
-*My husband is 52 and has elevated blood sugar. A1C was 5.8. I'm a Type 1 and have been following your advice. He followed your plan for two months, lost 16 pounds (7 kg), but his cholesterol went from 179 to 273 and his A1C increased to 5.9. Does this diet not work for certain people?*
+*My husband is 52 and has elevated blood sugar. A1c was 5.8. I'm a Type 1 and have been following your advice. He followed your plan for two months, lost 16 pounds (7 kg), but his cholesterol went from 179 to 273 and his A1c increased to 5.9. Does this diet not work for certain people?*
 
 Well, first of all, in your note, you say you're following my advice. I would say that you should follow my book,
-Diabetes Solution. If you had been following it, you would not have been happy with an A1C of 6.0.
+Diabetes Solution. If you had been following it, you would not have been happy with an A1c of 6.0.
 
 And you would have learned all the tricks, eating-wise, medication-wise, et cetera, that we discuss.
 So, number one, use the book. I don't know exactly what happened, but I do know that if you gained weight,
-your A1C is likely to go up. 
+your A1c is likely to go up. 
 
-I also know that different labs may have different values of A1C from the same
+I also know that different labs may have different values of A1c from the same
 tube of blood. There are different kits and different protocols used by different clinical laboratories.
 I find as a rule that hospital-based laboratories are not as accurate as the large commercial laboratories
 and that there's considerable variation between one hospital laboratory and another and also between two

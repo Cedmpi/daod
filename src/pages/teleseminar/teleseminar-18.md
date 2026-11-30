@@ -98,7 +98,7 @@ Even if you bump the box, the setting on the syringe won't be disturbed.
 
 Now with the first question.
 
-### For patients with type 2, what A1C do you think begins to cause damage to the vagus nerve and blood vessel damage? [short: What A1C begins to cause vagus nerve and blood vessel damage?]
+### For patients with type 2, what A1c do you think begins to cause damage to the vagus nerve and blood vessel damage? [short: What A1c begins to cause vagus nerve and blood vessel damage?]
 
 Well, any of the damage caused by elevated blood sugars occurs over time, and a high
 blood sugar for a relatively short period of time, maybe a year, very high blood sugar
@@ -112,11 +112,11 @@ She has dry, scaly feet, and she craves sweets, eats a lot of sweets, not a know
 and she's developed sympathetic neuropathy.
 
 She also has other problems suggestive of elevated blood sugars.
-Her A1C is only slightly elevated, 5.4%, which is an average blood sugar of 116 milligrams
+Her A1c is only slightly elevated, 5.4%, which is an average blood sugar of 116 milligrams
 per deciliter.
 
 So this very mildly elevated blood sugar for could be tens of years has caused damage.
-So we can't say a fixed A1C for a certain period of time.
+So we can't say a fixed A1c for a certain period of time.
 We can say that the product of blood sugar and time adds up, and that's basically it.
 
 ### Can there be a thyroid-diabetes connection if my average fasting blood sugars are 117 mg/dL? [short: Thyroid-diabetes connection?]
@@ -573,7 +573,7 @@ It has nothing to do with pancreatic cancer.
 It's not like Lantus insulin, and Metformin has nothing to do with pancreatic cancer.
 
 In fact, there are some studies that show that it reduces the incidence of cancer.
-He says that his A1C is 7.4, which is an average blood sugar of 196, and I would suggest that
+He says that his A1c is 7.4, which is an average blood sugar of 196, and I would suggest that
 you get your blood sugar way down, read my book, Diabetes Solution.
 Having such high blood sugars is going to wreak major havoc in your life sooner or later.
 

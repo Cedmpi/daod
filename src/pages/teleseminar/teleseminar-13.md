@@ -8,9 +8,9 @@ Hi, this is Dr. Bernstein with our September 2016 Teleseminar. This time around 
 no special subject because we have a large backlog of questions that I'd like to get
 to. So we'll start right off with the first question.
 
-### Why do some people with low hemoglobin A1Cs less than 5.3% get complications? [short: Low HbA1C  less complications]
+### Why do some people with low hemoglobin A1cs less than 5.3% get complications? [short: Low HbA1c  less complications]
 
-That's a good question. I don't know where you got this information from, but it really depends on how long the A1C is elevated. 5.3 is not low relative to our ancestors. If we look at the people from whom we've evolved over the eons, people who had no agriculture, who had no sugars, could not get sweet foods, they probably were walking around with A1Cs between 4.2 and 4.6. And we do know from a number of studies that the effects of glucose on many systems of the body, including the brain, is a continuous one.
+That's a good question. I don't know where you got this information from, but it really depends on how long the A1c is elevated. 5.3 is not low relative to our ancestors. If we look at the people from whom we've evolved over the eons, people who had no agriculture, who had no sugars, could not get sweet foods, they probably were walking around with A1cs between 4.2 and 4.6. And we do know from a number of studies that the effects of glucose on many systems of the body, including the brain, is a continuous one.
 
 That is, a slightly high blood sugar has slight effect, adverse effect on many systems, and a higher blood sugar has a higher effect, etc. So 5.3% is a little above ideal, and one would slowly over many years be expected to develop diabetic complications. But people with 5.3% are going to have a much better time than those that have the 6.5 or 7% that the American Diabetes Association recommends.
 
@@ -23,19 +23,19 @@ I would think just the opposite. You need protein for muscle mass, and carbohydr
 
 The protein is essential for building muscle. If you don't consume much more protein than a non-athlete would, you're not going to build muscle. In fact, I remember long before I became a physician, when I started working out in the gym, I got a craving for protein. I didn't know why that was. I was not a physician, but it's now very apparent that you need that for building muscle mass.
 
-### Is an A1C score of 4 too low? Is there a number that would be considered too low? [short: Is an A1C score of 4 too low?]
+### Is an A1c score of 4 too low? Is there a number that would be considered too low? [short: Is an A1c score of 4 too low?]
 
-I would not go by A1C score. I'd go by blood sugars. There are lots of things that affect A1C in addition to blood sugars, things like hematocrit and so on. So I would go by blood sugar, and I would say that for adults, an average blood sugar of 83 is good. If you're not diabetic and after strenuous activity go down to 70, that wouldn't do you any harm. It would probably come up in a while. 
+I would not go by A1c score. I'd go by blood sugars. There are lots of things that affect A1c in addition to blood sugars, things like hematocrit and so on. So I would go by blood sugar, and I would say that for adults, an average blood sugar of 83 is good. If you're not diabetic and after strenuous activity go down to 70, that wouldn't do you any harm. It would probably come up in a while. 
 
 For diabetics, you want to keep your blood sugar at a level where your cognition and coordination are not adversely affected just in case you're a driver or operate machinery. So if you go down to 70 or 75, you want to bring it up to around 83, which appears to be ideal.
 
-But I wouldn't go by A1C. Not only that, different labs have different normals for A1C and even different values on the same individual. There are A1C test kits that the labs use, and one manufacturer's test kit might give different results than in others. So go by blood sugar rather than A1C.
+But I wouldn't go by A1c. Not only that, different labs have different normals for A1c and even different values on the same individual. There are A1c test kits that the labs use, and one manufacturer's test kit might give different results than in others. So go by blood sugar rather than A1c.
 
 ### Type 2 trouble with insomnia
 
-*Type 2, 63-year-old female, A1C is 8.1%. Takes extended release metformin, Levemir at bedtime (causes insomnia). Also needs Lantus for dawn phenomenon. Any suggestions?*
+*Type 2, 63-year-old female, A1c is 8.1%. Takes extended release metformin, Levemir at bedtime (causes insomnia). Also needs Lantus for dawn phenomenon. Any suggestions?*
 
-Well first of all, I'd suggest that you read my book because with an A1C of 8.1%, you probably have nocturia. You're probably peeing glucose away all night. So that's one suggestion.
+Well first of all, I'd suggest that you read my book because with an A1c of 8.1%, you probably have nocturia. You're probably peeing glucose away all night. So that's one suggestion.
 
 Another suggestion, if you're using insulin, would be to use Tresiba insulin, which we discussed in the last teleseminar. We give it twice a day on arising and at bedtime, and it seems to last fully overnight, unlike the Levemir and the Lantus. So that's basically it. Read the book and look into Tresiba insulin.
 
@@ -47,7 +47,7 @@ So I don't even remember who manufactures it. They have no influence on me, but 
 
 ### Metformin dependency?
 
-*A1C of 9.7, takes 500 milligrams of metformin twice a day. Last A1C 5.6 is the lowest it has been. Should I increase the metformin? Will my body develop a dependency?*
+*A1c of 9.7, takes 500 milligrams of metformin twice a day. Last A1c 5.6 is the lowest it has been. Should I increase the metformin? Will my body develop a dependency?*
 
 A dependency, I don't even know what you mean. There's something that addicts to certain substances develop a tolerance where you need a higher and higher dose. A dependency would mean that if you stop it, you get side effects or adverse effects.
 
@@ -57,7 +57,7 @@ The one recommendation I would recommend here is that you switch to the brand na
 
 ### How to get blood sugars to 85 mg/dl?
 
-71-year-old male with A1Cs of 5.6 to 5.8 over the past three years, on low carb diet for a week. Fasting blood sugar 95, two-hour post-meal 105. Not on medication. Should I consider myself prediabetic? What can I do to get my blood sugars to 85?
+71-year-old male with A1cs of 5.6 to 5.8 over the past three years, on low carb diet for a week. Fasting blood sugar 95, two-hour post-meal 105. Not on medication. Should I consider myself prediabetic? What can I do to get my blood sugars to 85?
 
 Well, first of all, I'd recommend that you read my book, Diabetes Solution. That gives step by step, the things that you take. If step one doesn't totally normalize your blood sugar, it goes to step two.
 
@@ -113,17 +113,17 @@ If that level is high, then your blood sugar should be lowered very slowly if yo
 
 This is as per an article by Ann Chantalou and I believe it appeared in Diabetology a few years ago. So it's important to first check IGF-1. If it's not elevated, you normalize the blood sugar as rapidly as possible.
 
-### Could you discuss the connection between anemia and A1C value? [short: Connection between anemia and A1C value]
+### Could you discuss the connection between anemia and A1c value? [short: Connection between anemia and A1c value]
 
 Okay, I hope I get it straight. There are two kinds of anemia. There's macrocytic and microcytic. In microcytic anemia, your system is making new red blood cells at a rapid rate, but they're not of normal size.
 
-And their lifespan is limited. In macrocytic anemia, usually due to not enough B12 or folate, the cells don't reproduce fast enough and they keep growing and therefore they're exposed to glucose for longer periods of time. And since when the hemoglobin is exposed to glucose, it gets glycated and you get glycated hemoglobin, which is hemoglobin A1C. So these older cells, when they're lysed to measure glycohemoglobin levels, will show a higher glycohemoglobin. So macrocytic anemia should show a higher glycohemoglobin level and microcytic anemia should show a lower level.
+And their lifespan is limited. In macrocytic anemia, usually due to not enough B12 or folate, the cells don't reproduce fast enough and they keep growing and therefore they're exposed to glucose for longer periods of time. And since when the hemoglobin is exposed to glucose, it gets glycated and you get glycated hemoglobin, which is hemoglobin A1c. So these older cells, when they're lysed to measure glycohemoglobin levels, will show a higher glycohemoglobin. So macrocytic anemia should show a higher glycohemoglobin level and microcytic anemia should show a lower level.
 
 That's about all I can say right now, but there's probably a lot more to it because hematocrit may have an effect and so on. But I haven't boned up on this lately. I'm just going on what's in the back of my head.
 
 ### Type 2 doctor won't prescribe insulin
 
-*Skinny type 2 diabetic on 750 mg metformin and regular insulin. A1C 5.0 but doctors won't prescribe insulin. Blood sugars increase overnight from 95 to 125. Only have OTC regular insulin and NPH. What would you recommend for overnight control? I'm willing to get up once in the night, middle of the night, to give a second small shot if required.*
+*Skinny type 2 diabetic on 750 mg metformin and regular insulin. A1c 5.0 but doctors won't prescribe insulin. Blood sugars increase overnight from 95 to 125. Only have OTC regular insulin and NPH. What would you recommend for overnight control? I'm willing to get up once in the night, middle of the night, to give a second small shot if required.*
  
 Well, it doesn't have serious drawbacks, it's just that it's not really a long-acting insulin.
 I have several bits of advice. Number one, because NPH is relatively short-acting and tends to have a peak eight hours down the road, it may be ideal for an overnight shot. So you start with maybe a half unit at bedtime and it might do the job or you might have to increase it to a unit. You might have to check your blood sugar during the night, the first few nights, to make sure you're not going too low, but that's one solution.
@@ -167,9 +167,9 @@ Well, maybe. I don't, you know, if it works, it works. What I do with people who
 
 ### Precocious puberty treated
 
-*13-year-old son has follow-up with endocrinologist for precocious puberty treated with human growth hormone. A1C of 5.4. Should I be concerned?*
+*13-year-old son has follow-up with endocrinologist for precocious puberty treated with human growth hormone. A1c of 5.4. Should I be concerned?*
 
-Well, my guess is that it's probably because of the growth hormone. And maybe your endocrinologist would be wise to give him metformin to bring the A1C down. There is some evidence that in mild diabetes, like type 2 diabetes, glucose toxicity can make the disease worse.
+Well, my guess is that it's probably because of the growth hormone. And maybe your endocrinologist would be wise to give him metformin to bring the A1c down. There is some evidence that in mild diabetes, like type 2 diabetes, glucose toxicity can make the disease worse.
 
 Well, it's also evident in type 1 diabetes, early diabetics, that if their blood sugar is high, beta cell destruction is going to accelerate. So even if this kid is not diabetic, why expose him to high blood sugars? And there's a good chance that Glucophage should help his situation. It's not that it's an emergency situation. And my guess is that it's the growth hormone that's doing the dirty work.
 
@@ -221,7 +221,7 @@ So it's hard to get a precise dose whereas one unit of Novolin-R which is regula
 
 So if NovoRapid is the same as NovoLog, it's too potent for low carbohydrate meals. Also, if you have gastroparesis, it works too fast. So there are lots of potential problems.
 
-### 71-year-old, 5'2 (157 cm), 104 pounds (47 kg). Fasting blood sugars 100-107. A1C 6.0. Avoided sugar for years. Started avoiding carbs. Should I be concerned? [short: Is A1C of 6 concerning? ]
+### 71-year-old, 5'2 (157 cm), 104 pounds (47 kg). Fasting blood sugars 100-107. A1c 6.0. Avoided sugar for years. Started avoiding carbs. Should I be concerned? [short: Is A1c of 6 concerning? ]
 
 Well, sure. Again, it depends on how long you plan to live. You're 71 years old. If you're planning on living 20 years, I'd say you should be very concerned and should seek normal blood sugars.
 

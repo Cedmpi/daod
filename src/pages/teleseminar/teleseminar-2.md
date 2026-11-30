@@ -380,7 +380,7 @@ And I don't know how to predict which patients are going to respond to the coffe
 blood sugars and which are not.
 But I believe what this lady says in her question.
 
-### My new doctor says my diabetes is too controlled with an A1C of 6%.
+### My new doctor says my diabetes is too controlled with an A1c of 6%.
 *I am 68 years old.
 He says it should be above 7 for older people.
 Is this true?*
@@ -412,12 +412,12 @@ But if one patient dies of hypoglycemia, I get sued.
 Well, in modern years, there's even an additional factor to take into consideration.
 Let's say that a doctor is treating an older patient.
 The patient dies of hypoglycemia, but he's told the patient, you have to keep your blood
-sugars while an A1C of 8 would be above 280.
+sugars while an A1c of 8 would be above 280.
 No, I'm sorry, above 220.
 And this patient dies of hypoglycemia.
 The doctor can say, my chart notes show that I was practicing in accord with the ADA guidelines.
 I told him his blood sugars have to be above 220.
-His A1C has to be above 8.
+His A1c has to be above 8.
 
 So I was in accord with the guidelines.
 And in most courts in this country, if you stuck to the guidelines, you can't be sued.
@@ -524,9 +524,9 @@ We've seen meters that give you two successive readings from the same finger sti
 100 mg/dL apart.
 So there are a lot of worthless meters out there.
 Now, so if she's really going up, chances are she is diabetic.
-You could check her hemoglobin A1C as a cross check.
+You could check her hemoglobin A1c as a cross check.
 
-If this is a 16-year-old person and her A1C is over 5%, there's a good chance that she
+If this is a 16-year-old person and her A1c is over 5%, there's a good chance that she
 already has some sort of impairment of glucose tolerance.
 And of course, if she's over 6%, you can be sure she's diabetic.
 That's about all I can tell you.
@@ -677,7 +677,7 @@ Let's see.
 ### Non-proliferative retinopathy, macular edema
 *I've had type 1 diabetes for 27 years.
 I follow your protocols.
-My A1C is now 4.6.*
+My A1c is now 4.6.*
 
 So this just reiterates what I keep saying.
 It can be done.
@@ -685,11 +685,11 @@ Read the book.
 
 *A routine eye exam showed moderate, non-proliferative retinopathy, macular edema, and suspicious
 area of neovascularization.
-What is the possibility these conditions will be reversed if I maintain A1Cs around 4.6?
+What is the possibility these conditions will be reversed if I maintain A1cs around 4.6?
 How long might it take?*
 
 My guess is that this person has only recently come upon my book and recently lowered his
-A1C because if he had 4.6 for 27 years, he would not have any of these problems.
+A1c because if he had 4.6 for 27 years, he would not have any of these problems.
 
 This question reminds me of a patient who was a very cooperative person.
 She was considered uncontrollable when I started treating her.
@@ -702,7 +702,7 @@ frequencies more recently, but in those days, you're asking for trouble if you u
 for macular edema.
 
 I asked the retinologist, I spoke to him on the phone, I said, give me six months.
-We got her A1C under five, and six months later, she saw the retinologist, and he was
+We got her A1c under five, and six months later, she saw the retinologist, and he was
 so excited he had to call me, and he was in another state.
 
 He said, I've never seen this, I didn't know it was possible.

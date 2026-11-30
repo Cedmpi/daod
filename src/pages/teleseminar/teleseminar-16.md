@@ -93,7 +93,7 @@ be lower and they may not go as high after meals, but the chances are that they 
 will not be able to tolerate a high carbohydrate meal without their blood sugar going pretty
 high afterward.
 
-### Certified diabetes educator teaches low carb to help people lower A1C naturally, but was reprimanded. How can I get our state personnel to realize the ADA recommendations are not evidence based? [short: Reprimanded for teaching low carb diet?]
+### Certified diabetes educator teaches low carb to help people lower A1c naturally, but was reprimanded. How can I get our state personnel to realize the ADA recommendations are not evidence based? [short: Reprimanded for teaching low carb diet?]
 
 Well, I have to interrupt this
 educator, right at this point. First of all, I do not advocate a low carbohydrate,
@@ -246,7 +246,7 @@ blood sugar even if you're not eating. And that backup system is to convert prot
 fat and to glucose. But where's the protein going to come from if you don't eat? It's
 going to come from your muscles. So it ain't a good idea.
 
-### I was diagnosed LADA, antibody negative, very little basal required on insulin pump. A1C 5.3, as low as 4.9. My endo wants to call it type 2 now. Do you think this is really LADA? [short: LADA diagnosis with antibody negative]
+### I was diagnosed LADA, antibody negative, very little basal required on insulin pump. A1c 5.3, as low as 4.9. My endo wants to call it type 2 now. Do you think this is really LADA? [short: LADA diagnosis with antibody negative]
 
 I might point out that most of the patients that have come in here who told me that their
 doctors had told them they had LADA did not have LADA. It's a rare diagnosis that is commonly
@@ -262,7 +262,7 @@ works. As Yogi Berra could have said, what works, works. And it could be diet. I
 be diet and insulin. It could be exercise. It could be certain oral medications. You
 do whatever it takes. And it doesn't matter what you call it.
 
-### On Farxiga, 10 milligrams per day, can't use Glucophage or Victoza. Blood sugars plateaued for two months. Average 12 point rise two hours after meals and 20 point rise overnight. Last A1C 6.6. Doctor is satisfied. How do I get normal blood sugars? [short: Plateaued at 6.6 A1C, how do I reach normal blood sugars ?]
+### On Farxiga, 10 milligrams per day, can't use Glucophage or Victoza. Blood sugars plateaued for two months. Average 12 point rise two hours after meals and 20 point rise overnight. Last A1c 6.6. Doctor is satisfied. How do I get normal blood sugars? [short: Plateaued at 6.6 A1c, how do I reach normal blood sugars ?]
 
 Well, your doctor does not believe in normal blood sugars. So what do you do? You could
 either collect all the literature that we've been promoting from the scientific journals
@@ -317,7 +317,7 @@ alive. So humanity grew up on ketones, and to tell them that making ketones beca
 metabolize fat is dangerous is ridiculous. What's dangerous is high blood sugars. That's
 what's killing diabetics.
 
-### Diagnosed with LADA, developed carpal tunnel syndrome and feet don't sweat. As I move my A1C lower against doctor's orders, is there a good chance my feet will recover and hands stop tingling? [short: Carpal tunnel syndrome, feet don't sweat, hand tingling]
+### Diagnosed with LADA, developed carpal tunnel syndrome and feet don't sweat. As I move my A1c lower against doctor's orders, is there a good chance my feet will recover and hands stop tingling? [short: Carpal tunnel syndrome, feet don't sweat, hand tingling]
 
 If you have really normal blood sugars, what I've seen
 over and over is that numb feet recover. But they usually go through a period of what's
@@ -369,7 +369,7 @@ don't have any evidence that it was a culprit? Nevertheless, we do have a number
 articles in the non-culprit realm and we've gone over them in our teleseminars and there
 will be more.
 
-### If a patient comes to you who has had diabetes for 25 years with an average A1C of about 12 and has had two heart attacks, vision and kidney issues, would you still use aggressive means to bring down his blood sugars or gradually over time? [short: Should high A1C of 12 be lowered aggressively or gradually? ]
+### If a patient comes to you who has had diabetes for 25 years with an average A1c of about 12 and has had two heart attacks, vision and kidney issues, would you still use aggressive means to bring down his blood sugars or gradually over time? [short: Should high A1c of 12 be lowered aggressively or gradually? ]
 
 Then I remind you about the IGF-1 rule and retinopathy. If the patient has a high serum
 IGF-1 and already has retinopathy, we'll bring the blood sugars down slowly. If the patient
@@ -403,7 +403,7 @@ That's all I can think of. I guess we've tried some psychiatric techniques like 
 I think we've spoken about on at least one of my videos. And we're looking into newer
 techniques also.
 
-### I am 82 years old and have been type 1 for 4.5 years. It seems more difficult for someone my age to control blood sugar. A1C was 7.3 three months ago. [short: Type 1 control with old age?]
+### I am 82 years old and have been type 1 for 4.5 years. It seems more difficult for someone my age to control blood sugar. A1c was 7.3 three months ago. [short: Type 1 control with old age?]
 
 Well, that's a pretty high blood sugar. It's an average blood sugar about 152,
 which is about double normal. And as far as going through the effort of normalizing your
@@ -533,7 +533,7 @@ grams of carbohydrate is about 150 calories a day. So no way are they getting op
 from the dietary carbohydrate. And our ancestors, who were hunter-gatherers, likewise got their
 energy mostly from protein and from whatever fat happened to come along with the protein.
 
-### Type 2 using 7 and 6 units of insulin daily. After starting your diet, lowered A1C by 3% and lost 10 pounds. Now I have a lack of energy. [short: Lack of energy after lowering A1C?]
+### Type 2 using 7 and 6 units of insulin daily. After starting your diet, lowered A1c by 3% and lost 10 pounds. Now I have a lack of energy. [short: Lack of energy after lowering A1c?]
 
 My guess
 would be that maybe your free T3 came down because reducing dietary carbohydrate can reduce free
@@ -542,7 +542,7 @@ we've advocated on my teleseminars.
 
 It could also be that your blood sugars are too low,
 then you're getting hypoglycemic, and maybe that's why you're tired. You should be measuring your
-blood sugars, not just looking at your A1C.
+blood sugars, not just looking at your A1c.
 
 Well, as I said before, our next teleseminar will be
 25th of January 2017. Thanks so much for listening. Happy holidays and a happy new year to all of you.

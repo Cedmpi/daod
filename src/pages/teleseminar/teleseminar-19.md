@@ -169,7 +169,7 @@ in a product, I believe unrelated to blood sugar. So all you have to do is look 
 total carbohydrate content and you don't have to look at a number that's been calculated
 by different formulas by different people.
 
-### Are there any vitamins or supplements that you recommend to help in reducing my A1C from 6.6 to 5.3%?
+### Are there any vitamins or supplements that you recommend to help in reducing my A1c from 6.6 to 5.3%?
 
 As I say over and over, there's no magic in the treating of diabetes.
 
@@ -209,7 +209,7 @@ many of us, many diabetics have Raynaud's phenomenon and don't bleed that easily
 finger sticks. So it's important to us to not require a lot of blood.
 
 ### Stop the Metformin or the Galvas?
-*Recently diagnosed type 2 with an A1C of 9.7% was put on Metformin 2000 milligrams a day
+*Recently diagnosed type 2 with an A1c of 9.7% was put on Metformin 2000 milligrams a day
 and Galvas 50 milligrams. By the way, Galvas is a mixture of vidagliptin, which is an SGLT2
 inhibitor and Metformin. So it's a mixture of two drugs. And this patient's doctor is giving her
 both a mixture of Metformin and vidagliptin plus additional Metformin. Why?*
@@ -269,9 +269,9 @@ eat lunch.
 So, I'm stuck with two meals a day and therefore get four shots plus maybe an extra one
 for a correction.
 
-### Should T1D with A1C of 6.8% start using basal insulin? 
+### Should T1D with A1c of 6.8% start using basal insulin? 
 *My daughter has had type 1 diabetes for 10 years,
-A1C of 6.8% (which is an average of 172 milligram per deciliter), uses only 
+A1c of 6.8% (which is an average of 172 milligram per deciliter), uses only 
 Humulin R with steady blood sugar. MD wants her on basal Lantus. Your comments?*
 
 Ah, wait. This daughter has not had type 1 for 10 years. She's 10 years old. So, she's a new type 1
@@ -432,7 +432,7 @@ sensory and motor nerves. My blood flow to feet is extremely low, almost nonexis
 And I wonder how the patient found this out. Did he have Doppler studies? Did they use ossilometry?
 I don't know.
 
-*Seeing A1C of 5.5 a month after the pain started. What can I do?
+*Seeing A1c of 5.5 a month after the pain started. What can I do?
 How long does it take to get blood flow back? What can I do?*
 
 Something is missing here. This person apparently had high blood sugars for many years.
@@ -440,7 +440,7 @@ Something is missing here. This person apparently had high blood sugars for many
 And the fact that he got his blood sugars controlled by a low carbohydrate diet
 makes me suspicious that what he calls control may not be that great.
 
-Now, an A1C of 5.5 is slightly elevated, an average blood sugar of about 120.
+Now, an A1c of 5.5 is slightly elevated, an average blood sugar of about 120.
 And the circulation doesn't magically improve when you control blood sugars.
 
 It may stop getting worse. But I was director of the Peripheral Vascular Disease Laboratory
@@ -473,7 +473,7 @@ uh, increase dietary protein and increase the mealtime insulin to cover the diet
 
 ### Random heart palpitations
 *Type 1, 64-year-old female. I switched from using a Medtronic pump
-to Tresiba insulin to hopefully gain higher control, tighter control. My A1C was 5.6
+to Tresiba insulin to hopefully gain higher control, tighter control. My A1c was 5.6
 prior to switching. However, I am experiencing random heart palpitations,
 often waking in the middle of the night.*
 
@@ -483,7 +483,7 @@ even if your blood sugars are in the normal range. Or even if they're higher tha
 but below, significantly below what they had been before. So you get a pseudo-hypoglycemia
 because you got used to higher blood sugars. That's a real possibility.
 
-The A1C was 5.6 prior to switching, which means an average blood sugar of 124.
+The A1c was 5.6 prior to switching, which means an average blood sugar of 124.
 
 And if it came down to an average of, let's say, 83,
 that's enough of a drop that you could experience these symptoms.
@@ -593,7 +593,7 @@ and the neuropathies do reverse with absolutely normal blood sugars, but it take
 
 ###  Always feeling weak with low energy and sexual desire
 
-A1C of 6.5%, (that's an average of 160 mg/dL),
+A1c of 6.5%, (that's an average of 160 mg/dL),
 but always feeling weak with low energy and sexual desire. My thyroid results, patient
 tells his thyroid results, and nowhere is there an appropriate thyroid test done.
 

@@ -95,7 +95,7 @@ women that I've treated.
 In that case, there may be value to the metformin.
 But for a slim person, I don't offhand see any use for it, but no harm either.
 
-### Type 2 male on Victoza with great results, A1C now 4.9, increased dose to the maximum [short: Victoza headaches]
+### Type 2 male on Victoza with great results, A1c now 4.9, increased dose to the maximum [short: Victoza headaches]
 *on Victoza and got more headaches even though I am not low.
 Are you finding this in your patients?
 Any suggestions?*
@@ -221,7 +221,7 @@ a little bit irritable, less cooperative and less pleasant to be with.
 
 So they're downsides, yet perhaps there may be a little less cardiac risk, but the study,
 the long-term studies that have been done, of which I can recall only two, show that
-one was for hemoglobin A1C, which corresponded to a blood sugar of around 85, and the other
+one was for hemoglobin A1c, which corresponded to a blood sugar of around 85, and the other
 was for fasting blood sugars, which was around 83, that these two values corresponded to
 lowest mortality, but below these values, there was higher mortality.
 So it may not be the wisest thing in the world to be shooting for lower and lower blood sugars
@@ -410,11 +410,11 @@ Any other automatic devices that adjust your insulin or tell you what to do are 
 Virtually everything I've seen has advocated high carbohydrate, eat whatever you want,
 and then adjust the insulin to supposedly match what you ate, which is impossible.
 What happens is these people do not have anything approaching normal blood sugars, but they
-fall prey to the claims of the American Diabetes Association that a hemoglobin A1C of anywhere
+fall prey to the claims of the American Diabetes Association that a hemoglobin A1c of anywhere
 from 6.5 to 7.5 is normal, or 8 or 9 for elderly people is normal.
 
 This is an absolute lie, so here you have people using insulin pumps and all kinds of
-machinery and getting an A1C of 7, which is an average blood sugar of about 180, which
+machinery and getting an A1c of 7, which is an average blood sugar of about 180, which
 is more than double normal.
 
 I've never seen a well-controlled patient using any of these devices for more than a
@@ -439,7 +439,7 @@ Let's see.
 *As the nerves regrow in my feet, I can feel an intense burn between my two front teeth.
 No dentist can figure out what's wrong.
 Could this be caused by nerve regrowth?
-My A1C has been below 5 for two years.*
+My A1c has been below 5 for two years.*
 
 Well, usually neuropathies begin distally, that is, furthest from the brain, so you
 start with the toes and work your way upward, and to have a neuropathy between the teeth
@@ -447,7 +447,7 @@ is very unusual.
 
 In fact, I would think that long before that you would have severe gastroparesis, which
 would prevent blood sugar control if you're taking insulin, and therefore you wouldn't
-have an A1C below 5 because of that poor blood sugar control.
+have an A1c below 5 because of that poor blood sugar control.
 This is a real puzzlement.
 
 You might find out which of your dentists has a CT device for scanning the head and

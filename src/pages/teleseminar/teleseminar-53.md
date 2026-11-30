@@ -69,9 +69,9 @@ In this [particular study, type 1 young adults were studied](https://diabetesjou
 found was they would check a blood sugar on arrival at the clinic. The greater the variation in
 blood sugar from one visit to the next, the more damage to the hippocampus of the brain was found.
 
-Highly variable blood sugars, which by the way are associated usually with high hemoglobin A1Cs,
+Highly variable blood sugars, which by the way are associated usually with high hemoglobin A1cs,
 that was a study that there were two studies that I presented at prior teleseminars. We know that
-people with higher hemoglobin A1Cs tend to have higher blood sugar variability.
+people with higher hemoglobin A1cs tend to have higher blood sugar variability.
 
 Now this study of high blood sugar variability leads to damage to a particular site in the brain
 called the hippocampus, which is responsible for the conversion of short-term memory to long-term
