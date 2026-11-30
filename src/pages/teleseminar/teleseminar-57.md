@@ -325,14 +325,23 @@ cancer. And much smaller doses of the order of 500 IU in a day can poison the en
 sugar test strips so that your blood sugar readings are not accurate. And if you have a continuous
 glucose monitor, it can also injure the enzyme in the monitor.
 
-So given enough vitamin C, you can have a high blood sugar, but it would read too low.
-And is there a solution? Yeah, there's a very good solution. Don't take IV of vitamin C. There's no
-purpose to it that I can think of, and there are potential hazards.
+Now someone sends a long link that I could not possibly recite accurately and
+says, does this study mean taking vitamin C is good for blood sugar control?
+
+And I would say that it is not good for blood sugar control. And it makes it tougher because it
+destroys the enzyme in the blood sugar test strips, so you can't use the test strips to adjust your
+blood sugars.
 
 ### Does frequent hypoglycemia affect memory?
 
-If you have loss of consciousness with convulsions, you do develop micro-hemorrhages in the brain.
-Now, I haven't had such an episode since the old days before blood sugar monitoring.
+Well, that's a good question, and what's been found is if you have a history of frequent
+hypoglycemia and frequent highs, a number of studies have shown that diabetics with frequent
+hypoglycemia also have frequent highs. 
+
+And the combination of up-down can adversely affect memory.
+The hypoglycemia alone, if you ignore the highs, is only hazardous if you have convulsions. If you
+have convulsions, you can have microhemorrhages in the brain, and I imagine given enough of them, it
+would affect memory. 
 
 ### Protein has been found in my urine. How dangerous is this to my kidneys? [short: High urine protein]
 
@@ -360,20 +369,41 @@ endocrinologists in general.
 
 ### Dr. Bernstein, are you in nutritional ketosis all the time? Do you ever test your blood ketones? If so, what is your typical blood ketone level? Dr. William Davis suggests being in ketosis all the time. Can that be detrimental to health? This is why I ask. [short: Nutritional ketosis and health]
 
-Well, I haven't tested my blood for ketones. On occasion, once a year, I'll do a 24-hour urine, and
-also they'll do a dipstick on it. And I can't recall there being any ketones in the urine.
+I can't think of anyone who's been longer in ketosis than yourself. Well, I never test my blood for
+ketones. I never have a high enough blood sugar for me to worry about ketoacidosis. Many people,
+non-diabetics, have fasting ketosis, so you'll see on routine urine screens, first urine in the
+morning, of many people that they'll have a trace of ketones when they come to the lab in the
+morning. The only time my urine has ever been tested for ketones, since I've been measuring my blood
+sugars, which is, I guess, the first time I've ever tested ketones.
 
-I'm not seeking to generate ketones in my urine. I've been on 50 years of a low-carbohydrate diet,
-so the low-carbohydrate diet hasn't done me any harm regardless of what Dr. William Davis says. So,
-I can't answer your question.
+I've been measuring my blood sugars, which is, I guess, over 50 years, is when I will periodically
+every few years get a 24-hour urine to see, to calculate my creatinine clearance, to see how my
+kidneys are doing. The lab usually automatically does a urine dipstick on the 24-hour urine. They've
+never had positive ketones on the dipstick. In the course of 24 hours, every few years, I haven't
+had any ketones in my urine. This reminds me that so many diabetics have been advised to show
+ketones in their urine, and to actually test their blood for ketones, which is an utter waste of
+time.
 
-I doubt that I have nutritional ketosis. If you're on a low-carbohydrate diet and getting adequate
-protein, the only time you might have ketones in your urine would be if you wake up after fasting
-overnight. You wake up in the morning, you might have some ketones.
+The only reason for testing, I can think of maybe two reasons for testing for ketones. If you're
+trying to lose weight, and you don't own a scale, and you have a test, and you don't know what to do
+with it, and you don't know what to do with it, and you don't know what to do with it, if you're
+trying to lose weight, and you don't own a scale, and you have a urine dipstick for ketones, and
+you're not diabetic, so you don't have to worry, or if you're diabetic and you have blood sugar
+meter, no, it's not high, you can determine that you're burning fat if you find ketones in urine.
 
-If you're pregnant, most pregnant women, non-diabetics, when they wake up in the morning have
-ketones because they have two creatures on board trying to get nutrition from the fat that was built
-up during the first trimester. So, I'm not going to worry about this.
+You can also determine you're burning blood, but why pay for an expensive machine to do that for
+you? The real reason for checking for ketones is if you have very high blood sugars, well, I should
+put it a different way. If I'm treating a patient who's got vomiting, or vomiting and diarrhea, and
+is severely dehydrated, and I want to prevent their blood sugars from going too high, I have to
+prevent ketoacidosis, and the ADA doesn't care what their blood sugars are, but they do say that if
+someone's in danger of ketoacidosis, nausea and vomiting, you have to test their urine for ketones.
+
+So I have them test their urine for ketones, but what we're doing anyway, which is keeping their
+blood sugars normal, is preventing ketoacidosis. So there's no value to testing, because we're
+preventing ketoacidosis anyway, but if something happens to them, and someone wants to sue all the
+doctors, if I get caught for not testing the urine for ketones, it's malpractice according to the
+ADA. The fact that I'm preventing ketoacidosis is not what's important.
+
 
 ### I'm a 23 year old male and weigh about 150 pounds (68 kg). I'm just curious, as my insulin doses are so low, currently doing one and a half units of Tresiba twice a day. Also, I take 1 unit for 20 grams of protein and 1 unit for 12 grams of carb. [short: Low insulin requirements]
 
