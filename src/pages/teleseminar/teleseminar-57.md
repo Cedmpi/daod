@@ -325,6 +325,10 @@ cancer. And much smaller doses of the order of 500 IU in a day can poison the en
 sugar test strips so that your blood sugar readings are not accurate. And if you have a continuous
 glucose monitor, it can also injure the enzyme in the monitor.
 
+So given enough vitamin C, you can have a high blood sugar, but it would read too low.
+And is there a solution? Yeah, there's a very good solution. Don't take IV of vitamin C. There's no
+purpose to it that I can think of, and there are potential hazards.
+
 ### Does frequent hypoglycemia affect memory?
 
 If you have loss of consciousness with convulsions, you do develop micro-hemorrhages in the brain.
