@@ -28,7 +28,7 @@ hard to believe that people with a potentially fatal disease know so little abou
 ### Special subject: TypeOneGrit study in the New York Times
 
 Before we start answering questions, I want to let you know that we had an article published on May
-15th, 2018 in the New York Times about the study we did that was published in the journal Pediatrics
+15th, 2018 in the New York Times about the study we did that was [published in the journal Pediatrics](https://publications.aap.org/pediatrics/article-abstract/141/6/e20173349/37619/Management-of-Type-1-Diabetes-With-a-Very-Low)
 a week earlier. This was a study of a group from TypeOneGrit, which I mentioned before.
 TypeOneGrit, which is a Facebook group that uses my book diabetes as a guide.
 

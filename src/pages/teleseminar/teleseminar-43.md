@@ -169,7 +169,7 @@ The ADA may recommend it for some patients but even the ADA has begun to think a
 dosing as we advocate in my book.
 
 Certainly what the doctors are telling you are incorrect and when you talk about growth, I remember
-back in the 1980s when Bill Tamburlaine at Yale published studies showing that type 1 diabetics
+back in the 1980s when [Bill Tamborlane at Yale published](https://pubmed.ncbi.nlm.nih.gov/7050326/) studies showing that type 1 diabetics
 would initially go off their growth curve. There are Iowa state growth curves that are used around
 the country now and each kid has his own curve and when they became diabetic, their growth and
 usually their weight went below their prior curve and then when he normalized blood sugars, they

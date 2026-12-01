@@ -205,7 +205,7 @@ it up. I couldn't find out anything significant about it, but I did not call the
 ### My daughter is 14 years old and has just been diagnosed as type 1. People say because she is still growing, what do you recommend? But her lunch box.  [short: Maintain normal growth with type 1 diabetes?]
 
 I suggest that you read my book, Diabetes Solution.  
-To perpetuate normal growth, you need normal blood sugars. This was demonstrated by Bill Tamburlaine
+To perpetuate normal growth, you need normal blood sugars. This was demonstrated by Bill Tamborlane
 at Yale. About 40 years ago.
 
 And I see this over and over in my patients. I see kids who have stopped growing. They come in here. We
