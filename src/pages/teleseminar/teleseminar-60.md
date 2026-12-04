@@ -1,10 +1,10 @@
 ---
 layout: ../../layouts/TeleseminarLayout.astro
 title: 60. Teleseminar
-source: https://www.youtube.com/watch?v=gAZQKvuRmhY
+source: https://www.youtube.com/watch?v=zuyo5vXLH1w
 ---
 
-Hi, this is Dr. Bernstein with our October 2020 tele-seminar.
+Hi, this is Dr. Bernstein with our October 2020 teleseminar.
 Before we start answering questions, there are a couple of special subjects I want to
 go over.
 
@@ -175,7 +175,7 @@ When my urine is tested, there are no ketones and the only time it's necessary t
 for ketones is if you have very high blood sugars and dehydration.
 Now there's one other possibility.
 
-There are some questions about medication for type 2 diabetes called SGL-2 antagonists.
+There are some questions about medication for type 2 diabetes called SGLT2 antagonists.
 These substances which cause the kidneys to pour out glucose lowers blood sugar by dumping
 the excess glucose in your urine can also cause ketones in the urine and can also cause
 dehydration.
@@ -241,7 +241,7 @@ if he or she did, doesn't remember his or her biochemistry.
 
 ### You don't recommend Jardiance. Why? 
 
-Jardiance is an SGL2 antagonist, the type that I mentioned earlier, and this is a personal
+Jardiance is an SGLT2 antagonist, the type that I mentioned earlier, and this is a personal
 prejudice because I'm fearful about the notion of shunting excess glucose through the kidneys
 at an accelerated rate.
 

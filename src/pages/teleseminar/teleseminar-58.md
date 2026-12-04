@@ -54,7 +54,7 @@ Next article is, I found quite interesting, [enhanced release of glucose into th
 of the intestine associated with metformin treatment as revealed by PET scan](https://diabetesjournals.org/care/article-abstract/43/8/1796/35606/Enhanced-Release-of-Glucose-Into-the-Intraluminal). This is also in the
 Journal of Diabetes Care in August of 2020. It tells us that one of the many effects that metformin
 has on the body is to cause excess blood sugar to be released into the intestines, into the stool.
-So here we have a class of substances called SGL2 antagonists, which get the user to put glucose
+So here we have a class of substances called SGLT2 antagonists, which get the user to put glucose
 into their urine, forcing a lot of glucose through the kidneys.
 
 And now we learn that metformin gets glucose into the stool. I think it's a lot safer to get glucose

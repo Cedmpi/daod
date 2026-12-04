@@ -389,12 +389,12 @@ have high blood sugars all the time, you're constantly peeing and losing fluid, 
 had high blood sugars, you'd be constantly thirsty. So that's one possible cause of a constant
 thirst.
 
-Another possible cause would be if you're diabetic and you're taking an SGL-2 inhibitor. This is a
+Another possible cause would be if you're diabetic and you're taking an SGLT2 inhibitor. This is a
 class of drugs that cause you to pee away excess glucose. Diabetics with elevated blood sugars are
 forced to pee even more than the average diabetic with a high blood sugar, and there's a high
 incidence of dehydration in these individuals.
 
-In fact, I've had some new patients – new to me, that is – who had been put on these SGL-2
+In fact, I've had some new patients – new to me, that is – who had been put on these SGLT2
 inhibitors, and their blood tests showed signs of dehydration. They had usually high hematocrits,
 low sodium from peeing a lot, et cetera.
 
