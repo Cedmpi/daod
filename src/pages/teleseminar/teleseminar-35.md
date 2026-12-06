@@ -429,7 +429,7 @@ disease. There are certain antibiotic ointments that are broad spectrum. If it's
 infected, then probably the gentian violet would be of value, but you have to get the pressure off,
 and that certainly means wider shoes.
 
-### I've had type 1 diabetes for over 40 years and follow your recommended low carb diet. I take two split doses of Trisiba daily. My problem is with dawn phenomenon. Some days I experience profound rise in glucose from 6 a.m. to 10 a.m., goes from 80 to 160, and other days I do not experience such rise. Do you have any thoughts about what can be done about that? [short: What can I do about variable dawn phenomenon?]
+### I've had type 1 diabetes for over 40 years and follow your recommended low carb diet. I take two split doses of Tresiba daily. My problem is with dawn phenomenon. Some days I experience profound rise in glucose from 6 a.m. to 10 a.m., goes from 80 to 160, and other days I do not experience such rise. Do you have any thoughts about what can be done about that? [short: What can I do about variable dawn phenomenon?]
 
 My first thought is that something, the fact that it varies from day to day, something may be going
 on. It might be something inflammatory.
@@ -438,7 +438,7 @@ My first thought would be to take some time release Glupifage, Glupifage XR, and
 bedtime, and it's not likely to cause dramatic reductions in blood sugar, but it does have the
 possibility of preventing a rise, so that's worth trying.
 
-Then you might take your Trisiba at 3 o'clock in the morning, which is three hours before you arise,
+Then you might take your Tresiba at 3 o'clock in the morning, which is three hours before you arise,
 and that might do the job. The trouble is that's interfering with your sleep.
 
 One other possibility would be to assume that something inflammatory is going on and asking your

@@ -467,9 +467,9 @@ Well, the one thing I worry about is that you've had very poorly controlled diab
 It's almost a certainty that you have gastroparesis, and I therefore suggest that you read the
 chapter in the book about gastroparesis.
 
-### I use very little insulin, 10 units of Trisiba, and typically one to 4 units of Fiasp per meal. Needless to say, I throw out a lot of insulin each month because it expires. Is that true, or can I still use the same cartridge of insulin after a month of use? If so, how much longer? [short: Can I use an insulin cartridge after a month?]
+### I use very little insulin, 10 units of Tresiba, and typically one to 4 units of Fiasp per meal. Needless to say, I throw out a lot of insulin each month because it expires. Is that true, or can I still use the same cartridge of insulin after a month of use? If so, how much longer? [short: Can I use an insulin cartridge after a month?]
 
-Well, first of all, there are 300 units in a cartridge of Trisiba, and if you're taking 10 units a
+Well, first of all, there are 300 units in a cartridge of Tresiba, and if you're taking 10 units a
 day, it's actually more than 10 units because you need 2 units to fill the needle. And even if
 you're reusing the needles, probably every three days you're squirting away two units to fill the
 needle because you've changed needles. So the 300 units are going to last you 30 days.
@@ -479,8 +479,8 @@ days.
 
 So why are you throwing out any insulin? You're using up a cartridge in less than a month.
 
-Now furthermore, if you were taking less insulin and it took two months, that Trisiba is still
-working. I would keep the Trisiba pen in the refrigerator, and it certainly will last you at least
+Now furthermore, if you were taking less insulin and it took two months, that Tresiba is still
+working. I would keep the Tresiba pen in the refrigerator, and it certainly will last you at least
 two months after you've started using it.
 
 Well, that's it for our May 2019 Teleseminar. Thanks for watching and listening.

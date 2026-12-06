@@ -332,7 +332,7 @@ There are other treatments for lupus besides prednisone. For example, there are 
 are antibodies to certain inflammatory cells, and there's at least one anti-malarial drug that's
 used to treat lupus, so make sure that your physician is a specialist in lupus.
 
-### I know that, in your opinion, regular human insulin bolus, Actrapid, where I live, has its advantages when on a low-carb, high-protein diet, but what about basal human insulin? Are newer insulins, for example, Trisiba, just plain better? [short: Basal human insulin?]
+### I know that, in your opinion, regular human insulin bolus, Actrapid, where I live, has its advantages when on a low-carb, high-protein diet, but what about basal human insulin? Are newer insulins, for example, Tresiba, just plain better? [short: Basal human insulin?]
 
 Well Insulatard is NPH insulin, which is not a basal insulin. It's an intermediate-acting insulin.
 

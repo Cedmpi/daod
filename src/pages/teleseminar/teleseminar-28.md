@@ -126,11 +126,11 @@ are in the range of 75 to 80 mg/dL,
 you could stop the basal insulin.
 
 But otherwise, what I would recommend is that you consider
-switching to Trisiba and not using NovoRapid for meals.
+switching to Tresiba and not using NovoRapid for meals.
 NovoRapid is the British equivalent of Novolog,
 which is too fast for a low-carb, high-protein diet for most of us.
 So most of us would do better using regular or crystalline insulin
-and probably Trisiba as the basal insulin.
+and probably Tresiba as the basal insulin.
 
 But the important thing is that this person's blood sugars
 of 71 to 100 are a little on the high side
