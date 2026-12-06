@@ -11,7 +11,7 @@ of the year.
 ### Special subject: Brain changes from elevated blood sugars
 
 Before we go through questions, I want to cover one little article that came
-out in the past month. It was in the journal Diabetes, and it's another one of these articles
+out in the past month. It was in the [journal Diabetes](https://diabetesjournals.org/diabetes/article-abstract/69/11/2458/39652/Structural-Alterations-in-Deep-Brain-Structures-in), and it's another one of these articles
 that shows damage to the brain caused by elevated blood sugars. I've said before that I've been
 seeing these articles at the rate of one or two every month, and it appears that each
 one of these deals with a different aspect of brain damage. This particular one looked
