@@ -462,7 +462,9 @@ out your search engine and look on the internet for what doctors perform RR inte
 
 You may find someone and you may not, I just don't know.  
 This is a routine test in research studies, and if your doctor either participated in
-the DCCT trial or in the ACCORD trial or of a number of other large scale clinical trials
+the [DCCT trial](https://diabetesjournals.org/care/article/37/1/9/31789/The-Diabetes-Control-and-Complications-Trial)
+or in the [ACCORD trial](https://diabetesjournals.org/care/article/33/5/983/27086/Epidemiologic-Relationships-Between-A1c-and-All)
+or of a number of other large scale clinical trials
 on diabetics, then there's a good chance he or she may know how to do RR studies.
 
 I've run into several physicians who knew how to do it, because they were active in
