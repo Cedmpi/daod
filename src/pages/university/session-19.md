@@ -8,8 +8,14 @@ Today's subject is going to relate to brain development in children.
 It looks like it is universal, virtually, for endocrinologists to warn parents that children need a lot of carbohydrate for the development of their brains.
 They tell them this even though our ancestors evolved with very little carbohydrate in their diets.
 
-They tell them this in spite of the fact that many articles have been published recently in the diabetes journals showing the brain damage that occurs rapidly in young children who manage to achieve high blood sugars thanks to the high carbohydrate diets that are being universally recommended.
-I even had a five-year-old child come in here last week from Germany where the German endocrinologists are copying the endocrinologists in the United States and advocating high carbohydrate diets.
+They tell them this in spite of the fact that many articles have been published recently in the diabetes journals
+[[0](https://diabetesjournals.org/diabetes/article-abstract/64/5/1770/40484/Longitudinal-Assessment-of-Neuroanatomical-and)],
+[[1](https://diabetesjournals.org/diabetes/article-abstract/65/2/476/40142/Variations-in-Brain-Volume-and-Growth-in-Young)],
+[[2](https://diabetesjournals.org/care/article/37/2/332/29240/Alterations-in-White-Matter-Structure-in-Young)], 
+[[3](https://diabetesjournals.org/care/article/35/11/2167/30820/White-Matter-Structural-Differences-in-Young)],
+[[4](https://diabetesjournals.org/diabetes/article-abstract/69/11/2458/39652/Structural-Alterations-in-Deep-Brain-Structures-in)],
+showing the brain damage that occurs rapidly in young children who manage to achieve high blood sugars, thanks to the high carbohydrate diets that are being universally recommended.
+I even had a 5 year old child come in here last week from Germany where the German endocrinologists are copying the endocrinologists in the United States and advocating high carbohydrate diets.
 
 In this particular case, the mother was fed up with the roller coaster blood sugars that she was getting from the high carbohydrate diet and on her own lowered the blood sugar swing by cutting the carbohydrate in her son's diet and eventually ended up coming here because she wanted normal blood sugars.
 
