@@ -14,6 +14,8 @@ They tell them this in spite of the fact that many articles have been published 
 [[2](https://diabetesjournals.org/care/article/37/2/332/29240/Alterations-in-White-Matter-Structure-in-Young)], 
 [[3](https://diabetesjournals.org/care/article/35/11/2167/30820/White-Matter-Structural-Differences-in-Young)],
 [[4](https://diabetesjournals.org/diabetes/article-abstract/69/11/2458/39652/Structural-Alterations-in-Deep-Brain-Structures-in)],
+[[5](https://diabetesjournals.org/care/article-abstract/44/4/983/138591/Impact-of-Type-1-Diabetes-in-the-Developing-Brain)],
+
 showing the brain damage that occurs rapidly in young children who manage to achieve high blood sugars, thanks to the high carbohydrate diets that are being universally recommended.
 I even had a 5 year old child come in here last week from Germany where the German endocrinologists are copying the endocrinologists in the United States and advocating high carbohydrate diets.
 
