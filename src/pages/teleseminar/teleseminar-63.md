@@ -322,7 +322,7 @@ reverse your high blood pressure. There's a possibility that it can.
 ### My 6 year old has type 1 diabetes and refuses your dietary approach. And is always sneaking goodies. How can I convince him to eat like the other kids we see on the TypeOneGrit who are doing so well? [short: Helping a child follow a low-carb diet]
 
 I think she wants them to eat like the parents of the
-other kids on TypeOneGrit. And this is—my philosophy is that if there's a type 1 diabetic
+other kids on TypeOneGrit. And this is my philosophy is that if there's a type 1 diabetic
 in your family, everyone should be on a low-carb diet for 2 reasons.
 
 One, you don't want that kid to feel all alone and different from everyone else. He's got enough differences as it is.
