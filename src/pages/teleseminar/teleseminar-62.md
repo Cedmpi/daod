@@ -122,7 +122,7 @@ I have people taking insulins that are diluted 9 to 1 so that each unit is only 
 tenth of a unit. You could dilute even more than that so that each unit would be a fifteenth or
 twentieth of a unit, but with NPH, you might need three or four shots in the course of a day.
 
-### I have an A1C of 5.3%. I see sugar spikes up to 190 after eating any kind of carbohydrate. Am I diabetic? My doctor says this is fine? [short: Diabetic with A1C of 5.3% ?]
+### I have an A1c of 5.3%. I see sugar spikes up to 190 after eating any kind of carbohydrate. Am I diabetic? My doctor says this is fine? [short: Diabetic with A1c of 5.3% ?]
 
 Well, here's another place where it makes sense to use common sense.  
 It depends on the kind of carbohydrate and the timing of the carbohydrate.
@@ -182,7 +182,7 @@ doctor tells you, you take a shot of insulin according to his formula or an ADA 
 to bring your blood sugar down. It's a guarantee to have chronically high blood sugars,
 and also very low blood sugars, because you really don't know what you're doing.
 
-### I was told I'm pre-diabetic. I adjusted my diet. I am 33 female, 125 pounds. My recent A1C was 5.3%. I monitor my sugar at home. Recently, I see levels at 170 an hour or so after eating blueberries with unsweetened plain yogurt, and then a bowl of low-carb chicken stew. Would this indicate that I am actually diabetic? [short: Pre-diabetic with A1C of 5.3% ?]
+### I was told I'm pre-diabetic. I adjusted my diet. I am 33 female, 125 pounds. My recent A1c was 5.3%. I monitor my sugar at home. Recently, I see levels at 170 an hour or so after eating blueberries with unsweetened plain yogurt, and then a bowl of low-carb chicken stew. Would this indicate that I am actually diabetic? [short: Pre-diabetic with A1c of 5.3% ?]
 
 Well, it smells like it, but I can't be really
 sure because it depends how many blueberries you ate. You may have gone out with a big basket,
@@ -192,7 +192,7 @@ they'll raise your blood sugar. So I think that you ought to wise up and skip th
 
 You might want to read my book, Diabetes Diet.
 
-### I'm a 48 year old male who has type 1 diabetes for 24 years. I eat high fat, medium protein, and practice intermittent fasting. My A1C is 4.8%. I've noticed an increased sensitivity to protein that causes a blood sugar spike roughly four and a half hours after consumption. So food such as chicken breast or salad causes my blood sugar to rise from stable 75 to over 180. This is a new phenomenon for me. Wondering what can cause an increase in protein sensitivity like this and what I can do? [short: Delayed blood sugar spike after protein]
+### I'm a 48 year old male who has type 1 diabetes for 24 years. I eat high fat, medium protein, and practice intermittent fasting. My A1c is 4.8%. I've noticed an increased sensitivity to protein that causes a blood sugar spike roughly four and a half hours after consumption. So food such as chicken breast or salad causes my blood sugar to rise from stable 75 to over 180. This is a new phenomenon for me. Wondering what can cause an increase in protein sensitivity like this and what I can do? [short: Delayed blood sugar spike after protein]
 
 Well, I just had a phone call from a patient whom I am treating.
 
@@ -268,7 +268,7 @@ Building muscle mass helps reduce insulin resistance, but exercising strenuously
 may be dangerous, especially if you're overweight. So be wise to get medical consultation
 before you attempt any exercise.
 
-### Is it safe for an 83 year old man with stage 2-3 chronic kidney disease and an A1C of 5.3 to 5.4 to take small doses of metformin for its many benefits? [short: Metformin with chronic kidney disease?]
+### Is it safe for an 83 year old man with stage 2-3 chronic kidney disease and an A1c of 5.3 to 5.4 to take small doses of metformin for its many benefits? [short: Metformin with chronic kidney disease?]
 
 I would say that since you have advanced kidney disease,
 or let's call it mild to moderate kidney disease, you ought to consult your nephrologist.
@@ -422,7 +422,7 @@ by a study at the University of Alabama in Birmingham, and that seems to prolong
 honeymoon period. Certainly, normal blood sugars around the clock, and that's around 75 mg/dL,
 should preserve the honeymoon period.
 
-### Some people in our type 1 community are now saying: 'time and range', is better than A1C to assess how good a type 1 patient is doing with regard to blood sugar, blood glucose levels. Could you share your perspective on this? [short: Is time and range better then A1C?]
+### Some people in our type 1 community are now saying: 'time and range', is better than A1c to assess how good a type 1 patient is doing with regard to blood sugar, blood glucose levels. Could you share your perspective on this? [short: Is time and range better then A1c?]
 
 Please note that statements seem to come from people marketing continuous glucose monitors
 and continuous glucose monitor pump systems. They're also being marketed by the ADA, JDRF,

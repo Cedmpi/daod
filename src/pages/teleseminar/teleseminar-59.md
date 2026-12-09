@@ -19,7 +19,7 @@ enough insulin.
 So I could be totally wrong in my guess, therefore you should be consulting with your doctor
 and look on my responses as just general information.
 
-### Special subject: A1C and heart attack risk
+### Special subject: A1c and heart attack risk
 
 Before we answer questions, we have an article that was published in one of the diabetes
 journals, Diabetes Care, which is a publication of the American Diabetes Association, and
@@ -126,23 +126,23 @@ until days before diagnosis.
 Just like a little warning, if you have one kid with diabetes and the other kid who's
 becoming irascible, you better check his blood sugar.
 
-### I am a type 1 diabetic female. My son is almost 5 years old. Do you think I need to, and at what age, request yearly A1C tests for him? [short: A1C testing for child?]
+### I am a type 1 diabetic female. My son is almost 5 years old. Do you think I need to, and at what age, request yearly A1c tests for him? [short: A1c testing for child?]
 
 Well, he certainly is at risk, and any other children that you may have would be at risk
 and should be checked periodically.
 
 Now, I don't like having kids get a venipuncture, and I didn't like it when I was a kid.
 What I'd recommend is if his pediatrician requires blood tests with a venipuncture in
-a vein once a year, throw in an A1C and let them check at that time.
-Don't give him an extra venipuncture just to get the A1C.
+a vein once a year, throw in an A1c and let them check at that time.
+Don't give him an extra venipuncture just to get the A1c.
 
-Also, there are diabetologists who, like me, have an A1C machine that works from a finger stick.
+Also, there are diabetologists who, like me, have an A1c machine that works from a finger stick.
 It's an expensive machine.  
-It's not the low-cost disposable A1C test, which I found to be inaccurate, but it's a
+It's not the low-cost disposable A1c test, which I found to be inaccurate, but it's a
 costing machine that the doctor has in his office.
 
 That just requires a finger stick.  
-If he has one, you can get a finger stick anytime that you feel like checking his A1C.
+If he has one, you can get a finger stick anytime that you feel like checking his A1c.
 Another way to track blood sugar would be to get a finger stick blood sugar, let's say,
 one hour and two hours after breakfast, and maybe 6 months later, you give the kid the
 same breakfast, check the blood sugar, actually check it at the time that he starts to eat
@@ -150,7 +150,7 @@ the breakfast, and one hour and two hours later.
 
 If you see that his blood sugars are going up, you've got a warning.
 Now you've got to look into this more carefully.  
-It may not even require an A1C, although that's a good idea, but just finding that blood sugars
+It may not even require an A1c, although that's a good idea, but just finding that blood sugars
 are going up after meals and they didn't formally go up after meals is a very good
 sign that this kid may already be mildly diabetic.
 
@@ -473,7 +473,7 @@ So check the blood vitamin levels before you get pregnant, and you could take, i
 low, which I doubt, if you eat the vegetables and the proteins that we recommend, if they
 are low, you can take supplements.
 
-### Type 1 diabetic since April 2019, following your diet with much success. Most recent A1C 4.8. I have heard that blood sugars are harder to control when one is pregnant. What advice do you have for managing type 1 with your method during pregnancy? [short: Managing type 1 diabetes during pregnancy]
+### Type 1 diabetic since April 2019, following your diet with much success. Most recent A1c 4.8. I have heard that blood sugars are harder to control when one is pregnant. What advice do you have for managing type 1 with your method during pregnancy? [short: Managing type 1 diabetes during pregnancy]
 
 Well, I already said normal blood sugars for 3 months prior.
 The insulin needs are going to increase initially to cover the growing fetus.

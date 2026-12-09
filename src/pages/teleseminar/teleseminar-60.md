@@ -394,7 +394,7 @@ it's very profitable for them and I doubt that it would be profitable for you.
 
 Beware of people who sell on the internet.
 
-### Recently diagnosed with MODI (that's Maturity Onset Diabetes of Youth). I'm currently on a low-carb diet with three units of Tresiba per day. My A1C is 5.4%. That's an average blood sugar of about 116 and I'm being encouraged to switch to a sulfonylurea instead. My concern is what is the point of making this transition if the most likely scenario is to return to insulin a few years down the line. [short: MODY and sulfonylurea treatment]
+### Recently diagnosed with MODI (that's Maturity Onset Diabetes of Youth). I'm currently on a low-carb diet with three units of Tresiba per day. My A1c is 5.4%. That's an average blood sugar of about 116 and I'm being encouraged to switch to a sulfonylurea instead. My concern is what is the point of making this transition if the most likely scenario is to return to insulin a few years down the line. [short: MODY and sulfonylurea treatment]
 
 Well, first of all, if your average blood sugar is 116, you should be doing something
 to get it lower.

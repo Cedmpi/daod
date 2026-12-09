@@ -150,7 +150,7 @@ diabetes leads to functional decline and disability in older adults](https://dia
 disability, they did a number of tests, whether you can stand up from sitting in a chair without
 outside help, how rapidly you can walk across the room, tests of cognitive ability and memory, etc.
 
-And pre-diabetes was defined as an A1C between 5.7 and 6.4. Now, 5.7 is an average blood sugar of
+And pre-diabetes was defined as an A1c between 5.7 and 6.4. Now, 5.7 is an average blood sugar of
 approximately 128 mg/dL. So, again, this reiterates something I've been saying for years, that even
 slight blood sugar elevations can cause damage if they occur over a long enough period of time.
 
