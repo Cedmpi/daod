@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/TeleseminarLayout.astro
-title: Teleseminar 72
+title:  72. Teleseminar 
 source: https://www.youtube.com/watch?v=6UdiZ5ZUffg
 ---
 
@@ -295,192 +295,236 @@ So there have been many claims of cures or the diabetes normalized, because with
 of medications or insulin or whatever they get the A1c down to 6.7 and it's a claim that's
 not valid. 6.7 is not a normal blood sugar.
 
-### Mostly we eat low carb, but I let my 7 year old son eat whatever he likes on the weekends. His last A1c is 5.9% (which is an average blood sugar around 135). It's hard to cut back his carbs and the doctor says under 6% is his best patient. What do you think? [short: Letting child eat whater ever Weekend carbs and a child’s A1c]
+### Mostly we eat low carb, but I let my 7 year old son eat whatever he likes on the weekends. His last A1c is 5.9% (which is an average blood sugar around 135). It's hard to cut back his carbs and the doctor says under 6% is his best patient. What do you think? [short: Weekends letting child eat anything A1c 5.9%]
 
-Well I've seen I've heard from patients usually listeners to the video who sent in questions
-who have been told that when they have an A1c of 5.9% they're the worst patient because
+Well, I've heard from patients usually listeners to the video, who sent in questions,
+who have been told that when they have an A1c of 5.9%, they're the worst patient because
 most of the endocrinologists at least like to see the blood sugars very high especially
 in children.
 
-So you may be the best patient for some doctors or your son may be the worst patient for other
+So you may be the best patient for some doctors, or your son may be the worst patient for other
 doctors.
 
-### What electrolyte supplements should I try if I find myself constipated?
+### What electrolyte supplements should I try if I find myself constipated? [short: Supplements for constipation?]
 
-First of all I doubt that electrolytes relieve constipation.
-You may be thinking about advice I've given for people with diarrhea that if they're losing
+First of all, I doubt that electrolytes relieve constipation. 
+You may be thinking about advice I've given for people with diarrhea, that if they're losing
 a lot of fluid they may need electrolyte replacement but that has nothing to do with constipation.
 
-I usually for people with long standing diarrhea or vomiting well vomiting you can't hold down
-oral fluids that's another story it's covered in my videos and in my book but low rather
-sugar-free commercial electrolyte solutions like power light sugar-free power light or
+I usually for people with long standing diarrhea or vomiting, well vomiting you can't hold down
+oral fluids that's another story, it's covered in my videos and in my book, but low rather
+sugar-free commercial electrolyte solutions, like sugar-free power light or
 power light zero or Gatorade zero would be possible electrolyte solutions for diarrhea.
 
-### Please comment on ApoB should I be getting it measured what do I do if it's elevated?
+### Please comment on ApoB, should I be getting it measured, what do I do if it's elevated? [short: ApoB]
 
-Well ApoB is one of many measures that you could find in the blood that suggests a risk
-for heart disease or cerebrovascular disease but it's just one of many.
-I just started with a new patient on Skype a virtual patient and I looked at many blood
-borne risk factors and as I recall his ApoB was fine but he had high fibrinogen high C
-reactive protein elevated D dimer so there are many things
-that you could look at and the main thing that you could do about them is normalizing
+Well, ApoB is one of many measures that you could find in the blood, that suggests a risk
+for heart disease or cerebrovascular disease, but it's just one of many.
+
+I just started with a new patient on Skype, a virtual patient and I looked at many blood
+borne risk factors and as I recall his ApoB was fine, but he had high fibrinogen high C-
+reactive protein, elevated D-Dimers, so there are many things
+that you could look at and the main thing that you could do about them, is normalizing
 blood sugar if you're diabetic because what we see is that many of these risk factors
 diminish when we control the blood sugars.
 
-Now there's one other thing that might have an effect on some but not necessarily all
-of the risk factors and that's exercise but you have to be very careful about the kind
-of exercise you do because if you're already at risk of a heart attack you might give yourself
-one by doing the exercise reminds me of a friend of mine many years ago who was older than I but
-I was maybe in my 30s then maybe in my 20s his name was Maurice he lived in Chicago and he had
+Now there's one other thing that might have an effect on some, but not necessarily all
+of the risk factors and that's exercise, but you have to be very careful about the kind
+of exercise you do, because if you're already at risk of a heart attack you might give yourself
+one by doing the exercise.
+
+Reminds me of a friend of mine many years ago, who was older than I but
+I was maybe in my 30s then maybe in my 20s his name was Maurice, he lived in Chicago and he had
 a little bit of pain in his chest so he decided he was going to test it and he ran up and down
-the stairs and dropped dead so depending upon your age and your how long you've been exposed
+the stairs and dropped dead, so depending upon your age and your how long you've been exposed
 to these risk factors exercise can be dangerous and you should consult a cardiologist before you
 embark on any new exercise. 
 
-### My daughter is following your protocol with great success she is going to go away to college and wants your advice and ideas about social drinking. [short: Social drinking for a college student with diabetes]
+### My daughter is following your protocol with great success, she is going to go away to college and wants your advice and ideas about social drinking. [short: Social college drinking]
 
-Oh boy. Well this brings up another interesting story that might be worth listening to. I belong
+Oh boy. Well, this brings up another interesting story that might be worth listening to. I belong
 to a fraternity when I was in college and they used to have beer parties every Saturday and
-they'd order a barrel of beer and the guys would all get drunk and I might have one glass because
+they'd order a barrel of beer and the guys would all get drunk and I might have one glass, because
 I knew I was type 1 diabetic and I knew that intoxication could get confused with hypoglycemia
-and I frequently could feel the effects of hypoglycemia know my blood sugar was low I
-need something to bring it up so I was fearful of consuming any alcohol 
+and I frequently could feel the effects of hypoglycemia, know my blood sugar was low I
+need something to bring it up so I was fearful of consuming any alcohol.
 
-but there was one time that
-there was a block party at Columbia University and we were supposed to put on a show and I don't know
-why I was I yeah I can guess why I was asked to sing a song because I knew all the songs of Tom
-Lehrer who was a professor of mathematics at Harvard but he became he got interested
-into in hallucinatory drugs and became a nightlife pianist singing songs turned on by the hallucinatory
-drugs and I was asked to sing a song which was called the old dope peddler and we're
+But there was one time, that there was a block party at Columbia University
+and we were supposed to put on a show and I don't know
+why, why I was asked to sing a song because I knew all the songs of Tom
+Lehrer, who was a professor of mathematics at Harvard, but he got interested
+into in hallucinatory drugs and became a nightlife pianist, singing songs turned on by the hallucinatory
+drugs.
+
+And I was asked to sing a song which was called the old dope peddler and we're
 rehearsing in the fraternity house all day and I have a sore throat and my mother used to give
-me terpen hydrate with codeine to treat sore throats because the pain would go away so in
-here I'm supposed to be singing we're practicing so I have a six ounce bottle of terpen hydrate
-and codeine and by the time we have to go to the block party I finished the whole bottle and I can
-barely walk because codeine is a narcotic and they helped me onto the stage I sing my song in
+me terpin hydrate with codeine to treat sore throats because the pain would go away, so in
+here I'm supposed to be singing we're practicing so I have a 6 ounce bottle of terpin hydrate
+and codeine and by the time we have to go to the block party, I finished the whole bottle and I can
+barely walk because codeine is a narcotic and they helped me onto the stage, I sing my song in
 my pocket I had a handful of cigarettes that I threw out to the audience at the end of the
-song that was supposed to be marijuana and I don't remember anything after that fortunately I guess I
-didn't develop hypoglycemia but I woke up the next morning in my bed
+song that was supposed to be marijuana and I don't remember anything after that, fortunately I guess I
+didn't develop hypoglycemia but I woke up the next morning in my bed.
 
-I don't recommend drinking
-while at college I think it can be extremely dangerous you've heard stories about what they've
-done with both boys and girls in college they where they have the drinks that have been doped
-or modified girls have been sexually abused and certainly if you have diabetes you don't want to
-be even exposed to the liquor because the hazards
+I don't recommend drinking while at college, I think it can be extremely dangerous,
+you've heard stories about what they've
+done with both boys and girls in college, they have the drinks that have been doped
+or modified, girls have been sexually abused and certainly if you have diabetes you don't want to
+be even exposed to the liquor because the hazards.
 
 What I would advise is that if you're going to
-college you go to a college near home so you could go home be home at night and near your parents
-
-that you wear a continuous glucose monitor and have several followers that's people who can read
-your monitor from their cell phones and that your parent your parents could be monitors but also
+college, you go to a college near home, so you could go home, be home at night and near your parents
+that you wear a continuous glucose monitor and have several followers, that's people who can read
+your monitor from their cell phones and that your parents could be monitors, but also
 your friends at school and usually friends at school are very anxious to be helpful to
-diabetics who have the potential problems that we all know about I think and certainly you should
+diabetics who have the potential problems, that we all know about I think and certainly you should
 have a roommate if you're living at school and the roommate should be a follower and if you have
 several roommates they should all be followers and you should tell all your friends that you're type
-1 diabetic and let them know that drinking alcohol is potentially dangerous
+1 diabetic and let them know that drinking alcohol is potentially dangerous.
 
-and a little tip you may
-have heard the ADA guidelines with regard to alcohol where they tell you they don't tell you
-to avoid it completely they say to only have it at mealtime as if that's the safest time and it's
-just the opposite that's the most dangerous time because alcohol can turn off the ability of the
-liver to break down glycogen into glucose for the purpose of raising blood sugar so it can also turn
-off gluconeogenesis which is performed by the liver with certain enzymes where you break down
-amino acids from your muscles or from the meal let's say that you're eating a high protein meal
-you're taking insulin to cover the conversion of some of that protein to glucose but if you have
+And a little tip you may have heard the ADA guidelines with regard to alcohol,
+where they don't tell you to avoid it completely, they say to only have it at mealtime
+as if that's the safest time and it's just the opposite that's the most dangerous time,
+because alcohol can turn off the ability of the liver to break down glycogen into glucose,
+for the purpose of raising blood sugar, so it can also turn
+off gluconeogenesis which is performed by the liver with certain enzymes, where you break down
+amino acids from your muscles or from the meal.
+
+Let's say that you're eating a high protein meal,
+you're taking insulin to cover the conversion of some of that protein to glucose, but if you have
 too much alcohol on board that protein will not be converted to glucose and therefore the your
 insulin dose will have been too high and you'll get hypoglycemia and I've experienced this first
-hand many many years ago 50 years ago so you have to be very careful and you should really avoid the
-alcohol altogether 
+hand many many years ago, 50 years ago so you have to be very careful and you should really avoid the
+alcohol altogether.
 
-### I have two questions about regular insulin first can I use it for intramuscular corrections [short: Using regular insulin for corrections]
+### Can I use Regular Insulin for intramuscular corrections?
 
-yes you can that will speed up its action 
+Yes, you can that will speed up its action. 
 
-### And second where do I inject the R when I want it to work slowly for example from meal
+### Where to inject Regular Insulin when I want it to work slower? 
 
-you inject it in subcutaneous tissue that's where
+You inject it in subcutaneous tissue, that's where
 meal time R should be injected and likewise your basal insulin should be injected in subcutaneous
-tissue since you don't know these things I suggest you read my book diabetes solution
+tissue, since you don't know these things, I suggest you read my book diabetes solution.
 
-### Can you walk us through some examples of how your patients do I'm specifically asking about overweight type 2 diabetics how long to get blood sugar under control and how long to lose a significant amount of weight [short: Blood sugar control and weight loss timelines]
+### Can you walk us through some examples, of how your patients do I'm specifically asking about overweight type 2 diabetics, how long to get blood sugar under control and how long to lose a significant amount of weight [short: Blood sugar control and weight loss timelines]
 
-well it really depends a lot on the individual I find it hard
-to find two individuals with the exact same time frames the extreme one extreme case was a guy I
-talked about in my first book who is not a patient of mine it was a friend of mine and he had gained
-a hundred pounds and knowing me I was I had found a blood sugar meter was checking my own blood
-sugars I had not at this time popularized blood sugar self-monitoring I just stumbled on it but
+Well, it really depends a lot on the individual, I find it hard
+to find two individuals with the exact same time frames, one extreme case was a guy, I
+talked about in my first book, who is not a patient of mine it was a friend of mine and he had gained
+a hundred pounds (45 kg) and knowing me, I had found a blood sugar meter was checking my own blood
+sugars, I had not at this time popularized blood sugar self-monitoring, I just stumbled on it but
 he started measuring his own blood sugars and he got the pharmacist to sell him insulin which he
-injected himself in those days you did not need a prescription for insulin so he was taking a
-hundred units of insulin a day on his own and finally he called me up and said no he didn't
-call me up the pharmacist who is also a friend of mine called me up and told me what was going on
-so I called my friend and I told him he had to lose weight I connect I referred him to a physician
-I knew who could help him lose weight and he lost a hundred pounds and didn't need insulin anymore I
-guess he was cured and it probably took about six months when I have an overweight patient who is
-cooperative does everything they're supposed to do we usually lose about a pound a week or I should
-say a half pound to a pound a week I don't see I haven't seen dramatic reductions like five pounds
-a week or so none of that and I do have one patient who only recently stopped overeating
-and the the trick for this particular guy he was only overeating at dinner and what would happen
+injected himself in those days you did not need a prescription for insulin.
+
+So he was taking a 100 units of insulin a day on his own and finally,
+the pharmacist who is also a friend of mine, called me up and told me what was going on
+so I called my friend and I told him he had to lose weight, I referred him to a physician
+I knew who could help him lose weight and he lost a hundred pounds (45 kg) and didn't need insulin anymore.
+
+I guess he was cured and it probably took about 6 months when I have an overweight patient who is
+cooperative, does everything they're supposed to do, we usually lose about a half pound to a pound (220 - 450 g) a week,
+I haven't seen dramatic reductions like 5 pounds (2.2 kg) a week or so,
+none of that and I do have one patient who only recently stopped overeating
+and the trick for this particular guy, he was only overeating at dinner and what would happen
 is his wife would make a dinner and would make more than he needed and it would be out there on
-a in a bowl on the table and he'd eat everything well he stopped getting homemade meals and went
-out and bought low-carb frozen dinners and would eat two low-carb frozen dinners per night and the
+a in a bowl on the table and he'd eat everything,
+
+well he stopped getting homemade meals and went
+out and bought low-carb frozen dinners and would eat 2 low-carb frozen dinners per night and the
 rest of the frozen dinners were all frozen so he couldn't grab any more and so far that's been
 working and he's certainly losing about a pound a week and we'll see what happens whether he can
-stick with this but it's highly variable I have one lady who did very well until she had a knee
+stick with this.
+
+But it's highly variable, I have one lady who did very well until she had a knee
 injury and shoulder surgery and could no longer exercise and her husband is also diabetic both
 type 2 diabetics both lost a lot of weight and she is still overweight because she can't exercise
-so it's a highly variable thing the experiences the histories of these people very considerably
-how do you feel
-specifically
-so there was a list
-about the same time
-so
-maybe it was 20 years ago
-I'm curious
-I also was running scared I was dying of the complications of diabetes and advanced kidney disease and I also had painful gastroparesis and I had every reason to give up these goodies
-and as I mentioned before my favorite lunch was peanut butter mayo and tuna fish on date night bread
-which was sort of a glucose tolerance test and that was the first thing I gave up
+so it's a highly variable thing, the experiences the histories of these people very considerably,
+how do you feel specifically. 
 
-### Do you know of a way to measure my vitamin D levels other than expensive lab tests so that I can figure out the right amount to supplement? [short: Measuring vitamin D levels]
+So there was a list, about the same time so maybe it was 20 years ago,
+I'm curious, I also was running scared, I was dying of the complications of diabetes and advanced kidney disease
+and I also had painful gastroparesis and I had every reason to give up these goodies and as I mentioned before
+my favorite lunch was peanut butter mayo and tuna fish on date night bread,
+which was sort of a glucose tolerance test and that was the first thing I gave up.
 
-I didn't look up the cost of the vitamin D test from lab or quest so I don't know how expensive it is but I don't know of any independent tests
-there's none of those stick your finger vitamin D tests that I know
+### Do you know of a way to measure my vitamin D levels other than expensive lab tests, so that I can figure out the right amount to supplement? [short: Measuring vitamin D levels]
 
-### Type 1 diabetic for 23 years I've been following your protocol of high protein low carb for the past 6 to 7 years with an A1C of 5.0 what I've been doing when I've been following the diet usually I eat 2 meals a day breakfast and lunch my problem is when I have lunch I need to take an hour long nap after having lunch my theories on why this is I don't know of any theories on why this is [short: Fatigue after lunch with type 1 diabetes]
+I didn't look up the cost of the vitamin D test from lab or quest,
+so I don't know how expensive it is, but I don't know of any independent tests
+there's none of those stick your finger vitamin D tests, that I know.
 
-well I can think of 2 things 1 you might want to check your blood sugar
-1 or 2 hours after you eat lunch an elevated blood sugar could make you tired also a low blood sugar could make you tired
-my more likely guess is the possibility of low thyroid I remember when I was a pre-engineer I was in engineering school and we had to get a summer job
-and I had a job at a manufacturing company and I would get so tired after lunch that I would have to lie down on the couch somewhere and sleep
-I did not know I would cycle thyroid and of course once we started treating the thyroid I woke up so that's a possibility
+### Type 1 diabetic for 23 years, I've been following your protocol of high protein, low carb for the past 6 to 7 years with an A1C of 5.0, what I've been doing when I've been following the diet usually I eat 2 meals a day breakfast and lunch my problem is, when I have lunch I need to take an hour long nap after having lunch. [short: Fatigue after lunch]
 
-### I've been searching for a sample supplement but all seem to contain additional vitamin C and I looked up on the label and it was a hundred below grams can you please clarify whether this is fine to consume in this form? [short: Vitamin C in a supplement]
+Well, I can think of 2 things, 1 you might want to check your blood sugar
+1 or 2 hours after you eat lunch, an elevated blood sugar could make you tired, also a low blood sugar could make you tired,
+my more likely guess is the possibility of low thyroid.
 
-well the studies that have shown adverse effects from vitamin C such as destroying the enzyme in test strips for testing blood sugar
-we're talking about doses well above 250 milligrams a day one study that I can recall was 4000 milligrams so if you're getting 100 milligrams in a sample tablet
-and you take it according to instructions that would be if you're a full size adult not a pewie like me you'd get two lozenges every six hours
-that would be eight a day that would be 800 milligrams you probably would be okay if this is for a short period of time while you're combating a cold or exposed to people in a theater or an airplane
-I don't know the effect if you took it chronically and the only people for whom I recommend chronic vitamin C is kids in school in the winter time
-where in some schools there's sickness all winter long and kids are coughing all winter long they usually have the flu and there I tell my patients to take the sample because on school days
-but ordinarily I don't recommend chronic use just occasional use
-I just got an email today from Ron Robb in Australia who is I believe the president of an organization that gives free insulin to poor diabetics around the world
-and he says in this email that I should have gotten the Nobel prize 50 years ago and I replied well I just got the 75 year Jocelyn medal award
-and it's a big brass medal with a picture of a nude lady with wings on one side and I never got to meet the nude lady
-but I have the opportunity to wear this medal if I so desire and we're going to show you a video of my receiving the medal and I was permitted to speak for three minutes and you'll hear what I said so enjoy the video
-Next for the 75 year medal presentation we've given to Dr. Richard Bernstein who is actually from New York and we certainly are very honored to present this medal to Dr. Bernstein
-Thanks for the medal Dr. King I'd like to say something about the turning point in my life
-I had diabetes for 24 years when I was an engineer working for a company that made clinical laboratory equipment
-I had many of the complications of diabetes including advanced kidney disease and my main concern was the effect that my frequent hypoglycemic episodes was having on my family
-I was very fortunate in that I stumbled on a device that was used by the emergency rooms a brand new device to tell unconscious drunks from unconscious diabetics at night when the laboratories were closed
-This was the device 3 pound meter the size of a bible and I cut off the cord created a battery pack so I could carry it around with me and this replaced this which was a urine test kit
-Now that I knew what my blood sugars were I was able to figure out what made them go up what made them go down how much a unit of insulin would lower my blood sugar how much a gram of carbohydrate would raise my blood sugar how much protein would raise my blood sugar
-and I ended up walking around with normal blood sugars around the clock
-It occurred to me that there were other diabetics out there with the same problem and I wanted to help them try to get the medical establishment to approve blood sugar self monitoring and multiple insulin dosing which I invented
-we called it basal bolus insulin dosing and was unsuccessful so with great effort I ended up getting into medical school while I was in medical school I wrote the very first edition of this book that's now a best seller in the diabetes field
-and we had a total of 9 editions
-I am 87 years old I work a full schedule patients 4 days a week Fridays are doing videos writing and keeping up with the scientific literature
-I can exercise way above the theoretical maximum heart rate for my age and have no new or advancing diabetic problems examining me would know I was diabetic
-It comes with a very heavy frame so I have to have a big nail to hold it and I'll show it to you up close in a minute
-and you can see the lady there she is so I'm supposed to wear this around my neck most of the time
-Now that medal is apparently a statement that I'm alive and why am I alive because I'm doing just the opposite of what the guidelines advocate
-Alright our next visit I'll put this on
-Well thanks for watching Diabetes University our next edition will take place on Wednesday November 24th look forward to seeing you then
-Thanks for watching
+I remember when I was a pre-engineer, I was in engineering school and we had to get a summer job
+and I had a job at a manufacturing company and I would get so tired after lunch, that I would have to lie down on the couch somewhere and sleep,
+I did not know I would cycle thyroid and of course once we started treating the thyroid I woke up, so that's a possibility.
+
+### I've been searching for a sambuccus supplement, but all seem to contain additional vitamin C and I looked up on the label and it was a 100 mg, can you please clarify whether this is fine to consume in this form? [short: Extra Vitamin C in supplements]
+
+Well, the studies that have shown adverse effects from vitamin C,
+such as destroying the enzyme in test strips for testing blood sugar.
+
+We're talking about doses well above 250 mg a day,  
+one study that I can recall was 4000 mg,
+so if you're getting 100 mg in a sambuccus tablet
+and you take it according to instructions, that would be if you're a full size adult,
+not a pewie like me, you'd get 2 lozenges every 6 hours
+that would be 8 a day, that would be 800 mg, you probably would be okay, if this is for a short period of time,
+while you're combating a cold or exposed to people in a theater or an airplane.
+
+I don't know the effect if you took it chronically and the only people for whom I recommend chronic vitamin C,
+is kids in school in the winter time, where in some schools there's sickness all winter long and kids are coughing all winter long,
+they usually have the flu and there I tell my patients to take the sambuccus, because on school days
+but ordinarily I don't recommend chronic use just occasional use.
+
+I just got an email today from Ron Raab in Australia,
+who is I believe the president of an organization that gives free insulin to poor diabetics around the world
+and he says in this email that I should have gotten the Nobel prize 50 years ago.
+
+And I replied, well I just got the 75 year Jocelyn medal award
+and it's a big brass medal with a picture of a nude lady with wings on one side
+and I never got to meet the nude lady, but I have the opportunity to wear this medal,
+if I so desire and we're going to show you a video of my receiving the medal
+and I was permitted to speak for 3 minutes and you'll hear what I said so enjoy the video.
+
+Next for the 75 year medal presentation we've given to Dr. Richard Bernstein,  
+who is actually from New York and we certainly are very honored to present this medal to Dr. Bernstein
+
+Thanks for the medal Dr. King, I'd like to say something about the turning point in my life
+I had diabetes for 24 years, when I was an engineer working for a company that made clinical laboratory equipment,
+I had many of the complications of diabetes, including advanced kidney disease
+and my main concern was the effect that my frequent hypoglycemic episodes was having on my family
+I was very fortunate in that I stumbled on a device that was used by the emergency rooms a brand new device,
+to tell unconscious drunks from unconscious diabetics at night when the laboratories were closed
+
+This was the device 3 pound meter the size of a bible and I cut off the cord created a battery pack,
+so I could carry it around with me and this replaced this which was a urine test kit.
+
+Now that I knew what my blood sugars were, I was able to figure out what made them go up what made them go down,
+how much a unit of insulin would lower my blood sugar, how much a gram of carbohydrate would raise my blood sugar,
+how much protein would raise my blood sugar and I ended up walking around with normal blood sugars around the clock.
+
+It occurred to me that there were other diabetics out there with the same problem and I wanted to help them
+try to get the medical establishment to approve blood sugar self monitoring and multiple insulin dosing which I invented
+we called it basal bolus insulin dosing and was unsuccessful, so with great effort I ended up getting into medical school
+while I was in medical school, I wrote the very first edition of this book that's now a best seller in the diabetes field
+and we had a total of 9 editions.
+
+I am 87 years old, I work a full schedule patients 4 days a week, Fridays are doing videos writing and keeping up with the scientific literature,
+I can exercise way above the theoretical maximum heart rate for my age and have no new or advancing diabetic problems, examining me would't know I was diabetic.
+
+It comes with a very heavy frame. so I have to have a big nail to hold it and I'll show it to you up close in a minute
+and you can see the lady, there she is so I'm supposed to wear this around my neck most of the time.
+
+Now that medal is apparently a statement, that I'm alive and why am I alive because,  
+I'm doing just the opposite of what the guidelines advocate.
+
+Alright our next visit I'll put this on.  
+Well, thanks for watching Diabetes University our next edition
+will take place on Wednesday November 24th look forward to seeing you then.
+Thanks for watching.
