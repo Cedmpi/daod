@@ -477,7 +477,7 @@ and had to use very little insulin from the pumps and then what would happen is 
 year or so they and they develop the scar tissue that the pumps cause their blood sugars would
 go haywire, so it just doesn't make sense read my book and you'll get a lot better blood sugars than you'll get from the Omnipod.
 
-### Can having low blood sugars cause problems like inflammation [short: Low blood sugars and inflammation]
+### Can having low blood sugars cause problems, like inflammation [short: Low blood sugars and inflammation]
 
 The closest thing that I've seen in the way of studies of low blood sugars,
 are the epidemiologic studies of large populations of non-diabetics,

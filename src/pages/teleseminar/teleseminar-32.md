@@ -245,7 +245,7 @@ high carb diets would give you. So someone has misinformed you.
 
 I'm sorry.
 
-The only person I know who has many physician contacts in Australia is Ron Raabe, who's president of
+The only person I know who has many physician contacts in Australia is Ron Raab, who's president of
 a company called Insulin for Life. So if you look on the internet at insulinforlife.org.au, you
 might be able to contact him and he might know some physicians who support low carb diets. I
 understand there are a few, but I don't know them personally.
