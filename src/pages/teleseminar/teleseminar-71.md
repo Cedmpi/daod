@@ -223,6 +223,44 @@ so this is an important tip, I think everyone should follow it
 and this Frio bag, with two other Frio bags that I have in my
 refrigerator is going back to the refrigerator.
 
+
+### Special subject: Handling holiday meals with family
+
+In a recent teleseminar, a girl asked for food ideas for handling thanksgiving
+and other holidays with family, who did not respect her diet needs.
+
+First never go to a family event hungry, eat protein before, no I'm not saying this this is what
+another listener is saying and I'm passing on the information because some of it may be of value.
+
+I don't think I'm doing anything that this listener is recommending
+myself, because I'm not a foodie, I can control myself, I guess I'm fortunate
+in that I'm not an overeater, so I don't have a problem here and I'll talk a little about myself
+when I finish reading what this person is recommending.
+
+Eat protein before you go, even if it's in the car, before you go,
+before you walk in the door, the protein cuts down on the cravings
+a smell might even evoke, take a dish with you that you can eat, I guess take a product that you
+can eat easy, things to take are deviled eggs, pickled eggs or a cheese selection with olives
+keep cheese sticks in your purse or insulin bag,
+
+you can eat cheese sticks as the need arises, eat a full meal before you go and only put protein portions on your plate
+when eating at the table with family, if possible have the family gathering at your house, so that you can control the menu have a
+plan for your insulin dosing, if the actual meal time is different than has been stated in the
+invitation, I hope these ideas will generate other ideas and will help with the holiday meal plans.
+
+Well that's a nice contribution, I was at a holiday party
+I think the day before I read this, just a couple of days ago and
+it was the owner of the home was a gourmet chef who had super he used outdoor caterers outside.
+
+Caterers whom he was supervising very carefully, so the food was I understand very delicious
+and very tempting and I knew that it would be that way, however I'm not a foodie I could control myself,
+so I had my regular dinner at home, a bit earlier than I usually have it, took my usual insulin didn't have any problems.
+
+Went to the party and didn't eat anything, I had some diet soda and that was about it,
+I didn't have any wine, I probably could have had a half a glass or small glass of wine
+but I just wasn't taking any chances and I don't have a craving for alcohol
+and I don't have a craving for food, so I'm lucky.
+
 Now we have our questions but before we answer any questions, I remind you that
 my answers are guesses they have to be guesses, because I've not examined the questioner
 or the patient, that the questioner refers to, I've not gotten a full history not gotten a
@@ -365,148 +403,101 @@ from nicotine addiction and chronic nicotine poisoning over the years and I have
 don't know if anyone has done this comparison and I doubt that it's it's been done
 and  I'm sorry, that I can't answer it.
 
-I think this is the first question, that I can't answer today
+I think this is the first question, that I can't answer today,
 time for a drink shoot the juice to me loose cook my goose 
 take a quick look at the blood sugar, so okay 82, now where are we.
 
-### Special subject: Handling holiday meals with family
+### I was talking to a diabetic acquaintance a few days ago, when I told her that I use Tresiba, she said that she couldn't, because she has thyroid issues, have you ever heard of this? [short: Not taking Tresiba because thyroid issues?]
 
-in a recent teleseminar a girl asked for food ideas for handling thanksgiving
-and other holidays with family who did not respect her diet needs first
-never go to a family event hungry eat protein before the no I'm not saying this this is what
-the listener is saying and I'm passing on the information because some of it may be of value
+I don't know where this comes from,  
+there are warnings about using certain
+medications for type 2 diabetes, other than insulin, if you have a family history
+of a certain type of thyroid cancer but it's not has nothing to do with any insulins.
 
- I don't think I'm doing anything that this listener is recommending
-myself because I'm not a foodie I don't I can control myself I guess I'm fortunate
-in that I'm not an overeater so I don't have a problem here and I'll talk a little about myself
-when I finish reading what this person is recommending eat protein before you go even
+### I am recently diagnosed type 1 diabetes and I'm working on my menu and dosing, I know about the carbs but I have a problem with protein calculations, for how much of the proteins I should dose for [short: Calculating insulin for protein]
 
-if it's in the car before you go before you walk in the door the protein cuts down on the cravings
-a smell might even evoke take a dish with you that you can eat I guess take a product that you
-can't eat easy things to take are deviled eggs pickled eggs or a cheese selection with olives
-keep cheese sticks in your purse or insulin bag you can eat cheese sticks as the need arises
-
-eat a full meal before you
-go and only put protein portions on your plate when eating at the table with family
-if possible have the family gathering at your house so that you can control the menu have a
-plan for your insulin dosing if the actual meal time is different than has been stated in the
-
-invitation I hope these ideas will generate other ideas and will help with the holiday meal plans
-well that's a nice contribution I was at  a holiday party
-I think the day before I read this just a couple of days ago and
-it was the owner of the home was a gourmet chef who had super he he used outdoor caterers outside
-
-caterers whom he was supervising very carefully so the food was I understand very delicious
-understand very delicious and very tempting and I knew that it would be that way
-however I'm not a foodie I could control myself so I had my regular dinner at home
-a bit earlier than I usually have it took my usual insulin didn't have any problems
-
-went to the  party and didn't eat anything I had some diet soda and that was about it
- I didn't have any wine I probably could have had a a half a glass or small glass of wine
-but I just wasn't taking any chances and I don't have a craving for alcohol
- and I don't have a craving for food so I'm lucky
-
-### I was talking to a diabetic acquaintance quite acquaintance a few days ago when I told her that I used to triciba she said that she couldn't because she has thyroid issues have you ever heard of this are there any issues with triciba [short: Tresiba and thyroid issues]
-
-none that I know of I I don't know where this
-
-none that I know of I I don't know where this comes from 
-there are warnings about  using certain uh
-medications for type 2 diabetes other than insulin  if you have a family history
-of a certain type of thyroid cancer but it's not has nothing to do with any insulins
-
-### I am recently diagnosed type 1 diabetes and I'm working on my menu and dosing I know about the carbs but I have a problem with protein calculations for how much of the proteins I should dose for [short: Calculating insulin for protein]
-
-well what you could do aside from the guideline firstly you should read my book diabetes solution
-which gives guidelines but one very good trick would be to eat a meal with only protein
-and  the time of the day of the meal is going to be depending which meal you're talking about
+Well what you could do aside from the guideline, firstly you should read my book diabetes solution
+which gives guidelines, but one very good trick would be, to eat a meal with only protein
+and the time of the meal is going to be depending, which meal you're talking about,
 your coverage of the protein is going to be different because it can vary with
+your digestive condition, which could vary with the time of the day.
 
-your digestive condition which could vary with the time of the day
- but let's say that you want to know how much insulin to take to cover your breakfast protein
-you eat the breakfast protein and let's say take a guess at an insulin dose now in my book
-we make recommendations for the guests and you've taken the guess you look at your blood sugars
+But let's say, that you want to know how much insulin to take to cover your breakfast protein,
+you eat the breakfast protein and let's say take a guess at an insulin dose, now in my book
+we make recommendations for the guesses and you've taken the guess, you look at your blood sugars
+over the next let's say 6 hours and if you took too much insulin you'll be dropping,
 
-over the next let's say six hours and if you took too much insulin you'll be dropping
-if you took too little insulin you'll be going up so by trial and error you can adjust the amount
-of insulin to cover the breakfast protein then you could do the same thing on the same day or
+if you took too little insulin you'll be going up, so by trial and error you can adjust the amount
+of insulin to cover the breakfast protein, then you could do the same thing on the same day or
 on another day with a lunch protein and then you could do the same experiment with the dinner
+protein.
 
-protein and of course if you have gastroparesis all bets are off
+And of course if you have gastroparesis all bets are off,
 because the rate of digestion is haphazard is unpredictable
-and again we have a chapter on gastroparesis in my book
+and again we have a chapter on gastroparesis in my book.
 
-### I'm a type 1 diabetic for 22 years I've been following their advice for one year and a half and a1c dropped from 8.6 to 5.2 I'm very pleased with the results what do you think about sgt sglt2 inhibitors for type 1s on a low-carb diet do you think it might be possible to reduce insulin and stabilize my blood sugars which an s with an sglt2 inhibitor even more or would this be too dangerous because of euglycemic dka [short: SGLT2 inhibitors with type 1 diabetes]
+### I'm a type 1 diabetic for 22 years, I've been following their advice for 1.5 years and A1c dropped from 8.6 to 5.2, I'm very pleased with the results, what do you think about sgt SGLT2 inhibitors for type 1s on a low-carb diet, do you think it might be possible to reduce insulin and stabilize my blood sugars with an SGLT2 inhibitor even more or would this be too dangerous because of euglycemic DKA [short: SGLT2 inhibitors with type 1 diabetes]
 
-well I'm not concerned with the euglycemic dka but I am concerned with the fact
+Well I'm not concerned with the euglycemic DKA, but I am concerned with the fact
 that you would have to drink huge amounts of water and it takes tremendous incentive and
-self-control to be able to drink the amount of water that you you will need to safely take
-an sglt2 agonist  I do use this product for people who periodically get high blood
+self-control to be able to drink the amount of water, that you you will need to safely take
+an SGLT2 agonist.
 
-sugars such as growing teenagers when they make growth hormone and you can't predict
-when that's going to happen their blood sugars will suddenly go up usually at night and it could
-go up by a hundred overnight or even more and if you're taking an sglt sglt2 inhibitor 
-you're going to right away start  putting a lot of that excess glucose into your urine
+I do use this product for people who periodically get high blood
+sugars, such as growing teenagers when they make growth hormone and you can't predict
+when that's going to happen, their blood sugars will suddenly go up usually at night and it could
+go up by a 100 mg/dL overnight or even more and if you're taking an SGLT2 inhibitor 
+you're going to right away star  putting a lot of that excess glucose into your urine,
+instead of your blood.
 
-instead of your blood so it helps  reduce the swings these haphazard unpredictable swings
-but this patient is not having those swings he's doing pretty well and 
-there's no reason to take this product and as I said it's not the euglycemic dka
+So it helps reduce the swings these haphazard unpredictable swings
+but this patient is not having those swings, he's doing pretty well and 
+there's no reason to take this product and as I said it's not the euglycemic DKA
 which is a very rare event but rather the frequent urinary tract infections and other
+problems stemming from dehydration, so I would stay away from them unless you had a
+real need.
 
-problems  stemming from dehydration  so I would stay away from them unless you had a
-real need 
+### Do you have any thoughts on the Omnipod, I'm 51 type 1 almost 40 years (so this person's a survivor) I have significant retinopathy gastroparesis and peripheral neuropathy my gastroparesis has improved tremendously following the low carb diet over the past 4 years, I currently take Humulin R, Humalog for corrections and Levemir, I only take 3 units of levemir in the morning and 3 before bed, do you think the Omnipod is a good or bad idea? [short: Opinion on Omnipod?]
 
-### Do you have any thoughts on the omnipod I'm 51 type 1 almost 40 years so this person's a survivor I have significant retinopathy gastroparesis and peripheral neuropathy my gastroparesis has improved tremendously following the low carb diet over the past four years I currently take umulan r umalog for corrections and levomir I only take three units of levomir in the morning and three before bed do you think the omnipod is a good or bad idea [short: Omnipod with long-term type 1 diabetes]
+Well, the Omnipod is is an insulin pump, that's reduced in size
+to a little what shall I say something the size of let's say a fifth of a hockey puck,
+that you attach to your skin it has a small cannula that goes into the skin
+and it releases insulin according to a program that can be controlled from a cell phone.
 
-well all the omnipod is is an insulin pump that's reduced in size
-to a little  what shall I say
-something the size of let's say a fifth of a hockey puck that you attach to your skin
-to your skin it has a small cannula that goes
-
-into the skin and it releases insulin according to a program that can be controlled from a cell phone
-well it also utilizes the same sort of
-frick I shouldn't say fictitious of phony algorithm that other insulin pumps use
-where they pretend that  the only food that raises blood sugar is glucose is a carbohydrate
-
+Well it also utilizes the same sort of,
+I shouldn't say fictitious, phony algorithm that other insulin pumps use,
+where they pretend that the only food that raises blood sugar is glucose is a carbohydrate
 and pretends that you know exactly how much carbohydrate you're going to eat and so on
-and you can set this thing with your cell phone to deliver insulin for your meals as well as
-basal insulin  and although I haven't seen patients who use the omnipod since it's very
-similar to other insulin pumps  and I've never seen a well well the only well-controlled
+and you can set this thing with your cell phone to deliver insulin for your meals,
+as well as basal insulin and although I haven't seen patients who use the Omnipod.
 
+Since it's very similar to other insulin pumps and I've never seen a well, the only well-controlled
 diabetics I've seen on pumps were newly diagnosed who were making a lot of their own insulin
 and had to use very little insulin from the pumps and then what would happen is after a
 year or so they and they develop the scar tissue that the pumps cause their blood sugars would
-go haywire  so it just doesn't make sense  read my book and you'll get uh
+go haywire, so it just doesn't make sense read my book and you'll get a lot better blood sugars than you'll get from the Omnipod.
 
-a lot better blood sugars than you'll get from the omnipod
+### Can having low blood sugars cause problems like inflammation [short: Low blood sugars and inflammation]
 
-### Can low blood sugars cause damage to several hypos aside no severe hypos aside can having low blood sugars cause problems like inflammation [short: Low blood sugars and inflammation]
+The closest thing that I've seen in the way of studies of low blood sugars,
+are the epidemiologic studies of large populations of non-diabetics,
+that seem and there only have been 2 or 3 as I recall one was in Ohio one was in Korea
+and I forgot where the third one was maybe there were only 2 and they found that 
+a blood sugar one study was a fasting blood sugar, one study was an A1c.
 
-the closest thing that 
-that  I've seen in the way of
-studies of low blood sugars
-are the  epidemiologic studies of large populations of non-diabetics
-
-that seem and there only have been two or three as I recall one was in ohio one was in korea
-and I forgot where the third one was maybe there were only two  and they found that 
-a blood sugar one study was a fasting blood sugar one study was an a1c I was looking at a1c's 
-there was a j point and it was around 83 mg/dL where blood sugars above that
-
+I was looking at A1c's there was a J point and it was around 83 mg/dL where blood sugars above that
 increased mortality and blood sugars below that increased mortality these are average blood sugars
-sugars in the general population going over periods of years 
-so  will blood sugars under 83 increase mortality well maybe if they are average
-but I can't be sure and as I said there's not been real studies now
+sugars in the general population going over periods of years,
+so will blood sugars under 83 increase mortality, well maybe if they are average
+but I can't be sure and as I said there's not been real studies.
 
-the patients the the the reader or the writer says outside of severe hypoglycemia we do know
+Now the reader or the writer says outside of severe hypoglycemia, we do know
 that severe hypoglycemia can cause convulsions and the convulsions can cause
-micro hemorrhages in the brain so can cause brain damage if you get a lot of severe hypos
- but 
-
-he doesn't mention what kind of hypos is he talking about is he talking about a blood
+micro hemorrhages in the brain, so can cause brain damage if you get a lot of severe hypos but 
+he doesn't mention what kind of hypos is he talking about, is he talking about a blood
 sugar of 40 or a blood sugar of 70 for kids and pregnant women blood sugars of 70
-would likely be normal
-so there's really not enough evidence
+would likely be normal, so there's really not enough evidence.
 
-Well that's it for our september 2021 issue of Dr Bernstein's diabetes university,
-our next episode will be wednesday october 27th, from that point thereafter you'll be able to get
-another crop of videos, thanks for watching.
+Well that's it for our September 2021 issue of Dr Bernstein's diabetes university,
+our next episode will be wednesday october 27th,  
+from that point thereafter you'll be able to get another crop of videos, thanks for watching.
