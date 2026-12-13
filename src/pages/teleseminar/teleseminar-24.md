@@ -100,6 +100,8 @@ So if out of you thousands of listeners out there have any ideas who at Medicare
 these decisions and how I can contact that person or those persons, please contact me
 and let me know, and I will be glad to use my influence to try to get this changed.
 
+---
+
 Now to our questions.
 
 ### On Lantus and Humalog, but I want to switch to the Humalog insulin's with NPH and regular. What's the best way to do that? [short: Switching from Lantus and Humalog to NPH and regular?]
@@ -674,6 +676,8 @@ It works rapidly and
 although pure Humalog is too potent for many people, you could use pure Humalog for very
 obese people who are insulin resistant and for people who are slim, you might want to use diluted
 Humalog on a rising to offset the dawn phenomenon.
+
+---
 
 Well, that is it for tonight. Our next teleseminar
 will be Wednesday, August 24th. Look forward to seeing you then. Thanks for listening.

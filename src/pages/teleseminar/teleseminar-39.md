@@ -159,6 +159,9 @@ So some people are going to complain about brief pain for just a second,
 just an instant, when they use the G6.
 
 That's about it. We've made as many comparisons as I could think of.
+
+---
+
 Now back down to the questions for the week.
 
 Before we start, I give you the usual warning that I am giving generic answers to these questions
@@ -676,6 +679,8 @@ I'd start with a small dose.
 I'd start it after a meal because it might cause diarrhea if you take it before a meal.
 And all the guidelines for using metformin are in my book.
 And that's what I'd be doing.
+
+---
 
 Well, that's it for tonight.
 Thanks for listening and watching.

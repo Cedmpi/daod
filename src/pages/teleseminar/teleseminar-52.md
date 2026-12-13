@@ -125,6 +125,8 @@ So this is something that I run into with physicians all the time. We know about
 especially with the treatment of diabetes, advocating high blood sugars, high carbohydrate diets,
 and so on.
 
+---
+
 Now we'll get down to our questions.
 
 Before I answer any questions from patients or relatives, I remind you that my answers are generic.
@@ -534,6 +536,8 @@ you're making. Sometimes we can give Metformin or Avandia or Actos at bedtime, a
 dawn phenomenon. Sometimes we have to give a rapid-acting insulin on a rising to get rid of the dawn
 phenomenon. Sometimes we have to give basal insulin at 4 o'clock in the morning. It all depends on
 the individual, and it's all trial and error. It's all common sense and trial and error.
+
+---
 
 Well, that's it for our January 2020 Teleseminar.  
 See you again on Wednesday, February 26th.  

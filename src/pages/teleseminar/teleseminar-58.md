@@ -116,6 +116,8 @@ snacking, and their blood sugars only went up when they snacked. So without real
 patient, doing a physical exam, getting a complete history, there's no way that I can magically have
 the right answers.
 
+---
+
 Now here is a very familiar story.
 
 ### My 10 year old daughter Lily (by the way my 50 year old daughter is named Lily), was only last week diagnosed with type 1 diabetes. She is presently in hospital, and I'm at odds with the medical team as to how Lily should be fed. They have told her that she can eat as normal and just take the insulin accordingly. Lily is given liberal amounts of high carb food in the hospital, including sugary desserts in the morning tonight that has spiked her too, and we get 27 mmol/L (486 mg/dL). So here in the hospital, they're getting her blood sugar almost up to 500 mg/dL. They're attempting to put her into ketoacidosis. The medical team has used scaremongering tactics by mentioning stunted growth and eating disorders, which has frightened my wife. My belief is that they are an intransigent machine that refuses to accept any approach but their own. My wife mentioned your name, and the consultant said she found you to be insulting (That's me). I am in need of help. How do I win back my daughter? [short: Helping a newly diagnosed child in hospital?]
@@ -353,6 +355,8 @@ For some people, it makes these fluctuations milder. For some people, it makes t
 some people, it has no effect. So there are lots of reasons for using Metformin. And just because
 you're a type 1 diabetic doesn't mean that you shouldn't be using it, but there may be no value to
 it unless it really does increase longevity.
+
+---
 
 Thanks for listening or watching.
 Our next video and teleseminar will be September 30th, 2020.

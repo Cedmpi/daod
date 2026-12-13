@@ -617,6 +617,8 @@ say zero even though that's a lie and it's really significantly higher.
 
 So, look to see if there are any sugars on the list.
 
+---
+
 Well, I think that we've finished for tonight.
 I'd like to tell you about our next teleseminar. Our next teleseminar will be Wednesday, October
 25th. Good luck. Have a good month. We'll see you then.

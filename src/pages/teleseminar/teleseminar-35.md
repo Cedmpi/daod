@@ -55,6 +55,8 @@ product to high risk individuals, people, let's say siblings of a type 1 diabeti
 yet have to be performed, but as I said before, it's a benign drug and if it does the job, I
 wouldn't expect much in the way of adverse effects.
 
+---
+
 Now on to our first question.
 
 ### 36 year old female for type 1 diabetic, 32 years, A1c, last day when she was 4.6. Ten days before my period, I experienced unpredictable and elevated blood sugar levels plus insulin resistance. My doctors refused to prescribe Glucophage to help with this issue. What can I say to get them to prescribe Glucophage? [short: How can I get my doctors to prescribe Glucophage?]
@@ -574,6 +576,8 @@ chopped ice and DaVinci cookie dough syrup mixed in with it. You might want to d
 or she might want it straight, but kids seem to like it even better than ice cream and it has very
 little effect on blood sugar. You might find that you might need a quarter of a unit of insulin to
 cover it, but that's trial and error to find out.
+
+---
 
 That's it for tonight. We'll see you again in one month on Wednesday, the 29th of August. Thanks for
 listening and good luck. See you next time.

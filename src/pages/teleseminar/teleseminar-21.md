@@ -17,6 +17,8 @@ Also a little warning that if you submit several questions as if they are one, I
 out all but the first question.
 So don't ask three questions in a row because I'm only going to answer one of them.
 
+---
+
 Before we begin, I want to remember our friend David Mendosa, whose blog [Mendosa.com](https://web.archive.org/web/20260123000904/https://mendosa.com/) you may be familiar with.
 
 He became a type 2 diabetic about 20 years ago, but he was interested in weight loss
@@ -32,9 +34,11 @@ He was very aggressive at exposing fraudulent treatments and problems with the c
 treatment of diabetes, including the ADA's guidelines for high carbohydrates and high
 blood sugars, and even in his very last blog, he referred to this.
 
-I certainly will miss him.
+I certainly will miss him.  
 I learned of his illness only a day before he passed away and I was able to call him
 and reach him on the telephone just before he left us and I certainly will miss David.
+
+---
 
 First question,
 
@@ -504,6 +508,8 @@ Well I'd say glycemic load, glycemic index is a myth it was an experiment done o
 and really has no practical application.
 
 Glycemic load is more important, you're probably looking at vegetables what their glycemic indices are, don't even look at that, look at the list of vegetables in my book that we recommend for diabetics.
+
+---
 
 Well I think we've finished our session, I want to remind you that the next session of our teleseminars is on Wednesday June 28th, please take a look at Dr. Bernstein's Diabetes University.
 

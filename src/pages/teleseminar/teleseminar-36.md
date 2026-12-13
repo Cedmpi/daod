@@ -65,6 +65,8 @@ special features that they had rather than upon their accuracy.
 
 So just a warning, be careful, don't necessarily believe what you see in these reports.
 
+---
+
 First question.
 
 ### My husband has been implementing your protocol for about 4 months now with good results. However, he is puzzled by blood glucose spikes he gets after exercising at the gym. He does mostly resistance workouts with some cardio. How would he go about preventing the big spike? [short: Prevent post-exercise glucose spikes?]
@@ -486,5 +488,7 @@ you might need other medications for blood sugar.
 
 But one experiment your doctor might want to try is Glucophage XR at bedtime, I am sorry after
 dinner and that will be lasting all night.
+
+---
 
 So I think we have done it for today, thanks for listening, have a good month.

@@ -154,6 +154,7 @@ And pre-diabetes was defined as an A1c between 5.7 and 6.4. Now, 5.7 is an avera
 approximately 128 mg/dL. So, again, this reiterates something I've been saying for years, that even
 slight blood sugar elevations can cause damage if they occur over a long enough period of time.
 
+---
 
 Now we can finally get on to our questions for the month.  
 But first, I should remind you that my answers are generic answers.
@@ -476,6 +477,8 @@ agonists. It may work, may not, and you may develop a tolerance.
 One thing that I do want to look at is transcranial magnetic stimulation, which is a new treatment that some research
 centers are using to treat overeating. And we have a local source, and a doctor is doing this,
 but I have yet to try it for people who are overeating.
+
+---
 
 Well, thanks for watching this teleseminar.  
 Our next one is going to be Wednesday, April 28, 2021.  

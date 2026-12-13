@@ -182,6 +182,8 @@ excess levels of glutamate are associated with thinning of the cortex and sympto
 again, we have these endocrinologists advocating high blood sugars, and even a brief high blood
 sugar is associated with excess glutamate levels.
 
+---
+
 Now we're going to go to our questions, and before we read the questions, I want to remind you that
 my answers are going to be generic answers that don't necessarily apply to the individual who's
 submitting the question, because I don't have a physical exam, I don't have a complete history, and
@@ -496,6 +498,8 @@ have overt diabetes.
 This should convince any endocrinologist that you're treatable. Alternately, you could get yourself
 a kindly family practice doctor and see if you could get him to cooperate in the treatment of your
 maybe diabetes. But my number one suggestion would be to get an oral glucose tolerance test.
+
+---
 
 Well, that's it for our current teleseminar.  
 Our next one will be August 26, 2020. That's Wednesday,

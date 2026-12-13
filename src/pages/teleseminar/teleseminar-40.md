@@ -599,6 +599,8 @@ So they give absolute diagnoses for the different names that they call it.
 They call it impaired fasting glucose, pre-diabetes, et cetera.
 So it's a matter of semantics rather than science.
 
+---
+
 That's it for the last teleseminar of 2018.
 
 Our next session will be on Wednesday, January 29th, 2019.  

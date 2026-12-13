@@ -31,7 +31,9 @@ these things that you could buy for about $15 on Amazon.
 Although I'm quarantined, I'm still working full-time using telemedicine. In fact, I invented
 telemedicine back in 1983 when I started practicing because most of the people who phoned me for
 appointments were from out of state and even out of the country so I was obliged to get licenses in
-20 states of the USA which I still have. Now we don't even need those licenses for telemedicine but
+20 states of the USA which I still have.
+
+Now we don't even need those licenses for telemedicine but
 I still have them and I'm practicing 4 days a week and doing my homework on the 5th day and I'm
 86 years old so it pays to follow a low carbohydrate diet.
 
@@ -160,6 +162,8 @@ I've said those of you who are repeat listeners have heard me say this over and 
 
 We want to normalize blood sugars as rapidly as possible when we know that a person is diabetic or
 what they call pre-diabetic.
+
+---
 
 Now we have our questions.
 
@@ -757,6 +761,8 @@ Being on a low carbohydrate diet reversed the osteopenia in my wrists.
 Now, diminished protein, which your athletes on the keto diets may have been following, can cause
 osteomalacia, so that's a possibility, but certainly, a low carbohydrate diet is not going to impair
 your bone formation.
+
+---
 
 Well, thanks for listening and watching.
 

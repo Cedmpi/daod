@@ -57,6 +57,8 @@ And I know it's in a muscle if it hurts.
 So just a warning, if your sensor hurts, take it out,  
 put a new sensor, and get it in the fatty place.
 
+---
+
 First question. 
 
 ### I was just diagnosed with type 1 diabetes. Can I use high-dose vitamin D and your low-carb protocol to reverse my type 1? [short: Vitamin D and reversing type 1 diabetes]
@@ -568,6 +570,8 @@ you, but you start here and see what happens to your blood sugars and make a cor
 
 Let's say that one gram raises you 12. Okay, you were close enough. You got to 10.
 Now change it to 12.
+
+---
 
 Thanks for watching. 
 Our next teleseminar will be Wednesday, July 28, 2021.

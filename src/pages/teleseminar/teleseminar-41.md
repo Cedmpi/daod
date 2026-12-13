@@ -495,6 +495,8 @@ about 20, so you go up about 20 just from the Cremora, and then coffee can raise
 sugar. It stimulates the production of glucagon, so you're going up by 30. We can say that the
 Cremora is 20, and the glucagon effect is another 10. That would add up very nicely.
 
+---
+
 Well, that's it for the current teleseminar.  
 We'll have another one for February on Wednesday,
 the 27th of February 2019. Thanks for listening and watching, and good luck.

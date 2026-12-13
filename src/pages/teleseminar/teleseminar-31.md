@@ -30,6 +30,8 @@ Athletes certainly need many-fold that number. So there are these myths going ar
 being injured, and they're boasting that they're on a low-carb or ketogenic diet, but it's really a
 diet depriving them of protein.
 
+---
+
 Okay, we'll get now down to the questions. First question.
 
 ### What are your thoughts on bitter melon caps?
@@ -561,6 +563,8 @@ blood sugar ends up normal.
 
 But you are making insulin. Doesn't matter whether it's saturated fat or unsaturated fat. So I would
 suggest that if you want to learn about this, you read my book, and it does discuss this.
+
+---
 
 Well, we finished for today's teleseminar. The next teleseminar will be April 25, 2018, on a
 Wednesday. Please join me then. Thanks for listening and watching today.

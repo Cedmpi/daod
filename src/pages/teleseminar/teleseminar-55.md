@@ -66,6 +66,7 @@ But more so for diabetics because number one, diabetics are more likely to acqui
 Their immune systems are frequently impaired, perhaps due to elevated blood sugars, but
 perhaps for hereditary reasons.
 We're not sure why.
+
 If a diabetic is hospitalized, there's potential big-time trouble just for entering the hospital
 where they may give you IV glucose and do many things to screw up your blood sugar and
 cause severe dehydration.
@@ -83,11 +84,14 @@ I started looking shaggy, but I had a solution.
 About 60 years ago, maybe 65 years ago, when I was trying to put my wife through college
 and eventually through medical school, I couldn't afford haircuts.
 So I acquired a device that enabled me to give my own haircuts.
+
 It's a comb with razor blades in it, and it worked very satisfactorily.
 And now in the modern era, I was able to procure for $15 on the internet a more modern version
 of this device that works very easily, opens up easily to change the razor blades, and
 I recommend very highly if you want to give yourself your own haircuts.
 Works for both women and men.
+
+---
 
 Now we'll get to the first question.
 
@@ -603,6 +607,8 @@ of it.
 Each batch could be different in terms of potency.  
 I therefore would not recommend it.  
 I'd recommend, as I have before, the compounded slow-release Liothyronine or T3.
+
+---
 
 That's it for now.  
 

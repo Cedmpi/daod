@@ -113,6 +113,8 @@ Will it be as effective as keeping blood sugars normal?
 My guess is no, that you have to do both,
 and that the most important thing is to have normal blood sugars.
 
+---
+
 Now we'll get on to our questions.
 
 ### A month ago, diagnosed 29-year-old type 1 diabetic, blood sugars running between 4 and 5.6 millimoles, which would be 72 to 100 mg/dL, on Lantus injection in the morning and NovoRapid for meals. I started to notice frequent drops in my blood sugar levels at early nighttime. I was instructed to stop using Lantus completely. Now my blood sugars are stable with only slight drops from activity. Should I be worried about not using a basal, having an adverse effect on holding to my honeymoon period? [short: Will stopping basal insulin affect my honeymoon period?]
@@ -753,6 +755,8 @@ Now, there may be other situations like if you're doing a hazardous job and work
 a continuous glucose monitor might be a good warning system.  
 And I'm sure there may be other situations where continuous glucose monitor is of value.  
 But the most important time is when you're sleeping.
+
+---
 
 Well, thanks for listening. Our next teleseminar will be on Wednesday, January 31st.
 

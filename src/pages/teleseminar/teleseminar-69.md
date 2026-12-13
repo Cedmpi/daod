@@ -514,6 +514,8 @@ by the FDA, has to be considered potentially dangerous until they prove,
 until the manufacturer proves that it's not causing cancer or increased infections,
 et cetera. So it's a long way away before getting approved for preventing diabetes.
 
+---
+
 Well, thanks for watching tonight's video.  
 Our next session will be held on Wednesday, August 25, 2021.
 We'll look forward to seeing you then.

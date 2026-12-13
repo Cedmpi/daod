@@ -60,6 +60,8 @@ sugars, and now people are looking at older people with type 2 diabetes. These i
 were all over the age of 37 at the start of the study, and they were followed since 1985
 through 88, so it was a long-term study performed in the UK.
 
+---
+
 Now we can get down to our questions.
 
 ### I'm a 53 year old woman, 40 of them is a type 1 diabetic, doing my best to be close to your instructions. My A1C is 5.6%. I have high cholesterol, 285, LDL-193, HDL-69, and triglycerides 117. My coronary artery calcium score is zero. Do I need to worry about high cholesterol? [short: High Cholesterol and a zero calcium score]
@@ -539,6 +541,8 @@ Leave it alone.
 
 Another thing you might want to look at is twice daily Tresiba insulin.
 Which might make her blood sugars more level overnight.
+
+---
 
 Well, thanks for watching our May 2021 Teleseminar.  
 The next Teleseminar will be on Wednesday, June 30th.  

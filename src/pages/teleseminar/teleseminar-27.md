@@ -667,6 +667,8 @@ a nurse who had used my book to treat her husband.
 
 So it's pretty hard surviving in the hospital if you're diabetic.
 
+---
+
 Well that's it for tonight.
 
 Our next teleseminar will be Wednesday December 27th and that will be the last one for the

@@ -521,6 +521,8 @@ By the way, we found that there is a pharmacy in Vancouver that you could find o
 will ship Domperidone to the USA. This is a medication that is used to curb gastroparesis. It's one
 of the drugs that we mentioned in my book.
 
+---
+
 That's it for October. Our next teleseminar will be Wednesday, November 28th.
 
 Look forward to seeing you then. Thanks for listening.

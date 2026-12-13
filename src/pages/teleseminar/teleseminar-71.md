@@ -261,6 +261,8 @@ I didn't have any wine, I probably could have had a half a glass or small glass 
 but I just wasn't taking any chances and I don't have a craving for alcohol
 and I don't have a craving for food, so I'm lucky.
 
+---
+
 Now we have our questions but before we answer any questions, I remind you that
 my answers are guesses they have to be guesses, because I've not examined the questioner
 or the patient, that the questioner refers to, I've not gotten a full history not gotten a
@@ -497,6 +499,8 @@ micro hemorrhages in the brain, so can cause brain damage if you get a lot of se
 he doesn't mention what kind of hypos is he talking about, is he talking about a blood
 sugar of 40 or a blood sugar of 70 for kids and pregnant women blood sugars of 70
 would likely be normal, so there's really not enough evidence.
+
+---
 
 Well that's it for our September 2021 issue of Dr Bernstein's diabetes university,
 our next episode will be wednesday october 27th,  

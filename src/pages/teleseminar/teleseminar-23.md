@@ -62,6 +62,8 @@ cover the meal.
 If you want to gain weight, you increase your dietary protein, cover it with regular insulin
 at meal time, and that is the technique that I usually use.
 
+---
+
 Now we'll begin with our questions.
 
 ### Concern that when I weigh my protein, I'm getting inconsistent weights depending on the water and the fat in the protein. [short: Measure protein amount?]
@@ -627,6 +629,8 @@ You might be able to find out in 2 hours.
 Certainly if you don't have glastroparesis.
 
 Then this protocol is mentioned in my book.
+
+---
 
 Next Teleseminar will be on Wednesday, August 26th.  
 I look forward to meeting with you then.  

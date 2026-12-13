@@ -33,6 +33,8 @@ probably find more than a dozen of them, and none of them work. There are even r
 legitimate research facilities, prominent universities, etc., claiming cures, and likewise, these
 things have not been replicated or successful elsewhere.
 
+---
+
 Now we'll get down to our questions.
 
 ### Do you have patients in your practice who have type 1 diabetes and take metformin? What are the reasons for starting or stopping metformin for these patients? [short: Using metformin for type 1 diabetes?]
@@ -521,6 +523,8 @@ quarters of a unit, or you can dilute the insulin.
 
 If you diluted it, for example, 3 to 1, a half unit would actually be two units measured on the
 syringe, and a quarter unit would be one unit measured on the syringe, making it much easier.
+
+---
 
 Okay. That's it for our teleseminar right now.  
 Our next teleseminar will be Wednesday, July 25, 2018.  

@@ -300,6 +300,8 @@ So if you feel that you're in such a position of expert knowledge and want to vo
 your services, you send in a statement with your qualifications and how to contact you
 just as if you were sending in a question and we'll contact you.
 
+---
+
 Thanks for your help.  
 Our next teleseminar will be Wednesday, September 29th.  
 Thanks for listening in August and good luck and make sure you're performing well.

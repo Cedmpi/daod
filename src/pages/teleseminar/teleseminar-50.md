@@ -93,6 +93,8 @@ blood sugars that preceded the study.
 But all in all, it seems to me that it's much wiser to teach patients how to normalize their blood
 sugars than it is to put them on potent immunosuppressants.
 
+---
+
 Now we'll get to our questions.
 
 ### I have a neuroendocrine tumor on the tail of my pancreas, measuring 7 mm. It's been stable for a year since it was discovered. Recently my diabetes has gotten worse. Could this be connected? If I need surgery on my pancreas, will my diabetes turn into type 1? [short: Could pancreatic tumor removal worsening diabetes?]
@@ -432,6 +434,8 @@ told me that it was way off, and yet still other people have said that it was ri
 That tells me that the batches are different, which is what I found with the 1 Touch, that there
 were some good batches and many bad batches. The problem is usually with the strips, not with the
 instrument. Quality control on strips.
+
+---
 
 Well thanks for listening again.
 

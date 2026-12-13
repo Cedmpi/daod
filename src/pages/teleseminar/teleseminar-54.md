@@ -157,6 +157,8 @@ One has to be very careful, especially if the doctor is saying your LDL is too h
 take a statin, find out whether it's the small, dense or the large, buoyant. Also you should find
 out what your Lp(a) is and the other inflammatory markers that I've mentioned over the years.
 
+---
+
 Before we begin answering questions, I want to remind you that my answers are generic answers.
 I cannot see your entire medical history, I cannot examine you, so I have to guess at the solution to
 your question. 
@@ -595,6 +597,8 @@ cover meals, forcing patients to eat all day. That sort of covers it.
 
 There are ways of getting the cost of Tresiba way down, and you can use NPH three or four times a
 day.
+
+---
 
 That's it for our March session.  
 Please join us again on Wednesday, April 29, 2020, with another

@@ -31,6 +31,8 @@ more ties, no more long sleeves, and I'm hoping that the medical schools which h
 these white coats to students every year at about this time will switch to short sleeve white coats
 and will prohibit ties.
 
+---
+
 Okay, now we'll get down with the first question.
 
 ### Type 2 diabetes for more than 15 years, now 66 years old. I decided to check my A1c, (which was 20.8, which is, according to my calculations, over 700 mg/dL, which is pretty darn high). How do I correct the insulin resistance and increase my insulin sensitivity without taking any medication? [short: How can I correct insulin resistance without medication?]
@@ -556,6 +558,8 @@ you're overweight, and then if your blood sugar is elevated, you take insulin.
 
 Yeah, we said that over and over. Glucophage and also most importantly is weight loss. Exercise also
 helps.
+
+---
 
 We'll see you next month, October 31st, Wednesday.  
 We'll be looking for you then. Thank you.  

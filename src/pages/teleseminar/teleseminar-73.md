@@ -427,6 +427,8 @@ The R insulin we use before meals.
 
 And also for some people for correcting elevated blood sugars.
 
+---
+
 Well, that's it for now. Thanks for watching.  
 Our next episode of Dr. Bernstein's Diabetes University will be Wednesday, December 29th, just before the end
 of the year. We'll see you then. Have a good month.

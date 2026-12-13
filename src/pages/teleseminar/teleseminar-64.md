@@ -98,6 +98,8 @@ And it's really part of the game that's causing the high
 incidence of obesity and diabetes. And one wonders who, if anyone, is getting paid off
 for this kind of thing, because it certainly is not helpful for humans.
 
+---
+
 Okay, now we have our questions. But before we answer the questions, I want to remind you that
 the answers I give are generic answers meant to educate the entire audience of many tens of
 thousands of people. And they may not solve the particular problem of the individual who asked
@@ -499,6 +501,8 @@ If eating high carb is more important than his child's health,
 there's a bigger problem in the household.
 
 Well, maybe we should reiterate that response.
+
+---
 
 Well, I'll be looking for you again on March 31, 2021.  
 Thanks for watching and listening. We'll see you soon.

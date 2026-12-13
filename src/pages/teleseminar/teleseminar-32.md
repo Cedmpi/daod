@@ -49,6 +49,8 @@ instead of loading the patient with carbohydrate that rapidly raises blood sugar
 controlled by injected insulin because the rise is so great, you give protein and it gets converted
 to glucose as needed and you could cover it with small doses of insulin.
 
+---
+
 Our first question
 
 ### I have lower extremity neuropathy that started with numbness and has now progressed to coldness. I'm 65, my body mass index is 31 (which is elevated). Never had diabetes, A1c is 5.5 (which is an average blood sugar of about 120) and I have no other medical problems. Nerve conduction studies show definite neuropathy and the neurologist said it was diabetic. Why will weight loss relieve his neuropathy? [short: Why will weight loss relieve my neuropathy?]
@@ -559,6 +561,8 @@ zero when he gave her IV vitamin C. So I'd say stay away from it.
 
 If your religion mandates that you take vitamin C, I say take no more than 250 mg a day of
 time-release vitamin C.
+
+---
 
 Well, that's it for tonight. Thanks for listening. Our next teleseminar is going to be on
 Wednesday, May 30th.

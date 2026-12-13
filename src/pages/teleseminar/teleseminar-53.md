@@ -85,6 +85,8 @@ Now even though this was published in the Journal of the American Diabetes Assoc
 Diabetes Association still recommends high blood sugars for type 1 diabetics, especially young ones.  
 It's an endless battle.
 
+---
+
 Now we're going to get down to our questions.
 
 Before we start the questions, I want to remind you that the answers I give are generic answers.
@@ -537,6 +539,8 @@ describing psoriasis, but I'm not certain.
 I would suggest that he see a dermatologist who specializes in psoriasis.
 Not all dermatologists specialize in psoriasis, so it's good to find one who does.
 
+
+---
 
 Well, thanks for listening.  
 We'll see you again on Wednesday, March 25th.  

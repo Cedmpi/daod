@@ -52,6 +52,8 @@ the diabetics who are trying to keep their blood sugars normal and are using my 
 
 They are going to need a lot of strips every day while they're working out their initial regimen.
 
+---
+
 Now we'll get down to the questions.
 
 ### Can you explain LADA, that's latent autoimmune diabetes, and what type of diet one should follow to gain weight? I use small doses of basal insulin and increased my carbs to 45 grams per meal due to weight loss. [short: What diet helps someone with LADA gain weight?]
@@ -631,7 +633,9 @@ that may raise your blood sugar.
 We have a lot of kids whose blood sugars go up when they exercise, especially when they do
 competitive exercise. So it might be from the anxiety of playing a team from an out-of-town school.
 Their blood sugars go up. We give them propranolol, and their blood sugars don't go up. For the
-kids, we use a very small dose, about five milligrams.
+kids, we use a very small dose, about 5 mg.
+
+---
 
 Thanks for listening tonight.
 

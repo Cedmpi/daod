@@ -482,6 +482,8 @@ is kids in school in the winter time, where in some schools there's sickness all
 they usually have the flu and there I tell my patients to take the sambuccus, because on school days
 but ordinarily I don't recommend chronic use just occasional use.
 
+---
+
 I just got an email today from Ron Raab in Australia,
 who is I believe the president of an organization that gives free insulin to poor diabetics around the world
 and he says in this email that I should have gotten the Nobel prize 50 years ago.
@@ -523,6 +525,8 @@ and you can see the lady, there she is so I'm supposed to wear this around my ne
 
 Now that medal is apparently a statement, that I'm alive and why am I alive because,  
 I'm doing just the opposite of what the guidelines advocate.
+
+---
 
 Alright our next visit I'll put this on.  
 Well, thanks for watching Diabetes University our next edition

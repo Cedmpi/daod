@@ -13,7 +13,7 @@ for the individual.
 
 ### I've had type 2 diabetes, high C-reactive protein and I've been on a ketogenic diet for 3 months losing 28 pounds (13 kg), I've been experiencing tightness of my hips and have little lateral movement for several years now, doctors put me on medication, sent me to a chiropractor and physical therapist, nothing helps, will this eventually get better by eating a ketogenic diet, [short: Will tight hips and little lateral movement get better on a ketogenic diet?]
 
-well this person says they have type 2 diabetes, my guess is that they have a diabetic
+Well, this person says they have type 2 diabetes, my guess is that they have a diabetic
 complication called amyotrophy, I might add by the way also called amyotrophy and of the
 3 physicians in the USA who can properly pronounce this word, I think I'm one of them, that's
 my claim to flame.

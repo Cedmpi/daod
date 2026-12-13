@@ -56,8 +56,9 @@ someone who is not my patient. Just giving her advice would be improper. And lik
 the advice I give in these teleseminars is generic advice. I can't claim that I have a
 solution to a particular individual's problem because it usually is not the case.
 
-Okay. First question.
+---
 
+Okay. First question.
 
 ### I'm type 2 for 30 years, on insulin for 20 years, trying to reduce the amount and finding it impossible to lose weight. So this person has figured out that maybe high insulin doses are associated with weight gain. Following the 6-12-12 low carbohydrate plan and reduced my dosing to seven units of basal insulin, how can I reduce the amount further and hopefully lose weight? [short: Reducing insulin and losing weight?]
 
@@ -463,6 +464,8 @@ he got hold of the formula from his son who was a physician, and he had it on tw
 a big lump on one hand and a smaller lump on the other hand. He did it for a year, not
 conscientiously, on and off, and the big lump became smaller than the other hand with the
 small lump, so it may work.
+
+---
 
 Well, that's it for the year 2020.  
 We'll see you in the next decade on Wednesday, January 27th.  

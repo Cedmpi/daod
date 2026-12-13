@@ -83,6 +83,8 @@ you have a B12 deficiency, and serum homocysteine, which might be elevated if yo
 deficiency. So anyone getting any form of metformin every 6 months or so, I'll recheck those
 tests.
 
+---
+
 Now back to the first question today.
 
 ### I'm reading your book. I saw your recommendation to supplement with vitamin D3. Didn't see a recommended daily dose. Any help? [short: Vitamin D3 supplement]

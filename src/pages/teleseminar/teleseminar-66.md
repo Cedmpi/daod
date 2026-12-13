@@ -72,6 +72,8 @@ And they further correlated this with hemoglobin A1c, and the higher the A1c, wh
 the higher the blood sugars, the more damage to the brains.
 Certainly an important study.
 
+---
+
 Now we're going to answer some questions, but before we start, I remind you that my
 answers are generic.
 I cannot possibly examine and get a full medical history on every patient who sends
@@ -526,6 +528,8 @@ their blood sugars.
 In fact, as I recall, the powers that be don't recommend blood sugar measurements by type
 2 patients.  
 So here we have a manufacturer selling worthless Metformin and no one knows it.
+
+---
 
 Well that's it for April 2021.  
 Our May 2021 session will be released on Wednesday, May 26th.

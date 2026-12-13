@@ -452,6 +452,8 @@ substances that reduce insulin resistance, but
 I wouldn't recommend any of them right now. I think the metformin and exercise come first.
 Anything else is way down on my list.
 
+---
+
 Well, that's it for our November teleseminar and video.  
 Please come with me on Wednesday, December 30th for our final
 session of the year. I look forward to seeing you then. I'm looking right at you now. Thank you.

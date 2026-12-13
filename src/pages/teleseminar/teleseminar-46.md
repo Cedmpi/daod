@@ -44,6 +44,8 @@ If the study doesn't show you where the meter is accurate, it's not telling you 
 for the time being, go by the recommendations that I make because we usually do our own studies of
 any new meters that come out.
 
+---
+
 Now we'll get down to the questions.
 
 ### 61 years old, recently diagnosed with type 2 diabetes, reduced A1c from 7.9, which is an average blood sugar of about 210 mg/dl, to 5.1, which is around 105. Through diet and exercise, does that mean that my diabetes is cured and my beta cells will work better now? [short: Has my type 2 diabetes been cured?]
@@ -475,6 +477,8 @@ Well, you have to look at my book. In the book, we show a list of something like
 vegetables, plus there's many protein foods, so we list many more foods that could be eaten than
 those that should be restricted, so the name of the book is Diabetes Solution. There's also a book
 called Diabetes Diet. You can get them both from Amazon or from other stores on the Internet.
+
+---
 
 Well, that's it for tonight. Thanks for listening.  
 We'll be returning on Wednesday, August 28, 2019.  

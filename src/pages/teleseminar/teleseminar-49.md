@@ -67,6 +67,8 @@ I've been for years advocating against ketogenic diets for the treatment of diab
 they deprive kids of protein or adults of adequate protein, but yet this is another reason why you
 should not be following ketogenic diets and certainly not for children.
 
+---
+
 Our first question.
 
 ###  I'm a healthy 77-year-old high-risk heart patient with type 2 diabetes having an A1c of 7.6%, which is an average blood sugar of about 200 mg/dl. Is the evidence compelling to include Jardiance, which is an SGLT2 inhibitor in my all-insulin diabetic medication regimen to reduce chances of cardiovascular incidence? [short: Using SGLT2 inhibitor to reduce cardiovascular risk?]
@@ -421,5 +423,7 @@ Again, you should read my book, Diabetes Solution, and you do what works. I woul
 were me, I would probably taper it off, but I might not want to stop it at all if it's effective and
 of value. You should shoot for a blood sugar target of 83 mg/dl around the clock,
 and let's see if you could keep it like that.
+
+---
 
 Well, thanks for joining me. I look forward to being with you at the next teleseminar.

@@ -6,9 +6,9 @@ source: https://www.youtube.com/watch?v=meARO-E4lt0
 
 Hi, this is Dr. Bernstein with our September 2019 Teleseminar.
 
-### Special subject: Diabetes complications despite A1c below 7
-
 Before we start answering questions, I was asked to speak on a special subject.
+
+### Special subject: Diabetes complications despite A1c below 7
 
 I was asked to talk about my patients who did not have hemoglobin A1cs under 5 and therefore got
 diabetic complications.
@@ -42,6 +42,8 @@ We can reverse many complications with normal blood sugars, cannot reverse all o
 If someone is blind, you're not going to make them sightful again, so the game plan really should be
 to have normal blood sugars. For adults, that means blood sugars around the clock of around 83 mg/dL and
 for kids in the 60s and 70s.
+
+---
 
 Before we start with our questions, I want to remind you that the answers I give are generic
 answers.
@@ -537,6 +539,8 @@ to know what his blood sugars are. They will catch him if he's eating something 
 eating. They'll tell him he's acting funny if they think his blood sugar is low and they can be very
 very helpful. And they take pride and pleasure at doing this. So trying to keep things a secret is
 just the opposite of what's appropriate.
+
+---
 
 Well that's it for our September teleseminar.  
 Please join me on Wednesday October 30th for our October teleseminar.

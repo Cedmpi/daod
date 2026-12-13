@@ -39,6 +39,8 @@ changes in the well-being of the patients, new growth amongst the children, etc.
 in the Science Times, which is a section of the [New York Times](https://www.nytimes.com/2018/05/07/well/live/low-carb-diet-type-1-diabetes.html) on May 15th, 2018, and may still be
 probably found on their website. The actual article would be found on the [website of the journal Pediatrics](https://publications.aap.org/pediatrics/article-abstract/141/6/e20173349/37619/Management-of-Type-1-Diabetes-With-a-Very-Low).
 
+---
+
 Now to our first question.
 
 ### I'd like to get your input on wound healing for Type 1 diabetes. It seems my wounds heal slower and tend to leave scars. Is there anything you could recommend besides reducing my hemoglobin A1c? [short: How can I improve wound healing?]
@@ -526,6 +528,8 @@ book, normalize blood sugars and switch the diet suddenly, not gradually.
 When people are switched gradually, they retain the craving. As I've mentioned before, I have a
 friend who's been promising to go all the way to low-carb for the past 40 years or so and has never
 made it because he tried to do it gradually.
+
+---
 
 Well, thanks for listening to this teleseminar. We will next be broadcasting on Wednesday, June
 27th, 2018. Look forward to seeing you then. Have a good month. Enjoy the summer. Winter in

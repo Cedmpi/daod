@@ -89,6 +89,8 @@ periodic gamma globulin that makes these events more serious.
 
 So you cannot get away without doing finger sticks. It's absolutely essential.
 
+---
+
 Okay, now we'll go to the first question.
 
 ### Type 1 diabetic, no nerve damage in my feet. I eat 45 to 50 grams of carbohydrate daily. My A1c is 5.5%. I get itchy skin. What can I do that will help this? [short: What can I do about itchy skin?]
@@ -551,6 +553,8 @@ Now I can, it's going to take too long.
 It would take me two or three minutes to explain the details of each exercise but if you visit any
 gym where there are trainers they'll show you the exercises that they have there. That's what I did
 the first time I visited a professional gym so you could do the same.
+
+---
 
 Well our next teleseminar will be held on Wednesday February 28th. Please join me then.
 

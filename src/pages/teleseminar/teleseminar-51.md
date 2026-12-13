@@ -15,9 +15,9 @@ The other caveat is that I'm trying not to answer lengthy questions or questions
 multiple questions. If someone asks four questions, all numbered as if they were part of one
 question, I'll cross out three of them and answer one.
 
-### Special subject: Red meat and health
-
 Now, today we have two special subjects.
+
+### Special subject: Red meat and health
 
 First of all, there was a meta-analysis of many studies comparing individuals who consumed more than
 three servings a week of red meat versus people who avoided red meat. The results of this
@@ -61,6 +61,8 @@ the other half of the time I have a normal blood glucose or maybe even slightly 
 
 I do more finger sticks since I got my CGM than I did before I got the CGM. Don't believe what you
 see on the cover of the diabetes publications.
+
+---
 
 Our first question. 
 
@@ -463,6 +465,8 @@ some substances that you can take that might relieve the carbohydrate craving.
 As far as your doctor
 who thinks you're not diabetic, you probably should find a doctor who thinks that you are diabetic
 if you have blood sugars of 265 mg/dL.
+
+---
 
 Well, that's it for our teleseminars for the year 2019. Happy holidays to you.
 

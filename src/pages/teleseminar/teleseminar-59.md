@@ -637,6 +637,8 @@ So my big recommendation is coconut oil, and most diabetics have what's called s
 neuropathy that causes their skin to be dry, and dry skin is more readily injured and is
 slower to repair once it's been injured.
 
+---
+
 Well, that's it for our September teleseminar.  
 Thanks for watching and listening.  
 Please join me again on Wednesday, October 28th.  

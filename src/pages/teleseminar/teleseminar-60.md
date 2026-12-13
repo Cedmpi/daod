@@ -89,6 +89,8 @@ individual doses up to 6 teaspoons (30 mL).
 
 ***
 
+---
+
 Okay, we're going to go to questions, but my usual warning that I'm giving generic answers
 to these questions.
 
@@ -514,6 +516,8 @@ It could be that you had a big change in the microbiome and somehow you need les
 
 There's so much about the microbiome that we don't know.
 It's this big new mystery that many scientists are investigating.
+
+---
 
 Well thanks for listening and watching.  
 Our November teleseminar will be available on Wednesday, the 25th of November, 2020.

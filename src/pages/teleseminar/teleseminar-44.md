@@ -62,6 +62,8 @@ have people on an exercise by getting their heart rate way up, check their memor
 to the exercise and then give similar tests after the exercise, the memory seems to improve but only
 with very strenuous exercise which is sort of interesting.
 
+---
+
 Okay, now we'll get down to our questions for the month.
 
 ### What do you recommend as a substitute for bran crisps? I'm a type 1 diabetic and have celiac disease. I love your recipes but the bran crackers have gluten in them.
@@ -482,6 +484,8 @@ So why are you throwing out any insulin? You're using up a cartridge in less tha
 Now furthermore, if you were taking less insulin and it took two months, that Tresiba is still
 working. I would keep the Tresiba pen in the refrigerator, and it certainly will last you at least
 two months after you've started using it.
+
+---
 
 Well, that's it for our May 2019 Teleseminar. Thanks for watching and listening.
 

@@ -566,5 +566,7 @@ substance, all it takes is one exposure. So someone who stopped cigarettes, trie
 after being off for six months or a year, they have a good likelihood of being locked into cigarette
 smoking again. Likewise with narcotics, et cetera.
 
+---
+
 Well, we've finished our teleseminar and I'll see you again in March, Wednesday, March 28th. Thanks
 for listening and have a good month.

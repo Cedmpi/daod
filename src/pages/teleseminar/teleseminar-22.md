@@ -65,6 +65,8 @@ Solution, or you could go to a compounding chemist, ask him to purchase the dilu
 fluid, or you could provide him with the diluting fluid, and he can provide you with diluted
 insulin.
 
+---
+
 First question.
 
 ### What blood glucose level will trigger hypoglycemic neuronal health?
@@ -648,6 +650,8 @@ Each tablespoon has half a gram of carbohydrate.
 So these four things, and you could put vegetables in an omelet, or you could just eat the vegetables.
 So there are a number of things that you could use to get 6 grams of carb, or you could
 combine them.
+
+---
 
 Well I think we've come to the end of our session, thanks for listening.
 The next teleseminar will be in July, let's see, Wednesday, July 26, 2017.

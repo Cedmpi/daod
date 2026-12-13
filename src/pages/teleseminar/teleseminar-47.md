@@ -83,6 +83,8 @@ the culprit is high blood sugar, not high protein.
 So that's the sort of thing that happens in research studies. And it turns out that this blaming
 kidney disease on protein is one of the myths like the cholesterol myth.
 
+---
+
 Now we can go down to our questions.
 
 ### I just finished reading my own endocrinologist's book, Diabetes 101. And to my horror, he's advocating a high carbohydrate diet and daily testing for ketones. I've been experimenting with a very low carb diet and was planning on bringing it up to him at my next appointment, but now I'm nervous for what I'll be met with. What's your advice for communicating with an endo that's following old ADA baloney? (And he spells baloney correctly) [short: How should I discuss a low-carb diet with my endocrinologist?]
@@ -418,6 +420,8 @@ What he eats is unpredictable, too, which makes it
 very hard for him to follow my regimen. He's really doing his own thing. Because of the simplicity,
 he prefers the Afrezza, but he does not get normal blood sugars. He tries to keep his carbohydrate
 down, but he can't get normal blood sugars. He's the only one I'm treating who uses it.
+
+---
 
 We're now going to be meeting again in a month.
 

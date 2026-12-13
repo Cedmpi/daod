@@ -82,7 +82,11 @@ fully into your subcutaneous tissue and might leak back out.
 So that's yet another reason
 for leakage from the pens. And I can't tell you, don't take small doses. What I do tell you is if
 at all possible, switch to insulin syringes. Virtually all of my patients are using insulin
-syringes, not pens, because they want to get accurate dosing. Now we're going to get to the
+syringes, not pens, because they want to get accurate dosing.
+
+---
+
+Now we're going to get to the
 questions, but before we answer the questions, I want to remind you that the answers I give
 are generic answers meant to educate the entire audience of many tens of thousands of people.
 
