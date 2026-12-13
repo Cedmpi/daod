@@ -12,8 +12,9 @@ We have two special subjects tonight.
 
 The first one is, and I quote from the article in the journal Diabetes,
 at onset of type 1 diabetes, insulin secretion can be restored after some days in a non-diabetogenic environment.
-This refers to an article published in the July 15th issue of Diabetes,
-a journal of the American Diabetes Association, volume 64, number 7.
+
+This refers to an [article published in the July 15th issue of Diabetes,
+a journal of the American Diabetes Association, volume 64, number 7](https://diabetesjournals.org/diabetes/article-abstract/64/7/2506/18600/Function-of-Isolated-Pancreatic-Islets-From).
 
 In this study, they actually were able to recruit some diabetics who, after they had died,
 who died immediately after the onset of type 1 diabetes due to things like motor vehicle accidents and so on,
@@ -97,7 +98,9 @@ we can be fairly competent of the accuracy, but we're assuming that the manufact
 So the only way to be absolutely sure of the accuracy is to do a blood sugar at the clinical lab
 while they're drawing blood from your arm and see how it compares.
 
-Okay, now we're going to go over the questions.
+---
+
+Okay, now we're going to go over the questions.  
 And I'd like to point out, however, that for next month, we're going to talk about a very important discovery
 about thyroid disease that was just published.
 I just got it today in the journal Lancet Diabetes and Endocrinology
@@ -630,8 +633,11 @@ Now, what did I wrote something, a little footnote here to remind me?
 
 Now, one other thing is if you point out you don't go down much even with exercise, if your blood sugar is high, exercise tends to raise it.
 So if your blood sugar is 170 and you think exercise is going to bring it down, it's unlikely. You tend to be more insulin resistant, and the exercise is less likely to work when your blood sugar is high.
+
 So I would say read my book, and if you do have gastroparesis, you certainly should follow the chapter on gastroparesis in my book.
 Now, if you can get your doctor to do an RR interval study, he could make a fast diagnosis of gastroparesis, but most doctors don't do that.
+
+---
 
 Okay, our hour is over. We'll see you in a month.
 
