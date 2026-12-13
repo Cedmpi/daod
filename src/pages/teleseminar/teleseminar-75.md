@@ -110,7 +110,7 @@ excitement, maybe you might want to try having the friends come to your house, e
 
 So my tendency is to try to do what I can to preserve beta cells.
 
-### My daughter's blood sugar is completely flat and steady, until she wakes up and then starts to rise. I've given up to 3 to 5 units of HHumalog and she still spikes to 137 before she comes down. What else can we do? [short: Dawn phenomenon after waking]
+### My daughter's blood sugar is completely flat and steady, until she wakes up and then starts to rise. I've given up to 3 to 5 units of Humalog and she still spikes to 137 before she comes down. What else can we do? [short: Dawn phenomenon after waking]
 
 Well, this is a common problem.  
 It's likely the dawn phenomenon, which I've discussed before.  
