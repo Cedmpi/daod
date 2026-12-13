@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/TeleseminarLayout.astro
-title: Teleseminar 77
+title:  77. Teleseminar
 source: https://www.youtube.com/watch?v=4qnDR4rJGOA
 ---
 
