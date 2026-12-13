@@ -205,17 +205,20 @@ On my meter, their blood sugars, amazingly, were all 83 mg/dL, or almost exactly
 young men, non-diabetic young men, usually have blood sugars of 83, and it took several years, and
 later on, even many years, for me to see two studies. The earliest study was in the state of Ohio,
 where they looked at, I believe it was fasting blood sugars, and in the general population, they
-didn't separate out the diabetics, and they looked at the lowest mortality. Now, how the state
+didn't separate out the diabetics, and they looked at the lowest mortality.
+
+Now, how the state
 happened to have this information, I don't know, whether it was through insurance companies or what,
 but they looked at several hundred thousand people, and they found that the lowest mortality was a
 fasting blood sugar of 83 mg/dL, which really knocked me over the head.
 
 Then, years later, there was a study in South Korea of hemoglobin A1c. What was in the general
 population? Not isolating diabetics, just general population, and again, the lowest mortality in the
-general population was those with an A1c that equate 83 mg/dL, so I got it once, and I reiterated it twice. I
-cannot cite the articles offhand, but I probably have them in my files, and I was not about to dig
+general population was those with an A1c that equate 83 mg/dL, so I got it once, and I reiterated it twice.
+
+I cannot cite the articles offhand, but I probably have them in my files, and I was not about to dig
 through files to answer this question. I guess I could be bribed with a great sum to go through the
-files. [1](https://pubmed.ncbi.nlm.nih.gov/10333902/) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557842/) [3](https://jamanetwork.com/journals/jama/fullarticle/200151) [4] (https://diabetesjournals.org/care/article/36/7/1988/33101/Fasting-Glucose-Level-and-the-Risk-of-Incident) [5](https://pubmed.ncbi.nlm.nih.gov/34674499/)
+files. [1](https://pubmed.ncbi.nlm.nih.gov/10333902/) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557842/) [3](https://jamanetwork.com/journals/jama/fullarticle/200151) [4] (https://diabetesjournals.org/care/article/36/7/1988/33101/Fasting-Glucose-Level-and-the-Risk-of-Incident) [5](https://pubmed.ncbi.nlm.nih.gov/34674499/) [6](https://diabetesjournals.org/care/article-abstract/22/1/45/19692/Fasting-blood-glucose-an-underestimated-risk)
 
 ### How important is basal insulin, and can you stop taking it if your numbers are below 125 before bedtime? [short: Stop taking basal insulin when numbers below 125?]
 
