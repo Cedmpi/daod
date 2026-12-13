@@ -19,7 +19,7 @@ So after I finish in an hour, he will be tagged on at the very end, so just stay
 
 Also before we begin, I want to clarify some lack of information.
 
-### Bauhinia overeating supplement
+### Special subject: Bauhinia overeating supplement
 
 At a previous seminar, I mentioned that an herbal product called Bauhinia can be used
 to make people feel full who have an overeating problem.
@@ -84,6 +84,8 @@ So this particular study has gotten a lot of publicity in the general press and 
 I guess are out there fasting and in fact one patient called me today after trying this
 and again, his experience was losing weight and then rapidly regaining it even though
 he was on a low carbohydrate diet.
+
+---
 
 Okay, the first question.
 

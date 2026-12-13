@@ -32,6 +32,8 @@ So, that's my little bit
 of new news, which is really not new news, it's old news. To cite the article, it's in the Southern
 Medical Journal 2010, number 103, pages 265 to 267.
 
+---
+
 Okay, now we're going to go for today's questions.
 
 ### Type one with a A1c of 6.6 for two years. What is the best test to see if I have any heart damage besides a stress test? [short: Best test for heart damage]

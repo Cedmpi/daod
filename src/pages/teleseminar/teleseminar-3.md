@@ -22,7 +22,7 @@ and Diabetes. In fact, I think it's called Lancet. The website is The Lancet Dia
 
 ### Special subject: Hypothyroidism
 This is a major journal, and I'm going to read you the title of the article.
-New insights into the variable effectiveness of levothyroxine monotherapy for hypothyroidism.
+[New insights into the variable effectiveness of levothyroxine monotherapy for hypothyroidism](https://pmc.ncbi.nlm.nih.gov/articles/PMC5006060/).
 
 What that title means is that just giving T4 thyroid hormone, the most common brand
 is called Synthroid. There are other brands like Levothyroid. Just giving Synthroid to treat
@@ -51,9 +51,9 @@ a lot of evidence that it's the case for many people, but they have no idea how 
 So this just reinforces what I've been saying all these years. Hypothyroidism is grossly mistreated,
 not just in the USA, but probably throughout the world.
 
-Now we'll get to our questions.
-
 ---
+
+Now we'll get to our questions.
 
 ### I've read your book and have started your diet. After a couple of months, the health of my teeth has deteriorated. How does the body get all relevant nutrients while excluding major food groups? [short: Diet and tooth health]
 

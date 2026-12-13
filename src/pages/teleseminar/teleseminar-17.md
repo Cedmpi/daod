@@ -33,6 +33,8 @@ So you want to make sure that he is not hypothyroid and we've taught how to diag
 We've taught especially the importance of measuring free T3 and if necessary giving
 both T3 and T4 supplements.
 
+---
+
 Now we'll get on to the questions.
 
 ### Hard lumps/slash fat deposits that can develop as a result of injections. Are they caused more by the number or frequency of injections or due to the amount of insulin being injected? [short: Cause of lumps from injections?]
@@ -611,6 +613,8 @@ three teaspoons but it makes you feel full or satiated.
 If you are snacking all day long,
 you might want to take Bauhinia several times distributed over the course of the day.
 It seems to be a pretty safe product. We haven't had any complaints about it.
+
+---
 
 Well, that's it for tonight. Our next teleseminar will be held on Wednesday, February 22, 2017.
 Thanks so much for listening. We'll see you in a month. Good luck.

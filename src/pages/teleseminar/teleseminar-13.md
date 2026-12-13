@@ -8,7 +8,7 @@ Hi, this is Dr. Bernstein with our September 2016 Teleseminar. This time around 
 no special subject because we have a large backlog of questions that I'd like to get
 to. So we'll start right off with the first question.
 
-### Why do some people with low hemoglobin A1cs less than 5.3% get complications? [short: Low HbA1c  less complications]
+### Why do some people with low hemoglobin A1cs less than 5.3% get complications? [short: Low HbA1c less complications]
 
 That's a good question. I don't know where you got this information from, but it really depends on how long the A1c is elevated. 5.3 is not low relative to our ancestors. If we look at the people from whom we've evolved over the eons, people who had no agriculture, who had no sugars, could not get sweet foods, they probably were walking around with A1cs between 4.2 and 4.6. And we do know from a number of studies that the effects of glucose on many systems of the body, including the brain, is a continuous one.
 
@@ -266,5 +266,7 @@ One other thing to consider if you have to have statins is Pravastatin, which ha
 Ah, one other thing. If your family history is of an elevated LP small a, there are a number of ways of reducing this. The most successful way is in women who have low estrogen levels. Estrogen replacement therapy can dramatically lower LP small a. And you could also search on the internet for means of lowering LP small a if that's very high.
 
 So, and that's, in my experience, the most potent risk factor in the blood of heart attacks. Ah, just about every patient of mine, new patient comes in, has already had a heart attack before he sees me, and his LP small a is usually sky high. So, um, one should look into ways of lowering LP small a because that seems to be extremely potent with regard to atherosclerosis.
+
+---
 
 Well, I think we've come to the end of our session. I thank you for listening. I want to remind you that our next Teleseminar will be on Wednesday, October 26th at the same time. Take a look at Dr. Bernstein's Diabetes University. There are now over a hundred videos and more coming. Lots of luck, and we'll talk to you in a month.

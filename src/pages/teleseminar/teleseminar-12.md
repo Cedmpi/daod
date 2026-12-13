@@ -14,6 +14,7 @@ to be guesses and the guess could be totally wrong for you as an individual but 
 interest for the population that's listening.
 
 ### Special subject: How and why to use Tresiba insulin
+
 We have a special subject tonight which is
 how and why to use Tresiba insulin. Tresiba insulin is relatively new in the USA, has
 been used in Europe for a few years longer, came to the USA about a year and a half ago
@@ -54,7 +55,9 @@ There
 are a few type 2 diabetics who may need basal insulin only once a day to cover the time
 when they're eating. That's another story. They're relatively few, but they do exist.
 I have people, type 2s, who perhaps cannot take Glucophage, Metformin, or some of the
-other oral agents like the Avandia or Actos. And we only have insulin to work with. And
+other oral agents like the Avandia or Actos.
+
+And we only have insulin to work with. And
 one shot of a small dose, maybe one or two or three units of Tresiba in the morning,
 might take care of their daytime, but that shot is not basal. It's covering their eating.
 So that's a special situation.
@@ -63,13 +66,16 @@ Anyway, there's one problem with getting Tresiba insulin,
 and that is getting your insurance company to pay for it. Some insurers automatically
 pay for it, and others will give you a tough time. It's quite expensive. My recollection
 is that one box of five cartridges totaling 1,500 units costs about $300, which is exorbitant.
-Eventually, I'm sure it'll come down as there's more competition. But there are ways of getting
+Eventually, I'm sure it'll come down as there's more competition.
+
+But there are ways of getting
 around the insurance company restrictions, but you do have to file an appeal, and your
 doctor has to fill out a form indicating that you've tried other insulins and that they
 gave you problems. That's basically the story with regard to Tresiba.
 
-We're now going to
-go on to the questions.
+---
+
+We're now going to go on to the questions.
 
 ###  Statin because I am diabetic?
 *I'm a 50-year-old female, type one, seven years ago. I have followed
@@ -580,6 +586,8 @@ necrobiosis ulcers on her legs, having toe amputated, being on dialysis,
 and she died, I guess, about 25 years ago. So she was 10 years younger than me, and she died
 25 years ago, and she went through agony. And she was the only person who ever made fun of me
 for taking care of my diabetes while I was eating.
+
+---
 
 Well, that's it for tonight. Thanks for listening. Our next session is going to be on Wednesday,
 September 28th. Please take a look at Dr. Bernstein's Diabetes University.

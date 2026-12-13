@@ -122,6 +122,8 @@ problem. But if you're going to keep it for a while, what I recommend is you tak
 dropper full of vodka and put one dropper full in each small bottle of liquid glucose. And it
 won't make you drunk, but will act as a preservative. 
 
+---
+
 Okay, now we're going to go on to this month's
 questions.
 
@@ -426,4 +428,9 @@ So one would think, at least theoretically, that Levemir insulin can be used to 
 And I can't testify that it's the Levemir that's causing me to have a very meager appetite. But it's something to think about, and it's something that patients or physicians 
 might want to experiment with if they have carbohydrate cravings or overeating or whatever.
 
-That's it for tonight. We may have finished a little early. The next episode of our teleseminars will be on Wednesday, July 27. Please join me then. Thanks for listening tonight, and have a good month.
+---
+
+That's it for tonight.  
+We may have finished a little early.  
+The next episode of our teleseminars will be on Wednesday, July 27. 
+Please join me then. Thanks for listening tonight, and have a good month.

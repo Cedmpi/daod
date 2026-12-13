@@ -35,6 +35,8 @@ sticks or wherever you stick and is the closest thing to painless that I've yet 
 
 (*Genteel - Butterfly Touch Lancets*)
 
+---
+
 First question.
 
 ### How important is blood glucose reading one hour after a meal? Should I just ignore it even if it is very high as long as two hour post meal reading is a reasonable number?
@@ -671,6 +673,8 @@ sugars normal with the additional amount of protein.
 And since most doctors don't know
 how much protein a kid should be getting, either you should read my book, Diabetes Solution or
 you should get a nutritionist who knows more about protein. 
+
+---
 
 Well, I think we've finished
 our teleseminar for today. Thanks for listening to our March teleseminar. Our April teleseminar

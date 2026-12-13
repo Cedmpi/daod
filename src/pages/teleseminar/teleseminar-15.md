@@ -25,7 +25,7 @@ were able to treat them so that they became oocytes or ovarian egg cells.
 This is quite an accomplishment. 
 
 To transform tail cells to egg cells was
-unbelievable let's say a few years ago and we do know that many investigators
+unbelievable, let's say a few years ago and we do know that many investigators
 around the world are converting human cells to beta cells that make insulin so
 they're converting the cells that line the ducts in the pancreas to beta cells.
 
@@ -49,6 +49,8 @@ is going into mechanical artificial pancreas whereas it should be going into
 a biologic solution such as the mouse tail to oocyte research but we'll see
 what happens maybe someone of influence will listen to this broadcast and do
 something about it.
+
+---
 
 Now we'll start the questions.
 
@@ -608,6 +610,8 @@ how fast you use them. If you're using two units a day or let's say four units a
 has 300 units, you've got 75 days, you better keep it in the refrigerator. If you're taking 30 units
 a day it's only going to last 10 days. You don't have to keep it in the refrigerator. So it's a
 matter of common sense.
+
+---
 
 Well thanks for listening to this teleseminar. I'll be with you again on
 Wednesday, December 28th, 2016. Good luck and have pleasant holidays.

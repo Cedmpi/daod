@@ -16,9 +16,10 @@ Now the special subject for tonight is as follows.
 
 ### Special subject: L-carnosine associated with increased beta cell mass
 
-It really is related to an article that was published in the journal Diabetes in 2007.
-And the reason I am bringing up this subject is because people keep asking me what can I do to make my diabetes go away.
-And usually there is nothing. But from time to time we stumble on a supplement or a chemical or a prescription drug that may or may not bring back some beta cell function.
+It really is related to an [article that was published in the journal Diabetes in 2007](https://diabetesjournals.org/diabetes/article-abstract/56/10/2425/12728/l-Carnosine-a-Substrate-of-Carnosinase-1).
+And the reason I am bringing up this subject is, because people keep asking me what can I do to make my diabetes go away.
+And usually there is nothing.  
+But from time to time we stumble on a supplement or a chemical or a prescription drug that may or may not bring back some beta cell function.
 And here we have an article that says that serum levels of L-carnosine are associated with increased beta cell mass.
 
 Now this was a study done on rodents and apparently if they were supplemented with L-carnosine their beta cell mass increased.
@@ -36,7 +37,10 @@ I might also point out that Sambucus, which we recommend to treat colds early on
 also inhibits LDL oxidation. So here we have a combination. L-carnosine can both increase beta cell mass and inhibit LDL oxidation,
 thereby reducing the likelihood of heart attacks.
 
+---
+
 Okay, we're going to go on to the first question.
+
 ### Prevent blood sugar spikes from adrenaline
 
  *It has been such a life changer. (I think she's talking about my book.) And he has normal blood glucose levels almost all the time. I say almost because when playing soccer, his favorite sport, his blood sugar spikes from adrenaline. Any tips on how to manage this? We don't want him to give him fast-acting insulin because of his fast drop-off after soccer without any extra insulin.*
@@ -311,6 +315,13 @@ Well, I already mentioned that I've never been able to have anyone gain weight b
 
 And if you're diabetic, the key would be protein plus insulin, and that's what we advocate in my book, Diabetes Solution.
 
-Now, we're at the end of tonight's seminar. I should remind you that the next teleseminar will be on June 29th, 2016. Thank you so much for listening. Take a peek at Dr. Bernstein's Diabetes University, and you'll get many more answers than we've given you tonight. Lots of luck.
+---
+
+Now, we're at the end of tonight's seminar.
+I should remind you that the next teleseminar will be on June 29th, 2016.
+Thank you so much for listening.  
+Take a peek at Dr. Bernstein's Diabetes University,
+and you'll get many more answers than we've given you tonight.
+Lots of luck.
 
 

@@ -13,6 +13,7 @@ but please don't go and do something based upon my response because it could be 
 incorrect. 
 
 ### Special subject: Adverse effects of oral anti-diabetic agents
+
 Our special subject
 for today is update on adverse effects of oral anti-diabetic agents. Not all bad but
 physicians should be cautious. Now it's interesting. I keep encountering coincidences almost every
@@ -54,12 +55,16 @@ sense to begin with, just stay away from an open flame.
 The next category I'll mention is
 thiazolidinedione, that's Actos and Avandia. For a while, there was a big scare about bladder cancer
 which is a very rare condition and so rare that with or without the thiazolidinediones,
-it was almost impossible to find. And eventually, the scare was removed but people are still asking
+it was almost impossible to find.
+
+And eventually, the scare was removed but people are still asking
 questions in my teleseminars about the hazards of bladder cancer. There ain't no hazards. Several
 studies have been unable to find any association. There are mild associations with bone loss or
 bone fractures and there's still a warning associated with congestive heart failure which
 has, I believe, recently been retracted but I am not retracting it fully because both Avandia and
-Actos but mostly Actos by far foster fluid retention in the body. And if you already have
+Actos but mostly Actos by far foster fluid retention in the body.
+
+And if you already have
 congestive heart failure, your heart is too weak to pump a lot of fluid around your body,
 a lot of blood. So one of the treatments for CHF is a diuretic to make you pee away fluid. But
 Actos causes fluid retention. So it might be hazardous for people who already have congestive
@@ -69,14 +74,18 @@ I happen to be personally prejudiced against excess fluid retention. So I teach 
 patients who use Actos to check for edema or swelling in the legs. And we do this for a little
 test where you press on your tibia looking for what's called pretibial edema. And this test is
 demonstrated in one of my videos. So if you go through the hundred or more videos that I have
-on YouTube and on Facebook, you can see my test for pretibial edema. So if I put someone on
+on YouTube and on Facebook, you can see my test for pretibial edema.
+
+So if I put someone on
 Actos, number one, I know in advance that they don't have congestive heart failure. I wouldn't
 use it on such people. And two, I don't want them to get swelling in their legs. 
 
 My reason for
 prejudice against this swelling is that I was director of the wound care clinic at a major
 university hospital. I worked there for 27 years. And the most common wounds of the legs that we
-saw were venous stasis ulcers. And these are caused by fluid retention in the legs. And that's
+saw were venous stasis ulcers.
+
+And these are caused by fluid retention in the legs. And that's
 why I'm prejudiced against fluid retention in the legs. In any event, you have to check for
 pretibial edema. And if you're taking Actos, and to a lesser degree, if you're taking Avandia,
 your doctor should teach you how to check for pretibial edema.
@@ -85,7 +94,9 @@ The next category is sulfonylurea drugs and glinides, which are similar to sulfo
 These are drugs that cause the body to make more insulin if it's capable of making insulin. Now,
 there are some problems with this. According to the ADA, which still classifies these as major
 treatment options, and cite as the only adverse effect possibility of hypoglycemia, if you use
-them incorrectly. But there's another effect that they don't mention. Back in the 1970s, I guess,
+them incorrectly.
+
+But there's another effect that they don't mention. Back in the 1970s, I guess,
 there was a major study of the sulfonylureas because they were the only oral agent we had
 for treating type 2 diabetes. It was called the University Studies Group. And this study
 showed a very substantial increase in heart attacks amongst the people who took sulfonylureas.
@@ -224,6 +235,8 @@ a year and I'll do it again in another year or so just to make sure B12 absorpti
 impaired. And one other warning is that we found that the generic metformin is much less effective
 on blood sugar than the brand name Glucophage. And I've repeated that over and over in my various
 communications. 
+
+---
 
 So finally, we can get down to questions.
 
@@ -559,6 +572,9 @@ And if you're using the original metformin formulation,
 Glupephage, there's a good possibility that it may even be more effective than the Janumet.
 So give it a try and good luck. We're now at the end of our session.
 
-Our next teleseminar will be Wednesday, August 31st at the same time. Thanks for tuning in.
+---
+
+Our next teleseminar will be Wednesday, August 31st at the same time.
+Thanks for tuning in.
 We look forward to seeing you then. Bye-bye.
 

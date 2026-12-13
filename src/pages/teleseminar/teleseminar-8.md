@@ -5,12 +5,10 @@ source: https://www.youtube.com/watch?v=w9C2ENG-ubg
 
 ---
 
-
-
-
 This is Dr. Bernstein with our April 2016 teleseminar.
 
 ###  Special subject: Antioxidants and cancer
+
 There was, over the years, I've warned the listeners that antioxidants can potentially
 increase the severity or spread of cancer, if you already have cancer.
 And people have requested, what article did you get that from?
@@ -27,6 +25,7 @@ Diabetic patients are at increased risk of developing cancer.
 And Wang et al., those are the authors of this new article, show that drugs with antioxidant
 properties used to treat diabetes all accelerated metastases in mouse models of cancer.
 So these antioxidant drugs that they tested caused the cancer to spread.
+
 Although not yet tested in human patients, it might be prudent to exercise caution when
 prescribing these types of drugs to patients with an increased risk of developing cancer.
 So if you have a family history of cancer, I guess, or if you already have cancer, there
@@ -44,6 +43,8 @@ As I've explained before, cancer cells go through cycles where they can be harme
 antioxidants and where they can be helped by antioxidants.
 And if you're giving antioxidants at a point in time when the cells can benefit from them,
 they're going to replicate and spread all the more ferociously.
+
+---
 
 Okay, now to our questions.
 

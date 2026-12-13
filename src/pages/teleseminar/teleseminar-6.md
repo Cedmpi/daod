@@ -15,10 +15,11 @@ Teleseminar is to give you general information give general information to
 all of you. So I might be wrong on any individual individuals.
 
 ### Special subject: HDL
-Our special
-subject for today has to do with a new announcement with regard to HDL. There's
+
+Our special subject for today has to do with a new announcement with regard to HDL. There's
 been a study conducted in Europe that had a lot of publicity in the past
 couple of weeks to the effect that HDL is a u-shaped predictor of cardiac risk.
+
 That very high values and very low values are both hazardous. However the
 authors point out as an aside that probably will not be covered in the
 newspapers and in the general publicity that this report is going to get that
@@ -27,10 +28,14 @@ also be causes of mortality.
 
 For example the people with high HDL on average are
 consuming much more alcohol than people with low HDL. We know that alcohol
-raises HDL. So if someone's drinking too much alcohol that may affect his
+raises HDL.
+
+So if someone's drinking too much alcohol that may affect his
 mortality adversely. People may be using a lot of niacin and develop high HDL and
 that niacin can in large amounts adversely affect mortality. Likewise for
-statins. So there may be a number of medications and other substances that
+statins.
+
+So there may be a number of medications and other substances that
 people may be taking that raise their HDL and also raise their mortality. So we
 have this tentative report that high HDL can adversely affect mortality as well
 as low HDL. 
@@ -40,6 +45,9 @@ indicator but in the range that the report gives for protection which
 probably is under a hundred and above 60 HDL supposedly gives cardiac
 protection. So it's confusing and don't take current HDL reports as absolute
 indicators of risk.
+
+---
+
 First question
 
 ### Microalbuminuria

@@ -96,6 +96,8 @@ I think it has a pocket clip on it, like a fountain pen, and it preserves the se
 of the syringe.
 Even if you bump the box, the setting on the syringe won't be disturbed.
 
+---
+
 Now with the first question.
 
 ### For patients with type 2, what A1c do you think begins to cause damage to the vagus nerve and blood vessel damage? [short: What A1c begins to cause vagus nerve and blood vessel damage?]
@@ -680,6 +682,8 @@ So if you were a very mild type 2 diabetic and your blood sugars went up slightl
 a low carbohydrate meal, maybe a puff of a little bit of Afrezza might help keep blood
 sugars from going up.
 Trouble is you don't know how much each puff is going to lower you.
+
+---
 
 So that's basically it.
 Well, that's it for tonight.

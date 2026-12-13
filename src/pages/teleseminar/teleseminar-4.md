@@ -18,6 +18,7 @@ The special subject for today is a new insulin that came on the market about two
 that serves a special purpose.
 
 ### Special subject: Tresiba insulin
+
 It's called Tresiba, and it
 is a long-acting insulin or basal insulin.
 The manufacturer claims that it will last for two days.
@@ -62,9 +63,10 @@ I've had no evidence that it lasts for two days.
 These wild claims are commonplace amongst insulin manufacturers and my guess is that
 you can take this twice a day and experience pretty flat basal blood sugars.
 
-Now we'll go on to the questions.
+---
 
-First question,
+Now we'll go on to the questions.  
+First question
 
 ### 20 weeks pregnant, insulin resistance is increasing dramatically. Would adding Glucophage in addition to insulin be safe? [short: Pregnancy and metformin]
 Well, Glucophage has been tested, Glucophage is metformin, it's the brand name of metformin

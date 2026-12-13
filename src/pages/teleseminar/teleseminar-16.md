@@ -36,8 +36,9 @@ In our next
 seminar, we're going to discuss some more articles that show the origin or the history
 of the myth that high blood sugars and high carbohydrate foods are good.
 
-Okay, now we're
-going to get to the first question.
+---
+
+Okay, now we're going to get to the first question.
 
 ### You have mentioned that the use of Tresiba insulin should be twice daily. Why twice a day as opposed to once a day? [short: Tresiba insulin why twice a day?]
 
@@ -543,6 +544,8 @@ we've advocated on my teleseminars.
 It could also be that your blood sugars are too low,
 then you're getting hypoglycemic, and maybe that's why you're tired. You should be measuring your
 blood sugars, not just looking at your A1c.
+
+---
 
 Well, as I said before, our next teleseminar will be
 25th of January 2017. Thanks so much for listening. Happy holidays and a happy new year to all of you.

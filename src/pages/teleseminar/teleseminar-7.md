@@ -11,10 +11,13 @@ way, our next teleseminar will be on Wednesday, April 27th, 2016.
 
 
 ### Special subject: Fasting
+
 First, we have a special
 subject today, which relates to the current wave of literature, TV specials, etc. on fasting.
 A lot of physicians, psychologists, amateurs, physical trainers are recommending that people
-fast to lose weight. There are even people recommending that diabetics should fast to
+fast to lose weight.
+
+There are even people recommending that diabetics should fast to
 make their diabetes better. I've had a little bit of experience in this realm now, because
 some of my patients have tried different fasting regimens.
 
@@ -42,6 +45,8 @@ If you've read my book, Diabetes Solution, you've become more of
 a professional at adjusting medications, and therefore you may be able to successfully fast
 in some manner without getting into trouble. But you have to use your head and know what you're
 doing.
+
+---
 
 First question. 
 

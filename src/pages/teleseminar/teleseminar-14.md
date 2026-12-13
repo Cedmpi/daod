@@ -62,7 +62,11 @@ this on me.
 
 What do you think your patients are going to think of you when they get the
 news of where your information came from? So that's basically it as far as our special
-subject goes. Now we're going to answer some questions.
+subject goes.
+
+---
+
+Now we're going to answer some questions.
 
 ### What is the best way to get rid of lipose on the lower abdomen belly fat? 
 

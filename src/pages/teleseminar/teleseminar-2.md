@@ -20,12 +20,14 @@ So if you want an answer, make it brief, I'll make certain assumptions about the
 that might be incorrect, but we're looking toward the general audience, not for solving
 individual problems exactly.
 
+Now the first question, before we go into questions, we have a special subject this week.
+
 ### Special Subject: DHEA counteracts advanced glycosylation end product formation
 
-Now the first question, before we go into questions, we have a special subject this week, which
-I'll quote the article, DHEA counteracts advanced glycosylation end product formation.
+I'll quote [the article, DHEA counteracts advanced glycosylation end product formation](https://diabetesjournals.org/care/article-abstract/30/11/2922/4822/Dehydroepiandrosterone-Administration-Counteracts).
 This is an article published in Diabetes Care a number of years ago, but it's still pertinent,
 I stumbled on it when I go through my reminders of important facts.
+
 Many people have asked me on these teleseminars over the years, how do we stop glycosylation
 of proteins in the body that assumes that you're going to have elevated blood sugars.
 We know that most of the complications of diabetes are caused by the attachment of glucose
@@ -34,19 +36,23 @@ to important proteins throughout the body.
 We've gone into detail about some of these things in the past, and if we could stop this
 from happening, we could prevent many of the complications of diabetes.
 The best way to stop this from happening is to have normal blood sugars.
+
 As those of you who are using my book Diabetes Solution know, that's not too hard to do,
 but you have to control your overeating if you eat too much carbohydrate, and you have
 to stop following ADA guidelines that recommend high carbohydrate.
 Number one is normalized blood sugars.
+
 For those people who can't possibly control their overeating, DHEA, which is dehydroepiandrosterone,
 and is a precursor to testosterone and estrogen, is something that apparently inhibits glycosylation
 of proteins.
 
 I have the article over here, and those of you who want to go to the original source,
-this is from Diabetes Care, Volume 30, starts on page 2922, and this was from the year 2007.
+this is from [Diabetes Care, Volume 30, starts on page 2922, and this was from the year 2007](https://diabetesjournals.org/care/article-abstract/30/11/2922/4822/Dehydroepiandrosterone-Administration-Counteracts).
+
 Now, DHEA, you can purchase at most health food stores.
 I can't testify about the quality of all different sources of DHEA.
 You have to use a reliable manufacturer, and you don't want to overdose yourself.
+
 So I would think that depending upon your size, and certainly not for children, we would
 probably take 25 or 50 milligrams per day.
 But this is speculation based upon one article in one major journal.
@@ -224,7 +230,7 @@ to cover that meal has finished working.
 So basically what I say is don't correct blood sugars more often than every five hours.
 
 That's during the day.
-And at night, I recommend at least six hours wait between injections of rapid acting insulin
+And at night, I recommend at least 6 hours wait between injections of rapid acting insulin
 in an attempt to control blood sugars.
 Again, read the book if you want the details.
 
@@ -350,7 +356,7 @@ So there's not a matter of my recommending how much protein you should eat.
 But the main guideline is what maintains your body weight at a healthy weight,
 and do you feel too full or too hungry? So if I want someone to lose weight,
 I'll reduce the protein below my computed amount. And if I want someone to gain weight,
-as I'm doing right now with a lady who's getting six protein meals a day,
+as I'm doing right now with a lady who's getting 6 protein meals a day,
 we raise the protein above the computed amount. So that's how it goes. It's not the simplest thing
 in the world. Read the book. It might be helpful. The IVD solution.
 
@@ -701,13 +707,13 @@ They've learned how to be more cautious, how to use smaller doses, how to use di
 frequencies more recently, but in those days, you're asking for trouble if you use lasers
 for macular edema.
 
-I asked the retinologist, I spoke to him on the phone, I said, give me six months.
-We got her A1c under five, and six months later, she saw the retinologist, and he was
+I asked the retinologist, I spoke to him on the phone, I said, give me 6 months.
+We got her A1c under 5, and 6 months later, she saw the retinologist, and he was
 so excited he had to call me, and he was in another state.
 
 He said, I've never seen this, I didn't know it was possible.
 Her macular edema is gone.
-That took six months.
+That took 6 months.
 
 How long does it take for proliferative retinopathy to go away?
 I think it depends, in part, on how long you've had it, how severe it is.
@@ -715,7 +721,7 @@ If you look at these little vessels in proliferative retinopathy, there could be
 of tiny vessels, or it could encompass your whole eye and be a massive entangled mess,
 so it's highly variable.
 
-But the fact that this case of macular edema vanished so rapidly, six months, I would encourage
+But the fact that this case of macular edema vanished so rapidly, 6 months, I would encourage
 you and say that your problems will go away in real time.
-How long?
+How long?  
 No, but just keep up with that 4.6.
