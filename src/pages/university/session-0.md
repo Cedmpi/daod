@@ -438,3 +438,10 @@ And you can certainly read my book, Diabetes Solution, which tells how to
 normalize blood sugar.  
 
 Thanks for reading.
+
+<style>
+  h3 {
+   font-size: 1.125rem;
+   font-weight: 600;
+  }
+</style>
