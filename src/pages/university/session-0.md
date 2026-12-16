@@ -5,6 +5,12 @@ source: https://www.youtube.com/watch?v=UHLFP71Oi3Y
 toc: true
 ---
 
+<style>
+  h3 {
+   font-size: 1.125rem;
+   font-weight: 600;
+  }
+</style>
 
 Hi, this is Dr. Richard Bernstein, proprietor of Dr. Bernstein's Diabetes University.
 I'm going to talk today about 19 important facts that your doctor probably does not know.
@@ -438,10 +444,3 @@ And you can certainly read my book, Diabetes Solution, which tells how to
 normalize blood sugar.  
 
 Thanks for reading.
-
-<style>
-  h3 {
-   font-size: 1.125rem;
-   font-weight: 600;
-  }
-</style>

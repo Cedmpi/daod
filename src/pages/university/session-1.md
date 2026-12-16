@@ -41,15 +41,21 @@ Every time I urinated, I had maximum protein, which means at least 1,500 milligr
 
 When I was old enough to be employed, I had the misfortune, I guess, of working for employers who were not as smart as I was.
 Most of the time, I would behave myself, but if my blood sugar were too low, I couldn't tolerate people who were in charge making mistakes, so I would yell at my boss.
+
 And, of course, whoever my boss was at the time didn't like it, and I would get into trouble because of the hypoglycemia. I didn't know my blood sugar was too low. They didn't know it was too low. We had no way of knowing.
 
 I was trained as an engineer and worked for about 20 years as an engineer or as a business executive. One of the companies, I only worked for two companies, and one of the companies I worked for manufactured medical laboratory equipment.
-I spotted in one of their trade journals an advertisement for a meter that was being sold to emergency rooms to tell the doctors in the emergency room whether a patient were diabetic or drunk if someone came in unconscious at night when the labs were closed.
-Was he drunk or was he diabetic? Those were the two most common causes of unconsciousness, and this would tell them in one minute by measuring a finger stick blood sugar in one minute.
+
+I spotted in one of their trade journals an advertisement for a meter that was being sold to emergency rooms to tell the doctors in the emergency room whether a patient were diabetic or drunk if someone came in unconscious at night when the labs were closed.  
+Was he drunk or was he diabetic?   
+Those were the two most common causes of unconsciousness, and this would tell them in one minute by measuring a finger stick blood sugar in one minute.
 
 So I said to myself, gee, I'm an engineer. If I knew what my blood sugars were, maybe I could do something about it. Maybe I could avoid these hypoglycemic attacks, and that would make life a lot easier for my family.
+
 So they wouldn't sell me a meter, but my wife was a physician. I had put her through medical school, and I used her stationery with her permission to order my first blood sugar meter at a cost of $650.
-Now this was back in 1969, so that would be several thousand dollars today in terms of equivalent money. Anyway, I bought this meter. I'll show it to you in just one second.
+Now this was back in 1969, so that would be several thousand dollars today in terms of equivalent money.
+
+Anyway, I bought this meter. I'll show it to you in just one second.
 Here it is. It weighs three pounds, and I, being an engineer, put a jack in the back for a battery connection.
 
 And what I did was I took two Radio Shack 9-volt batteries, wired them in series to theoretically give 18 volts, but in reality they only gave 12 volts, which was just enough for this meter.
@@ -58,6 +64,7 @@ So I would carry this meter around with me in a shoulder bag, and I was able to 
 Well, the first thing I wanted to know was how much would one unit of insulin, remember I had to take insulin to stay alive. I'm a type 1 diabetic. How much would one unit of insulin lower my blood sugar?
 
 Another question, how much would one gram of carbohydrate raise my blood sugar? And with that information, I started measuring blood sugars many times during the day to see what was going on.
+
 And what I observed was that my biggest blood sugar increase was after lunch, and lunch was my highest carbohydrate meal.
 So I rapidly learned that there was no way to control my blood sugars with the high carbohydrate that I was eating.
 
@@ -67,6 +74,7 @@ And diabetics were dying like flies of congestive heart failure. We now know a l
 We know that the heart disease in non-diabetics is usually caused by inflammation, and that the markers of inflammation are not cholesterol and fat-related substances, but inflammatory markers, like C-reactive protein, lipoprotein(a), and so on.
 
 Well, with all these measurements, I learned a number of things that were very important. The most important of those was that even small amounts of rapidly acting carbohydrate would send me very high and faster than insulin could lower it.
+
 So I couldn't take a shot of insulin before a meal and expect to prevent a blood sugar rise. I couldn't take it a half an hour before a meal or an hour before a meal to prevent a blood sugar rise. The food just worked faster than insulin.
 
 So it didn't take a long time to learn that I had to greatly restrict the carbohydrate in my diet. And eventually, I was able to keep my blood sugars essentially normal around the clock, and certainly eliminated the severe hypoglycemia, much to the relief of my family.
