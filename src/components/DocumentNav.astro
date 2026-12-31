@@ -1,4 +1,6 @@
 ---
+import { withBase } from "../utils/with-base";
+
 const { prev, next, basePath = "docs" } = Astro.props;
 ---
 
@@ -9,7 +11,7 @@ const { prev, next, basePath = "docs" } = Astro.props;
     prev && (
       <div class="h-full w-full">
         <a
-          href={`/${basePath}/${prev.slug}`}
+          href={withBase(`/${basePath}/${prev.slug}`)}
           class="block py-2 px-4 border border-dark/25 dark:border-neutral-200/40 rounded-lg hover:border-blue-500 dark:hover:border-blue-500 transition-colors text-left h-full"
         >
           <span class="text-xs text-dark/70 dark:text-neutral-200">← Previous</span>
@@ -25,7 +27,7 @@ const { prev, next, basePath = "docs" } = Astro.props;
     next && (
       <div class="h-full w-full">
         <a
-          href={`/${basePath}/${next.slug}`}
+          href={withBase(`/${basePath}/${next.slug}`)}
           class="block py-2 px-4 border border-dark/25 dark:border-neutral-200/40 rounded-lg hover:border-blue-500 dark:hover:border-blue-500 transition-colors text-right h-full"
         >
           <span class="text-xs text-dark/70 dark:text-neutral-200">Next →</span>

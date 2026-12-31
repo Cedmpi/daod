@@ -1,4 +1,6 @@
 ---
+import { withBase } from "../utils/with-base";
+
 const { pathname } = Astro.url;
 
 const sections = [
@@ -12,9 +14,10 @@ const sections = [
 ];
 
 const current = (href: string) => {
-  const path = pathname.replace(/\/$/, "") || "/";
-  if (path === href) return "page";
-  return href !== "/" && path.startsWith(`${href}/`) ? "true" : undefined;
+  const path = pathname.replace(/\/$/, "");
+  const target = withBase(href).replace(/\/$/, "");
+  if (path === target) return "page";
+  return href !== "/" && path.startsWith(`${target}/`) ? "true" : undefined;
 };
 
 const linkClass =
@@ -31,7 +34,7 @@ const linkClass =
     <ul class="space-y-4">
       <li class="p-1 rounded-lg border border-dark/10 dark:border-white/10 bg-neutral-50 dark:bg-white/5">
         <a
-          href="/"
+          href={withBase("/")}
           aria-current={current("/")}
           class="block px-3 py-2 md:text-sm font-semibold rounded-md border border-transparent text-dark/70 dark:text-white/70 hover:text-dark dark:hover:text-white transition-colors aria-[current]:bg-white aria-[current]:border-dark/5 aria-[current]:text-dark dark:aria-[current]:bg-dark dark:aria-[current]:border-white/5 dark:aria-[current]:text-white"
         >
@@ -63,7 +66,7 @@ const linkClass =
               <ul class="mt-2 pl-2 space-y-0.5 border-l border-dark/15 dark:border-white/15">
                 {links.map(({ href, label }) => (
                   <li>
-                    <a href={href} aria-current={current(href)} class={linkClass}>
+                    <a href={withBase(href)} aria-current={current(href)} class={linkClass}>
                       {label}
                     </a>
                   </li>

@@ -2,6 +2,7 @@
 import PageFindSearch from "./PageFindSearch.astro";
 import ThemeSelect from "./ThemeSelect.astro";
 import Title from "../assets/title.svg";
+import { withBase } from "../utils/with-base";
 ---
 
 <header
@@ -11,7 +12,7 @@ import Title from "../assets/title.svg";
   <div
     class="flex items-center gap-1 md:gap-8 h-full w-full max-w-360 mx-auto px-4 md:px-6"
   >
-    <a href="/" class="min-w-0 mr-auto md:mr-0 hover:opacity-70 transition-opacity">
+    <a href={withBase("/")} class="min-w-0 mr-auto md:mr-0 hover:opacity-70 transition-opacity">
       <Title class="w-48 md:w-56 max-w-full h-auto" />
     </a>
     <PageFindSearch />

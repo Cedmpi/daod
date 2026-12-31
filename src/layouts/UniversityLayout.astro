@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import DocumentNav from "../components/DocumentNav.astro";
 import TableOfContents from "../components/TableOfContents.astro";
+import { withBase } from "../utils/with-base";
 
 const { title, source, toc } = Astro.props.frontmatter;
 
@@ -22,7 +23,7 @@ const nextEntry =
 ---
 
 <BaseLayout pageTitle="Dr. Bernstein's Diabetes University" toc={toc}>
-  <a href="/university" class="font-medium mb-6">
+  <a href={withBase("/university")} class="font-medium mb-6">
       Dr. Bernstein's Diabetes University
   </a>
 
