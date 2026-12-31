@@ -1,13 +1,27 @@
 ---
 import PagefindConfig from "astro-pagefind/components/PagefindConfig.astro";
+import ThemeToggle from "./ThemeToggle.astro";
 ---
 
 <div>
   <PagefindConfig highlight-param="highlight" />
 
-  <div class="flex flex-col gap-0.5 min-h-20" data-pf-theme="dark">
+  <div class="flex flex-col gap-0.5 min-h-20 w-max">
     <style>
-      [data-pf-theme="dark"] {
+      :global(html[data-pf-theme="light"]) {
+        --pf-text: oklch(21% 0.039 258);
+        --pf-text-secondary: oklch(42% 0.03 258);
+        --pf-text-muted: oklch(50% 0.03 258);
+        --pf-background: oklch(98.5% 0.004 258);
+        --pf-border: oklch(87% 0.015 258);
+        --pf-border-focus: #0969da;
+        --pf-skeleton: oklch(94% 0.008 258);
+        --pf-skeleton-shine: oklch(97% 0.005 258);
+        --pf-hover: oklch(95% 0.01 258);
+        --pf-mark: oklch(21% 0.039 258);
+      }
+
+      :global(html[data-pf-theme="dark"]) {
         --pf-text: #e0e0e0;
         --pf-text-secondary: #a0a0a0;
         --pf-text-muted: #888;
@@ -32,7 +46,10 @@ import PagefindConfig from "astro-pagefind/components/PagefindConfig.astro";
         color: var(--pf-text-muted);
       }
     </style>
-      <pagefind-modal-trigger placeholder="Search"></pagefind-modal-trigger>
+      <div class="flex items-center gap-2">
+        <pagefind-modal-trigger class="flex-1 min-w-0" placeholder="Search"></pagefind-modal-trigger>
+        <ThemeToggle />
+      </div>
       <pagefind-modal></pagefind-modal>
 
       <button

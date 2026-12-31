@@ -1,7 +1,18 @@
 @import "tailwindcss";
 
+/* `dark:` follows the theme toggle (data-theme on <html>), not the OS setting. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --color-dark: oklch(21% 0.039 258);
+}
+
+html {
+  color-scheme: light;
+
+  @variant dark {
+    color-scheme: dark;
+  }
 }
 
 h3 {
@@ -10,7 +21,11 @@ h3 {
   border-bottom: 1px solid;
   padding-bottom: 0.5rem;
   padding-top: 0.5rem;
-  border-color: color-mix(in oklab, var(--color-neutral-200) 30%, transparent);
+  border-color: color-mix(in oklab, var(--color-dark) 20%, transparent);
+
+  @variant dark {
+    border-color: color-mix(in oklab, var(--color-neutral-200) 30%, transparent);
+  }
 }
 
 .slim-scrollbar {

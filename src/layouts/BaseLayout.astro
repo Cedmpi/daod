@@ -4,7 +4,7 @@ import Navigation from "../components/Navigation.astro";
 const { pageTitle, toc } = Astro.props;
 ---
 
-<html lang="en">
+<html lang="en" data-theme="dark" data-pf-theme="dark">
   <head>
     <meta charset="utf-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -12,9 +12,30 @@ const { pageTitle, toc } = Astro.props;
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <title>{pageTitle}</title>
+    <!-- Runs before first paint so the page never flashes the wrong theme. -->
+    <script is:inline>
+      (() => {
+        const system = matchMedia("(prefers-color-scheme: dark)");
+
+        const applyTheme = () => {
+          let theme = null;
+          try {
+            theme = localStorage.getItem("theme");
+          } catch {}
+          if (theme !== "dark" && theme !== "light") {
+            theme = system.matches ? "dark" : "light";
+          }
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.dataset.pfTheme = theme;
+        };
+
+        applyTheme();
+        system.addEventListener("change", applyTheme);
+      })();
+    </script>
   </head>
 
-  <body class="bg-dark text-white">
+  <body class="bg-white text-dark dark:bg-dark dark:text-white">
     <div
       class="flex flex-col md:flex-row w-full max-w-360 mx-auto my-8 md:mt-32 md:gap-14 md:justify-center relative px-4 max-lg:pb-10"
     >
