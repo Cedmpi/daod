@@ -9,6 +9,8 @@
 
 html {
   color-scheme: light;
+  /* Keeps linked headings clear of the sticky header. */
+  scroll-padding-top: 5rem;
 
   @variant dark {
     color-scheme: dark;
@@ -16,8 +18,7 @@ html {
 }
 
 h3 {
-  font-weight: 500;
-  border-top: 1px solid;
+  font-weight: 600;
   border-bottom: 1px solid;
   padding-bottom: 0.5rem;
   padding-top: 0.5rem;

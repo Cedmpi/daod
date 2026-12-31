@@ -1,0 +1,61 @@
+---
+import PageFindSearch from "./PageFindSearch.astro";
+import ThemeSelect from "./ThemeSelect.astro";
+import Title from "../assets/title.svg";
+---
+
+<header
+  class="sticky top-0 z-30 h-16 bg-neutral-50 dark:bg-dark border-b border-dark/10 dark:border-neutral-200/10"
+  data-pagefind-ignore
+>
+  <div
+    class="flex items-center gap-1 md:gap-8 h-full w-full max-w-360 mx-auto px-4 md:px-6"
+  >
+    <a href="/" class="min-w-0 mr-auto md:mr-0 hover:opacity-70 transition-opacity">
+      <Title class="w-48 md:w-56 max-w-full h-auto" />
+    </a>
+    <PageFindSearch />
+    <div class="md:ml-auto">
+      <ThemeSelect />
+    </div>
+
+    <!-- Opens the nav in Navigation.astro, mobile only -->
+    <button
+      type="button"
+      popovertarget="site-nav"
+      aria-label="Menu"
+      class="menu-btn md:hidden flex items-center justify-center shrink-0 size-9 ml-1 rounded-full cursor-pointer bg-dark text-white dark:bg-white dark:text-dark"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path class="icon-menu" d="M4 7h16M4 12h16M4 17h16"></path>
+        <path class="icon-close" d="M6 6l12 12M18 6 6 18"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<style>
+  .icon-close,
+  :global(html:has(#site-nav:popover-open)) .icon-menu {
+    display: none;
+  }
+
+  :global(html:has(#site-nav:popover-open)) .icon-close {
+    display: inline;
+  }
+
+  :global(html:has(#site-nav:popover-open)) .menu-btn {
+    opacity: 0.75;
+  }
+</style>

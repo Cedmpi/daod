@@ -1,18 +1,17 @@
 ---
 import PagefindConfig from "astro-pagefind/components/PagefindConfig.astro";
-import ThemeToggle from "./ThemeToggle.astro";
 ---
 
-<div>
+<div class="relative md:w-48">
   <PagefindConfig highlight-param="highlight" />
 
-  <div class="flex flex-col gap-0.5 min-h-20 w-max">
+  <div>
     <style>
       :global(html[data-pf-theme="light"]) {
         --pf-text: oklch(21% 0.039 258);
         --pf-text-secondary: oklch(42% 0.03 258);
         --pf-text-muted: oklch(50% 0.03 258);
-        --pf-background: oklch(98.5% 0.004 258);
+        --pf-background: #fff;
         --pf-border: oklch(87% 0.015 258);
         --pf-border-focus: #0969da;
         --pf-skeleton: oklch(94% 0.008 258);
@@ -45,16 +44,45 @@ import ThemeToggle from "./ThemeToggle.astro";
         border: 1px solid var(--pf-border);
         color: var(--pf-text-muted);
       }
+
+      /* On mobile the search box is only an icon. !important is needed to
+         override Pagefind's own very specific selectors. */
+      @media (width < 48rem) {
+        pagefind-modal-trigger :global(.pf-trigger-btn) {
+          justify-content: center !important;
+          width: 40px !important;
+          padding: 0 !important;
+          background: transparent !important;
+          border-color: transparent !important;
+        }
+
+        pagefind-modal-trigger :global(.pf-trigger-icon) {
+          width: 16px !important;
+          height: 16px !important;
+          background: currentColor !important;
+          color: var(--pf-text) !important;
+        }
+
+        /* Hidden visually, still read out by screen readers. */
+        pagefind-modal-trigger :global(.pf-trigger-text) {
+          position: absolute !important;
+          width: 1px !important;
+          height: 1px !important;
+          overflow: hidden !important;
+          clip-path: inset(50%) !important;
+        }
+
+        pagefind-modal-trigger :global(.pf-trigger-shortcut) {
+          display: none !important;
+        }
+      }
     </style>
-      <div class="flex items-center gap-2">
-        <pagefind-modal-trigger class="flex-1 min-w-0" placeholder="Search"></pagefind-modal-trigger>
-        <ThemeToggle />
-      </div>
+      <pagefind-modal-trigger class="block! [--pf-input-height:40px]" placeholder="Search"></pagefind-modal-trigger>
       <pagefind-modal></pagefind-modal>
 
       <button
         id="clear-highlight-btn"
-        class="hidden text-xs px-2 py-1 rounded-sm cursor-pointer clear-highlight-btn ml-auto"
+        class="hidden absolute right-0 md:right-auto md:left-0 top-full mt-4 w-max text-xs px-2 py-1 rounded-sm cursor-pointer clear-highlight-btn"
         title="Remove search highlights (Escape)"
       >
         Clear Highlights
@@ -94,11 +122,9 @@ import ThemeToggle from "./ThemeToggle.astro";
       clearBtn.addEventListener("click", clearHighlights);
 
       document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") {
+        if (e.key === "Escape" && !clearBtn.classList.contains("hidden")) {
           e.preventDefault();
-          if (!clearBtn.classList.contains("hidden")) {
-            clearHighlights();
-          }
+          clearHighlights();
         }
       });
     }

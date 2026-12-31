@@ -54,46 +54,33 @@
 </dialog>
 
 <script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const trigger = document.getElementById("toc-mobile-btn");
-    const dialog = document.getElementById("toc-dialog");
-    const closeBtn = document.getElementById("toc-dialog-close");
-    const mobileList = document.getElementById("page-nav-list-mobile");
+  import { initTableOfContents } from "../scripts/table-of-contents";
 
+  const trigger = document.getElementById("toc-mobile-btn");
+  const dialog = document.getElementById("toc-dialog") as HTMLDialogElement | null;
+  const list = document.getElementById("page-nav-list-mobile");
+
+  if (trigger && dialog && list) {
     document.body.append(trigger, dialog);
 
-    const headings = [...document.querySelectorAll("h3[id]")];
-    if (!headings.length) return;
-
-    const items = headings
-      .map(
-        (h) =>
-          `<li><a href="#${h.id}" class="block py-0.5 hover:underline">${h.dataset.short || h.textContent}</a></li>`,
-      )
-      .join("");
-
-    if (mobileList) mobileList.innerHTML = items;
-
-    trigger?.addEventListener("click", () => {
-      document.body.style.overflow = "hidden";
-      dialog?.showModal();
+    const toc = initTableOfContents({
+      list,
+      scroller: list.parentElement!,
+      onSelect: () => dialog.close(),
     });
 
-    closeBtn?.addEventListener("click", () => dialog?.close());
+    trigger.addEventListener("click", () => {
+      document.body.style.overflow = "hidden";
+      dialog.showModal();
+      toc.revealCurrent();
+    });
 
-    dialog?.addEventListener("close", () => {
+    document
+      .getElementById("toc-dialog-close")
+      ?.addEventListener("click", () => dialog.close());
+
+    dialog.addEventListener("close", () => {
       document.body.style.overflow = "";
     });
-
-    mobileList?.addEventListener("click", (e) => {
-      const link = (e.target as HTMLElement).closest("a");
-      if (!link) return;
-      e.preventDefault();
-      document
-        .querySelector(link.getAttribute("href")!)
-        ?.scrollIntoView({ behavior: "smooth" });
-      history.replaceState(null, "", link.getAttribute("href")!);
-      dialog?.close();
-    });
-  });
+  }
 </script>
