@@ -49,7 +49,7 @@ The regular insulin and lispro (Humalog) or
 Novolog, are all dilutable, but that's about it. Regular, Humalog, Novolog.
 
 Those are rapid-acting, and the long-acting protamine zinc is now available. This is important news. It
-probably hasn't been available all along, and I just didn't realize it.
+probably has been available all along, and I just didn't realize it.
 
 ---
 

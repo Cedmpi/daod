@@ -369,11 +369,11 @@ have a constant amount that you would have for each snack. You might have one be
 uncovered snack and two beef jerky for a covered snack, etc. And you adjust the snack to what the
 kid likes. 
 
-### I'm a type 1 for 11 years. I've read your book and have found it to be extremely helpful. I am trying to conceive and want to know if you believe Traciba is safe during pregnancy. My OBGYN wants me to switch to Levomyr, but another provider does not believe this is necessary. [short: Tresiba safety during pregnancy]
+### I'm a type 1 for 11 years. I've read your book and have found it to be extremely helpful. I am trying to conceive and want to know if you believe Tresiba is safe during pregnancy. My OBGYN wants me to switch to Levomyr, but another provider does not believe this is necessary. [short: Tresiba safety during pregnancy]
 
-Well, I haven't seen anything in my readings about any adverse effects of Traciba during pregnancy.
+Well, I haven't seen anything in my readings about any adverse effects of Tresiba during pregnancy.
 You might want to do a literature search, a search the peer-reviewed scientific literature,
-for Traciba insulin during pregnancy. See what you come up with.
+for Tresiba insulin during pregnancy. See what you come up with.
 
 My guess is you won't come up
 with anything. Or you'll come up with opinions saying it's safe in the experience of a variety

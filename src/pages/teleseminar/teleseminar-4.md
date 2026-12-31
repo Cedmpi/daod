@@ -334,14 +334,14 @@ insulin.
 
 He got two units of regular insulin on a rising, and after breakfast, he'd go running.
 He also got insulin for breakfast, and that worked.
-So this person is doing the same thing, and until this new insulin, Traceba, came along,
+So this person is doing the same thing, and until this new insulin, Tresiba, came along,
 we had nothing really to combat the dawn phenomenon except either taking your basal
 insulin early in the morning, several hours before you get up, or injecting a rapid-acting
 insulin on a rising.
 
 And in the case of this questioner, the rapid-acting insulin is doing the job, so that's one way
 of hitting it.
-Another way, if let's see, if she wants to try it, is to try the Traceba twice a day,
+Another way, if let's see, if she wants to try it, is to try the Tresiba twice a day,
 and it'll be lasting into the morning, and maybe she could get away with exercising in
 the morning.
 

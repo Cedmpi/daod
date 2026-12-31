@@ -126,9 +126,9 @@ swelling of the vaginal vault that was causing problems and it's serious not lif
 and rare. It's due to extreme hypothyroidism usually for a long time.
 
 I think I've covered
-this subject pretty well I just want to emphasize how universal it is amongst people with diabetes
+this subject pretty well, I just want to emphasize how universal it is amongst people with diabetes
 disorders come in clusters you rarely see just one disease like just diabetes. Amongst my patients
-since I specialize in diabetes number one is diabetes the next most frequent is psoriasis the
+since I specialize in diabetes, number one is diabetes the next most frequent is psoriasis the
 next most frequent is hypothyroidism and the third one is called Raynaud's phenomenon that's
 a condition where your hands and feet tend to be cold most of the time especially if you go
 out in cold weather you come home it might take hours for your hands to warm up.
